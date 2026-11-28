@@ -1,0 +1,23 @@
+variant,n,median,mean,within10,worst
+physics lam=0.0,26,6.0,7.8,19,22.0
+gbr_orig lam=0.25,26,6.3,7.9,19,23.0
+gbr_orig lam=0.5,26,7.5,8.2,19,25.0
+gbr_orig lam=0.75,26,7.6,8.5,16,26.0
+gbr_orig lam=1.0,26,7.4,8.8,16,27.0
+gbr_stumps lam=0.25,26,5.8,7.7,19,22.0
+gbr_stumps lam=0.5,26,5.5,7.5,19,21.0
+gbr_stumps lam=0.75,26,5.2,7.5,18,21.0
+gbr_stumps lam=1.0,26,4.9,7.5,18,21.0
+gp lam=0.25,26,5.9,7.8,19,21.0
+gp lam=0.5,26,5.7,7.8,20,20.0
+gp lam=0.75,26,6.0,7.9,20,19.0
+gp lam=1.0,26,7.1,8.0,19,18.0
+quad lam=0.25,26,6.7,8.0,18,18.0
+quad lam=0.5,26,6.6,8.4,16,20.0
+quad lam=0.75,26,7.1,9.0,17,26.0
+quad lam=1.0,26,6.7,10.1,18,35.0
+CHOSEN by inner test: best_of_all,26,6.0,7.8,19,22.0
+CHOSEN by inner test: gbr_orig,26,6.0,7.8,19,22.0
+CHOSEN by inner test: gbr_stumps,26,6.0,7.8,19,22.0
+CHOSEN by inner test: gp,26,6.0,7.8,19,22.0
+CHOSEN by inner test: quad,26,6.0,7.8,19,22.0

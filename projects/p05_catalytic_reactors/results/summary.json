@@ -1,0 +1,13 @@
+{
+  "note": "The headline numbers of the six questions, copied from the saved results of each part (see source). Errors: lower is better.",
+  "methanol": [
+    {"q": "How active is the catalyst right now?", "unit": "% error of the activity", "compare": ["old number kept", 28.46], "ours": ["the sensor", 3.35], "source": "fcc/stale6_scores.csv, way 6, age 4 (last control run four experiments old)"},
+    {"q": "What will leave the reactor, minute by minute?", "unit": "% error, four outlet gases", "compare": ["physics alone", 6.65], "ours": ["physics + AI", 4.79], "source": "methanol_activity/PROGRAM.md, phases 4h and 4i (49 experiments)"},
+    {"q": "Another laboratory, with only 5 runs?", "unit": "% error of the outlet methanol", "compare": ["AI alone", 34.5], "ours": ["chemistry + AI", 25.7], "source": "methanol_atoms/PROGRAM.md, phase 7c (third laboratory, 89 hidden runs)"}
+  ],
+  "fcc": [
+    {"q": "A different catalyst, from one test run?", "unit": "wt% error of the conversion", "compare": ["simple rule", 1.37], "ours": ["our learner", 0.65], "source": "fcc/real_q1_lab_runs/final_q1.json"},
+    {"q": "A once-a-day number, between two samples?", "unit": "error on the last 72 days (standardised)", "compare": ["last sample kept", 0.401], "ours": ["our sensor", 0.216], "source": "fcc/real_q2_commercial_unit/final.json"},
+    {"q": "Does a laboratory result hold in the unit?", "unit": "wt% error of the change of conversion", "compare": ["nothing changes", 0.67], "ours": ["our way", 0.21], "source": "fcc/PROGRAM.md, phase 6 (three catalysts, one hidden in turn)"}
+  ]
+}

@@ -1,0 +1,8 @@
+model,n1,ex1_median,ex1_mean,ex1_worst,ex1_w10,n2,ex2_median,ex2_mean,ex2_worst,ex2_w10
+physics,27,3.43,5.67,19.9,22,25,5.75,7.51,22.0,19
+"AI alone, feed settings",27,7.55,14.18,45.2,16,25,32.24,43.54,194.2,3
+"AI alone, gas in reactor",27,4.12,9.67,39.9,19,25,17.79,37.83,208.9,5
+"AI alone, ALL inputs",27,4.27,10.16,39.1,18,25,26.12,41.03,197.5,4
+"Physics + AI old (depth 2, raw pressures)",27,2.94,5.2,23.1,23,25,7.05,8.66,27.2,16
+"Physics + AI simple (stumps, law variables)",27,2.89,5.43,20.8,22,25,4.69,7.12,20.8,18
+"Physics + AI simple, ALL inputs",27,3.06,5.61,20.3,22,25,5.84,7.84,22.6,19

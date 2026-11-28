@@ -85,10 +85,14 @@ pre-trained audio model, on three public tests.
 
 ## AI for Catalytic Reactors
 
-A catalyst changes while it works: how do we know its state from little data? Two reactors, public data only: methanol synthesis in
+[![AI for Catalytic Reactors](catalytic-reactors/og.png)](https://engmtaleb.github.io/chemai/catalytic-reactors/)
+
+A catalyst changes while it works: can we know its state from little data? Two reactors, public data only: methanol synthesis in
 a laboratory reactor, and FCC in a refinery. Three questions each, every result on real measurements.
 
-[Write-up](projects/p05_catalytic_reactors/README.md)
+**[The deck](https://engmtaleb.github.io/chemai/catalytic-reactors/)** ·
+[Write-up](projects/p05_catalytic_reactors/README.md) ·
+[Notebooks](projects/p05_catalytic_reactors/README.md#notebooks)
 
 - **Methanol:** catalyst activity read from the running data, error 28 % → 3.4 % when the last control run is four experiments old;
   the outlet minute by minute, 6.6 % → 4.8 % with a small AI on the physics; a new laboratory from 5 runs, 25.7 % against 34.5 %
