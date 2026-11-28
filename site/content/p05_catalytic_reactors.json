@@ -10,6 +10,10 @@
    "href": "deck/"
   },
   {
+   "label": "Watch the episode",
+   "href": "https://youtu.be/_acw86cEiD4"
+  },
+  {
    "label": "Code and write-up",
    "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p05_catalytic_reactors"
   }
@@ -100,7 +104,8 @@
   },
   {
    "label": "The episode (Arabic)",
-   "note": "coming soon"
+   "note": "the full class on YouTube",
+   "href": "https://youtu.be/_acw86cEiD4"
   },
   {
    "label": "Run it on Kaggle",
