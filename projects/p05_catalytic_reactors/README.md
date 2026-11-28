@@ -11,7 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://engmtaleb.github.io/chemai/catalytic-reactors/"><b>▶&nbsp; Open the deck</b></a>
+  <a href="https://engmtaleb.github.io/chemai/catalytic-reactors/"><b>🌐&nbsp; Project page</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://engmtaleb.github.io/chemai/catalytic-reactors/deck/"><b>▶&nbsp; Open the deck</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#notebooks"><b>📓&nbsp; Notebooks</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;

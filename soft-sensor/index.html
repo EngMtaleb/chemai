@@ -1,76 +1,155 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Distillation Soft Sensor</title>
-<meta name="description" content="Estimate the lab vapour pressure of a distillation bottoms product from two plant readings, with a 95% range and a warning outside the validated conditions.">
-<meta property="og:title" content="Distillation Soft Sensor">
-<meta property="og:description" content="Two plant readings, one physics-shaped input, an estimate before the lab answers — and a warning when not to trust it.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://engmtaleb.github.io/chemai/soft-sensor/">
-<meta property="og:image" content="https://engmtaleb.github.io/chemai/soft-sensor/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="627">
-<meta property="og:image:alt" content="A distillation column whose tray temperature and pressure feed an estimate of the bottoms vapour pressure, while the lab result arrives 1–3 hours later.">
-<meta name="twitter:card" content="summary_large_image">
-<script>
-// ?embed shows only the estimate panel, for slides and other pages that frame it.
-if (/[?&]embed\b/.test(location.search)) document.documentElement.classList.add("embed");
-</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Distillation soft sensor · chemai</title><meta name="description" content="Estimate the lab vapour pressure of a distillation bottoms product from two plant readings, with a 95% range and a warning outside the validated conditions.">
+<meta property="og:title" content="Distillation soft sensor"><meta property="og:description" content="Estimate the lab vapour pressure of a distillation bottoms product from two plant readings, with a 95% range and a warning outside the validated conditions.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://engmtaleb.github.io/chemai/soft-sensor/"><meta property="og:image" content="https://engmtaleb.github.io/chemai/soft-sensor/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
 <style>
-:root{
-  --ink:#13252E; --paper:#F4F7F6; --white:#FFFFFF; --line:#D2DEE1; --muted:#4F646D;
-  --teal:#0C7383; --teal-soft:#E2EFF0; --amber:#9C6414; --amber-soft:#F5EBDC;
-  --red:#A3402F; --red-soft:#F7E6E2; --green:#2C7A55; --green-soft:#E3F2EA;
-  --f:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
-  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--f);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
-a{color:var(--teal);text-underline-offset:3px}
-a:hover{color:var(--ink)}
-:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
-.wrap{width:min(1120px,100% - 32px);margin:0 auto}
-
-/* top bar */
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.mark{width:36px;height:36px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;font:700 13px var(--f);font-stretch:112%}
-.brand span{font-weight:600;font-stretch:108%}
-.bar nav{display:flex;gap:22px;font-size:16px}
-.bar nav a{color:var(--muted);text-decoration:none}
-.bar nav a:hover{color:var(--ink)}
-
-/* hero */
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center;padding:36px 0 56px}
-h1{font-weight:680;font-stretch:116%;font-size:clamp(40px,6vw,66px);line-height:1;letter-spacing:-.02em;margin-bottom:22px}
-.lede{font-size:20px;line-height:1.55;color:var(--muted);max-width:34em;margin-bottom:30px}
-.lede b{color:var(--ink);font-weight:600}
-.actions{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:8px;font:600 16px var(--f);padding:13px 20px;border-radius:6px;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
-.btn.primary{background:var(--ink);color:var(--white)}
-.btn.primary:hover{background:var(--teal);border-color:var(--teal);color:var(--white)}
-.btn:hover{border-color:var(--teal);color:var(--teal)}
-.pid{width:100%;height:auto;display:block}
-.pid text{font-family:var(--f)}
-.link-dots circle{fill:var(--paper);stroke:var(--teal);stroke-width:1.6}
-@media (prefers-reduced-motion:no-preference){
-  .draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len);animation:draw 1.1s .3s ease-out forwards}
-  .appear{opacity:0;animation:appear .5s 1.3s ease-out forwards}
-  @keyframes draw{to{stroke-dashoffset:0}}
-  @keyframes appear{to{opacity:1}}
-}
-
-/* sections */
-section{padding:64px 0;border-top:1px solid var(--line)}
-h2{font-weight:660;font-stretch:112%;font-size:clamp(28px,3.4vw,38px);line-height:1.1;letter-spacing:-.01em;margin-bottom:14px}
-.intro{color:var(--muted);max-width:40em;margin-bottom:34px}
-
+:root{--bg:#FFFFFF;--panel:#FFFFFF;--panel2:#F5F9F9;--line:#DCE5E7;--ink:#13252E;--muted:#55696F;--teal:#0C7383;--teal-soft:#E6F2F3;
+--amber:#9C6414;--amberf:#D29A3A;--red:#A3402F;--green:#2C7A55;--bar:#B9C6CB;--paper:#F6F9F9;--white:#FFFFFF;
+--f:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 18px/1.65 var(--f);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+a{color:var(--teal)}:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1180px,100% - 32px);margin:0 auto}
+.top{font-size:12px;position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:12px 0;border-bottom:1px solid var(--line);font:600 13px var(--mono);letter-spacing:.06em;text-transform:uppercase}
+.top a{color:var(--ink);text-decoration:none}.top a.step{color:var(--muted);padding:4px 10px;border-radius:999px;border:1px solid transparent}.top a.step b{color:var(--teal);margin-right:6px}.top a.step.on{color:var(--ink);border-color:var(--teal);background:var(--teal-soft)}.top .sp{flex:1}
+.pulse{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--green);margin-right:8px;animation:blink 2.4s infinite}
+@keyframes blink{50%{opacity:.35}}
+.tagc{border:1px solid var(--line);border-radius:4px;padding:3px 8px;color:var(--muted)}
+.hero{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:40px;align-items:center;padding:44px 0 36px}
+.kicker{font:600 13px var(--mono);letter-spacing:.12em;color:var(--teal);text-transform:uppercase;margin-bottom:14px}
+h1{font-weight:720;font-stretch:118%;font-size:clamp(40px,5.6vw,68px);line-height:.98;letter-spacing:-.02em;margin-bottom:20px}
+h1 em{font-style:normal;color:var(--teal)}h1{font-size:clamp(36px,4.6vw,56px)!important;line-height:1.04!important}
+.lede{font-size:20px;color:var(--muted);max-width:32em}.lede b{color:var(--ink);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{font:600 15px var(--f);padding:12px 18px;border-radius:6px;text-decoration:none;border:1.5px solid var(--line);color:var(--ink);background:transparent;cursor:pointer}
+.btn.primary{background:var(--ink);border-color:var(--ink);color:#fff}.btn.primary:hover{background:var(--teal);border-color:var(--teal)}.btn:hover{border-color:var(--teal)}
+.mimic{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:14px 14px 8px;position:relative}
+.mimic .cap{position:absolute;left:16px;top:12px;font:600 12px var(--mono);letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+.pid{width:100%;height:auto;display:block}.pid text{font-family:var(--f)}
+.link-dots circle{fill:var(--panel);stroke:var(--teal);stroke-width:1.6}
+.flowline{stroke-dasharray:10 8;animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-18}}
+.pel{transition:fill 1.2s}
+.live{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}
+.read{background:var(--white);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.read span{display:block;font:600 11.5px var(--mono);letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.read b{font:500 26px var(--mono);letter-spacing:-.02em}.read.t b{color:var(--ink)}.read.o b{color:var(--amber)}.read.a b{color:var(--teal)}
+.trend{width:100%;height:92px;display:block;margin-top:8px;background:var(--white);border:1px solid var(--line);border-radius:8px}
+.illus{font-size:12.5px;color:var(--muted);margin-top:6px}
+section{padding:64px 0;border-top:1px solid var(--line);scroll-margin-top:60px}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
+.sh span{flex:0 0 auto;width:40px;height:40px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:700 16px var(--f);align-self:center}
+h2{font-weight:680;font-stretch:114%;font-size:clamp(28px,3.4vw,40px);line-height:1.08;letter-spacing:-.01em}
+.intro{color:var(--muted);max-width:42em;margin:10px 0 28px}.intro b{color:var(--ink);font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:12px;margin:0 0 56px;background:#fff}
+.facts div{padding:20px 22px}.facts div+div{border-left:1px solid var(--line)}.facts b{display:block;font-weight:340;font-stretch:116%;font-size:38px;line-height:1.05;letter-spacing:-.02em}.facts span{display:block;color:var(--muted);font-size:15.5px;line-height:1.4;margin-top:6px}
+.story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:s}
+.sc{border:1px solid var(--line);border-radius:12px;padding:20px;background:#fff}.sc svg{width:100%;height:auto;display:block;background:var(--panel2);border-radius:8px;margin-bottom:14px}
+.sc h3{font-weight:650;font-stretch:108%;font-size:20px;line-height:1.25;margin-bottom:6px}.sc h3::before{counter-increment:s;content:counter(s) " · ";color:var(--teal)}.sc p{font-size:16.5px;color:var(--muted)}.sc p b{color:var(--ink)}
+.grow{stroke-dasharray:1;stroke-dashoffset:1}.seen .grow{animation:grow 1.6s ease-out forwards}@keyframes grow{to{stroke-dashoffset:0}}
+.spin{animation:spin 1.6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-bottom:22px}
+.unit{border:1px solid var(--line);border-radius:12px;padding:22px;display:grid;grid-template-columns:1fr;gap:16px;background:#fff;align-content:start}.unit svg{width:100%;height:230px;background:var(--panel2);border-radius:8px}.unit h3{font-weight:660;font-stretch:108%;font-size:22px;margin-bottom:6px}.unit p{font-size:16px;color:var(--muted)}.unit ul{margin:10px 0 0 18px;font-size:15.5px}
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.fbtn{font:600 14.5px var(--f);padding:8px 14px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}.fbtn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.sources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.so{border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff;transition:opacity .3s,transform .3s}.so.dim{opacity:.22;transform:scale(.98)}
+.so .for{font:700 12px var(--mono);letter-spacing:.06em;color:var(--teal);text-transform:uppercase}.so h3{font-size:17.5px;font-weight:650;line-height:1.3;margin:6px 0 4px}.so .ref{font-size:14px;color:var(--muted)}
+.so .big{font-weight:340;font-stretch:116%;font-size:34px;line-height:1.1;margin-top:12px}.so .unitl{font-size:14.5px;color:var(--muted)}
+.so .lic{display:inline-block;margin-top:12px;font:600 12px var(--mono);padding:3px 8px;border-radius:4px;background:var(--paper);border:1px solid var(--line)}.so .lic.no{border-color:var(--amberf);color:var(--amber)}
+.tst{font-size:16px;color:var(--muted)}.tst+.tst{margin-top:10px}.tst.lim{color:var(--amber)}
+.plant{display:grid;gap:10px}.pr{display:grid;grid-template-columns:44px minmax(0,1fr) minmax(0,.7fr);gap:16px;align-items:center;border:1px solid var(--line);border-radius:10px;padding:14px 18px;background:#fff;cursor:pointer}
+.pr .box{width:28px;height:28px;border-radius:6px;border:2px solid var(--ink);display:grid;place-items:center;font-weight:800;color:#fff}.pr.on .box{background:var(--teal);border-color:var(--teal)}.pr b{font-weight:650}.pr span{color:var(--muted);font-size:15.5px}
+.pr .gets{font-size:15px;color:var(--muted);opacity:.35;transition:opacity .3s}.pr.on .gets{opacity:1;color:var(--teal);font-weight:600}
+.code{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.cd{border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff;text-decoration:none;color:var(--ink);display:block}.cd:hover{border-color:var(--teal)}
+.cd code{font:600 13.5px var(--mono);color:var(--teal)}.cd h3{font-size:17.5px;font-weight:650;margin:6px 0 4px}.cd p{font-size:15px;color:var(--muted)}
+.here{font-size:15px;color:var(--teal);font-weight:600;margin-top:10px}
+/* seat */
+.seat{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:28px}
+.round{font:600 13px var(--mono);letter-spacing:.08em;color:var(--amber);text-transform:uppercase}
+.brief{font-size:22px;line-height:1.4;font-weight:500;margin:8px 0 6px;max-width:34em}.brief b{color:var(--amber);font-weight:700}
+.ask{color:var(--muted);margin-bottom:20px}
+.scale{position:relative;height:120px;margin:26px 8px 8px;user-select:none;touch-action:none}
+.scale .rail{position:absolute;left:0;right:0;top:58px;height:4px;background:var(--line);border-radius:2px}
+.scale .tick{position:absolute;top:50px;width:1px;height:20px;background:var(--line)}
+.scale .tl{position:absolute;top:78px;transform:translateX(-50%);font:500 13px var(--mono);color:var(--muted)}
+.mk{position:absolute;top:60px;transform:translate(-50%,-50%);display:grid;justify-items:center;pointer-events:none;transition:left .9s cubic-bezier(.2,.8,.2,1),opacity .4s}
+.mk i{width:18px;height:18px;border-radius:50%;border:3px solid var(--panel2);display:block}
+.mk em{position:absolute;bottom:20px;white-space:nowrap;font:600 12.5px var(--mono);font-style:normal;padding:3px 7px;border-radius:4px;background:#fff;border:1px solid currentColor}
+.mk.you{color:var(--ink);pointer-events:auto;cursor:grab;transition:none}.mk.you i{background:var(--ink);width:24px;height:24px}
+.mk.lab{color:var(--amber)}.mk.lab i{background:var(--amberf)}.mk.ai{color:var(--teal)}.mk.ai i{background:var(--teal)}.mk.ai em{bottom:auto;top:20px}
+.mk.real{color:var(--green)}.mk.real i{background:var(--green);border-radius:2px;width:6px;height:34px;border:0}.mk.real em{bottom:28px}
+.mk.hide{opacity:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:18px 0 6px}
+.opt{border:2px solid var(--line);border-radius:12px;padding:16px;background:#fff;text-align:left;font:inherit;color:var(--ink);display:grid;gap:10px}
+.opt .nm{font:700 13px var(--mono);letter-spacing:.06em;color:var(--teal)}.opt svg{width:100%;height:110px;background:var(--panel2);border-radius:8px}.opt audio{width:100%}
+.opt .choose{justify-self:start}.opt.right{border-color:var(--green);background:#F1F8F4}.opt.wrong{border-color:var(--amberf)}.opt .rev{font-size:15px;color:var(--muted);min-height:1.4em}.opt.right .rev{color:var(--green);font-weight:600}.opt.wrong .rev{color:var(--amber);font-weight:600}
+.tally{display:grid;gap:8px;margin-top:12px}.tally div{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:14px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:15.5px}.tally b{font:600 15px var(--mono)}.tally .ans{color:var(--teal)}
+.seatrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:8px}
+.verdict{margin-top:16px;padding:14px 16px;border-radius:8px;background:#fff;border:1px solid var(--line);min-height:3.4em}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:16px}
+.score div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px}
+.score span{display:block;font:600 11.5px var(--mono);letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.score b{font:500 28px var(--mono)}.score .y b{color:var(--ink)}.score .a b{color:var(--teal)}.score .l b{color:var(--amber)}
+/* faceplates */
+.plates{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.plate{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 12px 12px;text-align:left;color:var(--ink);cursor:pointer;font:inherit;display:grid;gap:8px;position:relative;transition:transform .15s,border-color .15s}
+.plate:hover{transform:translateY(-3px);border-color:var(--teal)}
+.plate[aria-selected="true"]{border-color:var(--teal);box-shadow:0 0 0 1px var(--teal),0 8px 22px rgba(12,115,131,.14)}
+.plate .tag{font:700 12.5px var(--mono);letter-spacing:.08em;color:var(--teal)}
+.plate .nm{font-size:14.5px;line-height:1.3;font-weight:600;min-height:3.9em}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:8px;height:96px;align-items:end;border-bottom:1px solid var(--line)}
+.cols2 i{display:block;border-radius:4px 4px 0 0;height:0;transition:height 1.1s cubic-bezier(.2,.8,.2,1)}
+.cols2 .c{background:var(--bar)}.cols2 .o{background:var(--teal)}
+.pv{display:grid;grid-template-columns:1fr 1fr;gap:8px;font:500 15px var(--mono)}.pv span{display:block;font:600 10.5px var(--mono);color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
+.pv .o{color:var(--teal)}
+.gain{font:700 12px var(--mono);color:var(--green);letter-spacing:.04em}
+/* detail panel (re-skin of the shared question panel) */
+.qx{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:26px;margin-top:14px}
+.qx .tabs{display:none}
+.qhead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;margin-bottom:24px}
+.qbadge{width:54px;height:54px;border-radius:8px;background:#fff;border:1.5px solid var(--teal);color:var(--teal);display:grid;place-items:center;font:700 15px var(--mono)}
+.qtext{font-weight:660;font-stretch:110%;font-size:clamp(23px,2.5vw,30px);line-height:1.15}.qwhy{color:var(--muted);margin-top:8px;max-width:46em}
+.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:16px}
+.step{border:1px solid var(--line);border-radius:10px;padding:18px;background:var(--paper);min-width:0}.step.wide{grid-column:1 / -1}
+.step h4{font:600 12.5px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.step h4 b{width:22px;height:22px;border-radius:4px;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:12px}
+.src{font-weight:600;font-size:17px;line-height:1.35}.srcnote{font-size:14.5px;color:var(--muted);margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.chip2{background:#fff;border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:14px}.chip2 b{font-family:var(--mono);margin-right:6px;color:var(--teal)}
+.matrix{display:flex;flex-wrap:wrap;gap:3px;margin-top:16px}.matrix i{width:9px;height:9px;border-radius:50%;background:var(--bar)}.matrix i.on{background:var(--teal)}
+.mkey{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13.5px;color:var(--muted);margin-top:10px}.mkey i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.blk{border-radius:8px;padding:11px 14px;border:1.5px solid var(--line);background:var(--panel);font-size:15px;line-height:1.4;opacity:0;transform:translateY(6px);transition:opacity .45s,transform .45s;color:var(--muted)}
+.blk.in{opacity:1;transform:none}.blk b{display:block;font-weight:650;font-size:16px;color:var(--ink)}
+.blk .kind{float:right;font:700 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;margin-left:8px}
+.blk.data{border-style:dashed}.blk.data .kind{background:var(--line);color:var(--ink)}
+.blk.physics{border-color:var(--ink)}.blk.physics .kind{background:var(--ink);color:#fff}
+.blk.ai{border-color:var(--teal);background:var(--teal-soft)}.blk.ai .kind{background:var(--teal);color:#fff}
+.blk.opt{border-color:var(--amberf);background:#FBF5EA}.blk.opt .kind{background:var(--amberf);color:#fff}
+.blk.out{background:var(--ink);border-color:var(--ink);color:#C9D8DC}.blk.out b{color:#fff}.blk.out .kind{background:#fff;color:var(--ink)}
+.arrow{height:20px;display:grid;place-items:center;color:var(--muted)}.arrow svg{width:14px;height:20px}
+.rtitle{font-weight:650;font-stretch:108%;font-size:21px;line-height:1.25}.runit{font-size:14.5px;color:var(--muted);margin:2px 0 14px}
+.chart{width:100%;height:auto;display:block;overflow:visible}.chart text{font-family:var(--f)}.chart .hit{cursor:pointer}
+.rows{display:grid;gap:10px}.row{display:grid;grid-template-columns:minmax(120px,240px) minmax(0,1fr);gap:14px;align-items:center}
+.row .lab{font-size:15px;color:var(--muted)}.row .track{display:flex;align-items:center;gap:10px}
+.row .fill{height:18px;border-radius:0 4px 4px 0;background:var(--bar);width:0;transition:width .8s cubic-bezier(.2,.7,.2,1);max-width:calc(100% - 84px)}
+.row .val{font:500 15.5px var(--mono)}.row.ours .lab{color:var(--ink);font-weight:600}.row.ours .fill{background:var(--teal)}.row.other .fill{background:#8FB9C0}
+.say{margin-top:14px;padding:12px 14px;border-radius:6px;background:var(--teal-soft);border-left:3px solid var(--teal);font-size:15.5px;min-height:3em}
+.view-note{margin-top:10px;font-size:14px;color:var(--muted)}
+.keys{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--muted);margin-top:12px}.keys i{display:inline-block;margin-right:6px}.keys i.o{width:10px;height:10px;border-radius:50%}
+/* alarms */
+.alarms{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.alarm{display:grid;grid-template-columns:86px 110px minmax(0,1fr);gap:14px;padding:14px 18px;border-top:1px solid var(--line);background:#fff;align-items:baseline}
+.alarm:first-child{border-top:0}.alarm .p{font:700 12px var(--mono);letter-spacing:.06em;color:var(--amber)}
+.alarm .p::before{content:"";display:inline-block;width:9px;height:9px;background:var(--amberf);margin-right:8px}
+.alarm .t{font:600 12.5px var(--mono);color:var(--muted)}.alarm b{font-weight:600}
+.keysnav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.keysnav a,.keysnav span{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;text-decoration:none;color:var(--ink);font-weight:600}
+.keysnav small{display:block;font-weight:400;color:var(--muted);font-size:14px}.keysnav a:hover{border-color:var(--teal)}.keysnav .soon{color:var(--muted)}
+footer{padding:30px 0 50px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:980px){.story,.units,.sources,.code{grid-template-columns:1fr}.unit{grid-template-columns:1fr}.pr{grid-template-columns:44px 1fr}.pr .gets{grid-column:2}.hero{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(3){border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}.plates{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:1fr}.score{grid-template-columns:1fr 1fr}.keysnav{grid-template-columns:1fr}.alarm{grid-template-columns:1fr;gap:2px}.row{grid-template-columns:1fr;gap:2px}.qhead{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+:root{--amber-soft:#F5EBDC;--red:#A3402F;--red-soft:#F7E6E2;--green:#2C7A55;--green-soft:#E3F2EA}
 /* demo */
 .panel{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:28px}
 .demo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
@@ -108,49 +187,6 @@ input:focus{border-color:var(--teal);background:var(--white);outline:none}
 .why p{max-width:34em}
 .timeline{width:100%;height:auto;display:block}
 
-/* findings */
-.findings{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
-.finding{padding:0 28px}
-.finding:first-child{padding-left:0}
-.finding+.finding{border-left:1px solid var(--line)}
-.finding:last-child{padding-right:0}
-h3{font-weight:650;font-stretch:108%;font-size:22px;line-height:1.25;margin-bottom:12px}
-.finding p{font-size:17px}
-.finding p+p{margin-top:12px}
-table{width:100%;border-collapse:collapse;margin:14px 0 4px;font-size:16px}
-th{text-align:left;font-weight:600;color:var(--muted);border-bottom:1.5px solid var(--ink);padding:6px 4px}
-td{padding:7px 4px;border-bottom:1px solid var(--line)}
-td:not(:first-child),th:not(:first-child){text-align:right}
-tr.best td{font-weight:650}
-
-/* limits */
-.limits{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 44px;list-style:none}
-.limits li{padding-left:22px;position:relative;max-width:32em}
-.limits li::before{content:"";position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--amber)}
-.limits b{font-weight:600}
-
-/* links */
-.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 36px}
-.links a,.links span{display:block;padding:14px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:600}
-.links a small,.links span small{display:block;font-weight:400;color:var(--muted);font-size:15px}
-.links a:hover{color:var(--teal)}
-.links .soon{color:var(--muted)}
-
-footer{padding:40px 0 56px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
-footer p+p{margin-top:8px}
-
-@media (max-width:900px){
-  .hero,.why,.demo{grid-template-columns:1fr}
-  .hero{gap:28px;padding-top:18px}
-  .result{border-left:0;border-top:1px solid var(--line);padding:24px 0 0;min-height:0}
-  .findings{grid-template-columns:1fr;gap:34px}
-  .finding,.finding:first-child,.finding:last-child{padding:0}
-  .finding+.finding{border-left:0;border-top:1px solid var(--line);padding-top:30px}
-  .limits,.links{grid-template-columns:1fr}
-  .bar nav{display:none}
-  section{padding:48px 0}
-}
-
 /* embed: the estimate panel alone */
 .embed body{background:var(--white)}
 .embed .bar,.embed .hero,.embed main>section:not(#try),.embed footer,.embed #try>h2,.embed #try>.intro{display:none}
@@ -165,39 +201,21 @@ footer p+p{margin-top:8px}
   .embed .value-label{margin:4px 0 14px}
   .embed .verdict{margin-top:16px}
 }
-</style>
-</head>
-<body>
-<div class="wrap">
-
-<header class="bar">
-  <a class="brand" href="../"><span class="mark">MT</span><span>Engineering in Motion</span></a>
-  <nav aria-label="Page">
-    <a href="#try">Try it</a>
-    <a href="#found">Findings</a>
-    <a href="#limits">Limits</a>
-    <a href="https://github.com/EngMtaleb/chemai">Code</a>
-  </nav>
-</header>
-
+.embed .top,.embed .facts{display:none}section#try h2{margin-bottom:6px}</style><script>
+// ?embed shows only the estimate panel, for slides and other pages that frame it.
+if (/[?&]embed\b/.test(location.search)) document.documentElement.classList.add("embed");
+</script></head>
+<body><div class="wrap">
+<div class="top"><a href="../"><span class="pulse"></span>chemai · Engineering in Motion</a><span class="sp"></span><a class="step" href="#problem"><b>1</b>Problem</a><a class="step" href="#seat"><b>2</b>Try it</a><a class="step" href="#data"><b>3</b>Data</a><a class="step" href="#work"><b>4</b>Questions</a><a class="step" href="#plant"><b>5</b>Plant</a><a class="step" href="#limits"><b>6</b>Limits</a><a class="step" href="#links"><b>7</b>Code</a></div>
 <main>
 <div class="hero">
-  <div>
-    <h1>Distillation soft sensor</h1>
-    <p class="lede">The column runs every second; the lab answers hours later. This estimates the
-      <b>vapour pressure of the bottoms product</b> from two readings the plant already has — one tray
-      temperature and the column pressure — and says when not to trust the answer.</p>
-    <div class="actions">
-      <a class="btn primary" href="#try">Try the estimate</a>
-      <a class="btn" href="https://github.com/EngMtaleb/chemai/tree/main/projects/p01_soft_sensor">Read the write-up</a>
-    </div>
-  </div>
-
-  <svg class="pid" viewBox="0 0 560 450" role="img" aria-labelledby="pid-title pid-desc">
+  <div><p class="kicker">Project 01 · AI in chemical engineering</p><h1>The column runs every second. <em>The lab answers hours later.</em></h1><p class="lede">An estimate of the <b>vapour pressure of the bottoms product</b> from two readings the plant already has, one tray temperature and the column pressure, with a 95 % range and a warning when not to trust it.</p>
+    <div class="actions"><a class="btn primary" href="#seat">Take the engineer&#x27;s seat</a><a class="btn" href="#try">Try the live estimate</a><a class="btn" href="https://github.com/EngMtaleb/chemai/tree/main/projects/p01_soft_sensor">Code and write-up</a></div></div>
+  <div class="mimic"><span class="cap">How the idea works</span><svg class="pid" viewBox="0 0 560 450" role="img" aria-labelledby="pid-title pid-desc">
     <title id="pid-title">How the soft sensor sits on the column</title>
     <desc id="pid-desc">A distillation column with a tray temperature and the column pressure feeding a computer function that estimates vapour pressure, next to the lab sample on the bottoms line that answers 1 to 3 hours later.</desc>
     <!-- process lines -->
-    <g fill="none" stroke="#13252E" stroke-width="2.5" stroke-linejoin="round">
+    <g fill="none" stroke="#13252E" stroke-width="2.5" stroke-linejoin="round" class="proc">
       <rect x="150" y="40" width="90" height="330" rx="45" fill="#FFFFFF"/>
       <path d="M40 206 H150"/>
       <path d="M195 40 V18 H58"/>
@@ -260,8 +278,17 @@ footer p+p{margin-top:8px}
     <rect x="360" y="412" width="180" height="36" rx="5" fill="#F5EBDC" stroke="#9C6414" stroke-width="1.5"/>
     <text x="370" y="436" font-size="16" fill="#6E4510">Lab result, 1–3 h later</text>
   </svg>
-</div>
 
+    <p class="illus">Two readings the plant already has feed the estimate. The laboratory stays the reference; the estimate covers the hours in between.</p></div>
+</div>
+<div class="facts"><div><b>0.98</b><span>R² on a later operating campaign</span></div><div><b>2</b><span>inputs, where 21 were available</span></div><div><b>−32 %</b><span>error, from giving the model 1/T instead of T</span></div><div><b>7.8×</b><span>larger error on the points it flags</span></div></div>
+<section id="problem"><div class="sh"><span>1</span><h2>The problem, in three steps</h2></div><p class="intro">Before any data or model: what the operator sees, what he does not, and what that costs.</p><div class="story"><div class="sc"><svg viewBox="0 0 300 170" role="img" aria-label="A distillation column with a tray temperature that is seen every second."><g fill="none" stroke="#13252E" stroke-width="2.5"><rect x="120" y="14" width="46" height="130" rx="23" fill="#fff"/><path d="M60 80 H120"/><path d="M143 144 V158 H230"/></g><g stroke="#B9C8CD" stroke-width="1.6" stroke-dasharray="4 4"><path d="M128 44 H158"/><path d="M128 64 H158"/><path d="M128 84 H158"/><path d="M128 104 H158"/><path d="M128 124 H158"/></g><circle cx="196" cy="108" r="15" fill="#fff" stroke="#0C7383" stroke-width="2"/><path d="M166 108 H181" stroke="#0C7383" stroke-width="2"/><text x="196" y="113" text-anchor="middle" font-size="12" font-weight="700" fill="#0C7383">TI</text><text x="60" y="72" font-size="13" fill="#55696F">feed</text><text x="236" y="162" font-size="13" fill="#55696F">bottoms</text><text x="218" y="100" font-size="13" fill="#55696F">seen every second</text></svg><h3>The operator sets a temperature, not the product</h3><p>He cannot set vapour pressure. He sets a temperature on one tray, and the controller holds it by moving steam. <b>He sees the temperature every second.</b></p></div><div class="sc"><svg viewBox="0 0 300 170" role="img" aria-label="A sample is taken once a shift and the result comes one to three hours later."><path d="M24 60 H276" stroke="#DCE5E7" stroke-width="2"/><g fill="#fff" stroke="#9C6414" stroke-width="2.5"><circle cx="50" cy="60" r="8"/><circle cx="176" cy="60" r="8"/></g><g fill="#D29A3A"><rect x="104" y="52" width="16" height="16" rx="3"/><rect x="230" y="52" width="16" height="16" rx="3"/></g><path d="M60 60 H102 M186 60 H228" stroke="#D29A3A" stroke-width="2.5" stroke-dasharray="6 5"/><text x="50" y="38" text-anchor="middle" font-size="12.5" fill="#9C6414" font-weight="600">sample</text><text x="112" y="38" text-anchor="middle" font-size="12.5" fill="#9C6414" font-weight="600">result</text><text x="82" y="88" text-anchor="middle" font-size="13" fill="#55696F">1–3 h</text><path d="M112 110 V120 H176 V110" fill="none" stroke="#A3402F" stroke-width="1.8"/><text x="150" y="146" text-anchor="middle" font-size="13" fill="#A3402F" font-weight="600">a change can wait 4–8 h to be seen</text></svg><h3>The product is measured in the laboratory</h3><p>About once a shift, and the result comes 1–3 hours after sampling. <b>A change in the column can wait 4–8 hours before anyone sees it.</b></p></div><div class="sc"><svg viewBox="0 0 300 170" role="img" aria-label="The operator runs far below the limit and pays for the gap in steam."><path d="M30 40 H270" stroke="#A3402F" stroke-width="2" stroke-dasharray="7 5"/><text x="270" y="32" text-anchor="end" font-size="12.5" fill="#A3402F" font-weight="600">the limit</text><path class="grow" d="M30 120 C70 112 100 126 140 118 S220 110 270 120" fill="none" stroke="#13252E" stroke-width="2.5" pathLength="1"/><path d="M150 46 V112 M144 54 l6 -8 l6 8 M144 104 l6 8 l6 -8" fill="none" stroke="#9C6414" stroke-width="2"/><text x="160" y="84" font-size="13" fill="#9C6414" font-weight="600">a wide gap, paid in steam</text><text x="30" y="146" font-size="13" fill="#55696F">where the operator runs</text></svg><h3>So he runs far below the limit</h3><p>He adjusts the one thing he can see to control the one thing he cannot, and keeps a wide gap. <b>He pays for it in steam and in lost product, every hour.</b></p></div></div></section>
+<section id="seat"><div class="sh"><span>2</span><h2>Take the engineer&#x27;s seat</h2></div><p class="intro">Before you read our answers, give yours. Three questions the project asked, <b>each with the number it found</b>. After them, the live model is yours to try.</p>
+  <div class="seat"><div class="play"></div>
+   <div class="end" hidden><p class="round">Your result</p><p class="brief" id="msg"></p><div class="tally"></div>
+    <p class="view-note">All three numbers are measured on a later operating campaign that the model never trained on.</p><div class="seatrow" style="margin-top:14px"><button class="btn" id="again" type="button">Play again</button></div></div>
+   <script type="application/json">{"title": "Take the engineer's seat", "cta": "Take the engineer's seat", "mode": "slider", "intro": "Before you read our answers, give yours. Three questions the project asked, **each with the number it found**. After them, the live model is yours to try.", "endmsg": "Each of these three numbers is one of the questions below.", "note": "All three numbers are measured on a later operating campaign that the model never trained on.", "rounds": [{"tag": "inputs", "short": "Inputs the model needs", "brief": "The plant logs <b>21 measurements</b> around the column.", "ask": "How many of them does the best model need?", "min": 1, "max": 21, "tick": 2, "step": 1, "dp": 0, "unit": "", "start": 10, "real": {"label": "the answer", "value": 2, "say": "The answer:"}, "after": "One tray temperature and the column pressure. Using all 21 makes it worse."}, {"tag": "physics", "short": "Error cut from 1/T", "brief": "Same model, same data. The temperature is given as <b>1/T</b>, the shape of Antoine's equation, in place of T.", "ask": "By how much does the error fall?", "min": 0, "max": 100, "tick": 10, "step": 1, "dp": 0, "unit": " %", "start": 50, "real": {"label": "the answer", "value": 32, "say": "The error falls by"}, "after": "No new variable: the physics changed the input, not the model."}, {"tag": "the warning", "short": "Error on flagged points", "brief": "The model <b>flags</b> the points that are outside the conditions it was tested on.", "ask": "How many times larger is its error on the points it flags?", "min": 1, "max": 15, "tick": 2, "step": 0.1, "dp": 1, "unit": "×", "start": 8, "real": {"label": "the answer", "value": 7.8, "say": "On the flagged points the error is"}, "after": "The warning points at the right samples."}]}</script></div>
+</section>
 <section id="try" aria-labelledby="try-h">
   <h2 id="try-h">Try the estimate</h2>
   <p class="intro">This calls the deployed model. Change the two readings, or pick one of the cases below —
@@ -307,127 +334,183 @@ footer p+p{margin-top:8px}
   </div>
 </section>
 
-<section aria-labelledby="why-h">
-  <div class="why">
-    <div>
-      <h2 id="why-h">Why estimate at all?</h2>
-      <p>The lab is the reference. A sample is taken about once a shift, and the result comes 1–3 hours
-        later — so a change in the column can wait 4–8 hours before anyone sees it.</p>
-      <p>Until then the operator cannot see where the product is, so they keep a wide gap below the
-        vapour-pressure limit and pay for it in steam and lost product. Many refineries also run an
-        online analyzer; the soft sensor covers the gaps between lab results, where there is no analyzer,
-        or when it is out of service.</p>
-    </div>
-    <svg class="timeline" viewBox="0 0 620 250" role="img" aria-labelledby="tl-title">
-      <title id="tl-title">One day: a lab sample each shift with the result two hours later, against a continuous estimate</title>
-      <g fill="#E9EFEF"><rect x="20" y="20" width="190" height="196" rx="6"/><rect x="215" y="20" width="190" height="196" rx="6" fill="#F0F4F4"/><rect x="410" y="20" width="190" height="196" rx="6"/></g>
-      <g font-size="16" fill="#4F646D" text-anchor="middle"><text x="115" y="43">Shift 1</text><text x="310" y="43">Shift 2</text><text x="505" y="43">Shift 3</text></g>
-      <text x="32" y="74" font-size="16" font-weight="600" fill="#0C7383">Soft sensor: an estimate at every reading</text>
-      <path d="M20 98 C70 88 110 110 160 100 S260 86 310 98 S410 112 460 96 S560 92 600 100" fill="none" stroke="#0C7383" stroke-width="3"/>
-      <text x="32" y="136" font-size="16" font-weight="600" fill="#6E4510">Lab: one sample per shift</text>
-      <g stroke="#9C6414" stroke-width="2" fill="none">
-        <circle cx="50" cy="160" r="7" fill="#FFFFFF"/><path d="M58 160 H96" stroke-dasharray="5 4"/>
-        <circle cx="245" cy="160" r="7" fill="#FFFFFF"/><path d="M253 160 H291" stroke-dasharray="5 4"/>
-        <circle cx="440" cy="160" r="7" fill="#FFFFFF"/><path d="M448 160 H486" stroke-dasharray="5 4"/>
-      </g>
-      <g fill="#9C6414"><rect x="96" y="152" width="16" height="16" rx="3"/><rect x="291" y="152" width="16" height="16" rx="3"/><rect x="486" y="152" width="16" height="16" rx="3"/></g>
-      <g font-size="14.5" fill="#6E4510" text-anchor="middle"><text x="74" y="186">1–3 h</text><text x="269" y="186">1–3 h</text><text x="464" y="186">1–3 h</text></g>
-      <path d="M104 198 V206 H299 V198" fill="none" stroke="#A3402F" stroke-width="1.8"/>
-      <text x="201" y="231" font-size="15" fill="#A3402F" text-anchor="middle">no new lab number for about 8 h</text>
-      <path d="M20 244 H600" stroke="#C9D5D9" stroke-width="1.5"/>
-    </svg>
-  </div>
-</section>
 
-<section id="found" aria-labelledby="found-h">
-  <h2 id="found-h">What the project found</h2>
-  <p class="intro">Trained on 163 lab samples from one operating campaign, then tested on 67 samples
-    from a later campaign that ran at less than half the reboiler duty. Never a random split: neighbouring
-    rows are near-copies.</p>
-  <div class="findings">
-    <div class="finding">
-      <h3>The physics changed the input, not the model</h3>
-      <p>Antoine's equation ties vapour pressure to 1/T. Giving the same simple model 1/T instead of T cut
-        the error by about a third.</p>
-      <table>
-        <thead><tr><th>Input</th><th>R²</th><th>MAE</th></tr></thead>
-        <tbody>
-          <tr><td>T and pressure</td><td>0.950</td><td>0.953</td></tr>
-          <tr class="best"><td>1/T and pressure</td><td>0.980</td><td>0.645</td></tr>
-        </tbody>
-      </table>
-      <p>Random forest (0.75) and XGBoost (0.90) on the same inputs did worse: they fit the old campaign
-        and missed the new one.</p>
-    </div>
-    <div class="finding">
-      <h3>Pressure needs temperature</h3>
-      <p>Pressure alone scores R² −0.50 — worse than guessing the average. With temperature it is
-        essential: boiling point depends on pressure, so a tray temperature moves when the product changes
-        or when the column pressure changes.</p>
-      <p>A 25-tray column simulation showed the same thing, and pointed to the lower section of the column
-        as the place to measure.</p>
-    </div>
-    <div class="finding">
-      <h3>It knows when to refuse</h3>
-      <p>Every answer carries a 95% range and an envelope check. On the later campaign, the 3 points it
-        flagged had a <b>7.8× larger error</b> than the rest.</p>
-      <p>The service's range held 63 of 67 lab values (94%). Adding the model's own spread, as in the
-        validation record, holds 64 (95.5%).</p>
-    </div>
-  </div>
+<section id="data"><div class="sh"><span>3</span><h2>One public record of an industrial column</h2></div><p class="intro">The data is public and is not committed to the repository. <b>The sensors are coded:</b> their positions on the column are not disclosed.</p><div class="sources"><div class="so" data-u="a"><span class="for">Training and test</span><h3>Industrial distillation tower dataset</h3><p class="ref">OpenMV.net</p><p class="big">253 lab samples</p><p class="unitl">21 real measurements, two operating campaigns</p><span class="lic">public dataset</span></div><div class="so" data-u="a"><span class="for">A check of the physics</span><h3>A reference column, written from scratch</h3><p class="ref">seven hydrocarbons, Wilson K-values, Wang–Henke solution</p><p class="big">25 stages</p><p class="unitl">swept over 50 operating cases</p><span class="lic">our own code</span></div></div></section>
+<section id="work"><div class="sh"><span>4</span><h2>Four questions: the data, the model, the result</h2></div><p class="intro">Each card is one question. <b>Grey is what we compare with, green-blue is our answer.</b> Press a card to open its data, its model and its result.</p>
+  <div class="plates"><button class="plate" type="button" aria-selected="true"><span class="tag">Q1-AY</span><span class="nm">Does physics belong in the model, or in its input?</span><span class="cols2"><i class="c" data-h="100"></i><i class="o" data-h="68"></i></span><span class="pv"><span><span>T</span>0.953</span><span class="o"><span>1/T</span>0.645</span></span><span class="gain">32 % LOWER ERROR</span></button><button class="plate" type="button" aria-selected="false"><span class="tag">Q2-AY</span><span class="nm">Twenty-one measurements are available. How many should the model use?</span><span class="cols2"><i class="c" data-h="100"></i><i class="o" data-h="26"></i></span><span class="pv"><span><span>21 inputs</span>2.520</span><span class="o"><span>2 inputs</span>0.645</span></span><span class="gain">74 % LOWER ERROR</span></button><button class="plate" type="button" aria-selected="false"><span class="tag">Q3-AY</span><span class="nm">Would a bigger model do better?</span><span class="cols2"><i class="c" data-h="92"></i><i class="o" data-h="100"></i></span><span class="pv"><span><span>XGBoost</span>0.90</span><span class="o"><span>Linear, 1/T</span>0.98</span></span><span class="gain">R², HIGHER IS BETTER</span></button><button class="plate" type="button" aria-selected="false"><span class="tag">Q4-AY</span><span class="nm">Does it know when not to be trusted?</span><span class="cols2"><i class="c" data-h="100"></i><i class="o" data-h="99"></i></span><span class="pv"><span><span>Claimed</span>95 %</span><span class="o"><span>Held</span>94 %</span></span><span class="gain">63 OF 67 LAB VALUES</span></button></div>
+  <div class="qx"><div class="tabs" role="tablist"></div><div class="qbody"></div><script type="application/json">[{"tab": "T or 1/T", "tabsub": "the shape of the input", "badge": "Q1", "q": "Does physics belong in the model, or in its input?", "why": "Antoine's equation ties vapour pressure to the inverse of temperature. The same simple model was given T, then 1/T.", "plate": {"compare": ["T", 0.953, "0.953"], "ours": ["1/T", 0.645, "0.645"], "gain": "32 % LOWER ERROR"}, "data": {"source": "The distillation tower record", "note": "Trained on one operating campaign, tested on a later one that ran at less than half the reboiler duty.", "matrix": [{"n": 163, "label": "lab samples to train", "on": false}, {"n": 67, "label": "from a later campaign, to test", "on": true}], "chips": [["2", "campaigns"], ["never", "a random split"]]}, "model": [{"kind": "data", "title": "Tray temperature and column pressure", "text": "Two readings the plant already has."}, {"kind": "physics", "title": "Antoine's shape", "text": "The temperature enters as 1/T."}, {"kind": "ai", "title": "A regularised linear model", "text": "With scaled inputs."}, {"kind": "out", "title": "The vapour pressure, now", "text": "With a 95 % range."}], "result": {"type": "bars", "title": "The physics changed the input, not the model", "unit": "mean absolute error on the later campaign · lower is better", "dp": 3, "rows": [{"label": "T and pressure", "value": 0.953, "kind": "compare"}, {"label": "1/T and pressure", "value": 0.645, "kind": "ours"}], "say": "0.953 with T, 0.645 with 1/T: a third less error, with no new variable. R² goes from 0.950 to 0.980."}, "test": "Split by operating campaign, never randomly: neighbouring rows are near-copies.", "means": "Before reaching for a bigger model, give a simple one the shape the physics already knows.", "limit": "Limit: shown across one change of operation, not many."}, {"tab": "Inputs", "tabsub": "two or twenty-one", "badge": "Q2", "q": "Twenty-one measurements are available. How many should the model use?", "why": "More inputs look safer. With few lab samples they are not.", "plate": {"compare": ["21 inputs", 2.52, "2.520"], "ours": ["2 inputs", 0.645, "0.645"], "gain": "74 % LOWER ERROR"}, "data": {"source": "The same record", "note": "21 real measurements after removing derived columns. Every one was tested alone, and all 210 pairs.", "chips": [["21", "measurements"], ["210", "pairs tried"], ["163", "training rows"]]}, "model": [{"kind": "data", "title": "All 21, then 7, then 2", "text": "The same model each time."}, {"kind": "physics", "title": "The pair the physics expects", "text": "A tray temperature and the column pressure."}, {"kind": "out", "title": "The vapour pressure", "text": "On the later campaign."}], "result": {"type": "bars", "title": "Two inputs beat twenty-one", "unit": "mean absolute error on the later campaign · lower is better", "dp": 3, "rows": [{"label": "All 21 raw columns", "value": 2.52, "kind": "compare"}, {"label": "7 hand-picked", "value": 1.162, "kind": "other"}, {"label": "2 raw", "value": 0.953, "kind": "other"}, {"label": "2, in Antoine's form", "value": 0.645, "kind": "ours"}], "say": "2.520 with all 21 columns, 0.645 with two.", "note": "Pressure alone scores an R² of −0.50, worse than guessing the mean; next to temperature it is essential."}, "test": "The same split by campaign for every set of inputs.", "means": "Fewer sensors means less calibration, less maintenance and fewer failure points.", "limit": "Limit: the best pair was found by searching the test campaign, so its score is not an unbiased estimate."}, {"tab": "A bigger model", "tabsub": "forest, boosting, or a line", "badge": "Q3", "q": "Would a bigger model do better?", "why": "Random forest and XGBoost were given the same inputs.", "plate": {"compare": ["XGBoost", 0.9, "0.90"], "ours": ["Linear, 1/T", 0.98, "0.98"], "gain": "R², HIGHER IS BETTER"}, "data": {"source": "The same record", "note": "253 lab samples in all: a small-data problem.", "chips": [["253", "lab samples"], ["2", "inputs"]]}, "model": [{"kind": "data", "title": "The same two inputs", "text": "Tray temperature and column pressure."}, {"kind": "ai", "title": "Three models", "text": "A random forest, XGBoost, and a regularised linear model on 1/T."}, {"kind": "out", "title": "The vapour pressure", "text": "On the later campaign."}], "result": {"type": "bars", "title": "The bigger models fit the old campaign and missed the new one", "unit": "R² on the later campaign · higher is better", "dp": 2, "rows": [{"label": "Random forest", "value": 0.75, "kind": "other"}, {"label": "XGBoost", "value": 0.9, "kind": "compare"}, {"label": "Linear model on 1/T", "value": 0.98, "kind": "ours"}], "say": "R² 0.98 for the linear model on 1/T, 0.90 for XGBoost, 0.75 for the random forest."}, "test": "All three on the same later campaign.", "means": "What was learnt is thermodynamic, not operational: that is why it survives the change of regime.", "limit": "Limit: 253 rows. Regularised linear models only."}, {"tab": "When to refuse", "tabsub": "the range and the warning", "badge": "Q4", "q": "Does it know when not to be trusted?", "why": "A caller who sees only a value will trust it unconditionally. Every answer carries a range and a warning.", "plate": {"compare": ["Claimed", 95, "95 %"], "ours": ["Held", 94, "94 %"], "gain": "63 OF 67 LAB VALUES"}, "data": {"source": "The later campaign", "note": "Each lab value is checked against the range the service gave for it.", "matrix": [{"n": 63, "label": "lab values inside the 95 % range", "on": true}, {"n": 4, "label": "outside", "on": false}], "chips": [["3", "points flagged as outside the conditions"], ["7.8×", "their error against the rest"]]}, "model": [{"kind": "ai", "title": "500 refits of the model", "text": "Their spread gives the 95 % range."}, {"kind": "physics", "title": "An operating envelope", "text": "A distance that flags unusual combinations of temperature and pressure."}, {"kind": "out", "title": "Three fields, not one", "text": "The value, its range, and whether to trust it."}], "result": {"type": "bars", "title": "The 95 % range holds", "unit": "share of lab values inside the range, % · the claim is 95", "dp": 1, "suffix": " %", "rows": [{"label": "Claimed", "value": 95, "kind": "compare"}, {"label": "The service's range", "value": 94, "kind": "ours", "say": "The service's range held 63 of 67 lab values: 94 %."}, {"label": "With the model's own spread added", "value": 95.5, "kind": "other", "say": "Adding the model's own spread, as in the validation record: 64 of 67, 95.5 %."}], "say": "63 of 67 lab values fall inside the service's range: 94 %, for a claim of 95 %."}, "test": "On the later campaign. The envelope was tested, not assumed: the error on flagged points is 7.8 times larger.", "means": "The estimate can be used between lab results, and it says when to wait for the lab.", "limit": "Limit: it under-predicts high values, so it is not an off-spec alarm."}]</script></div>
 </section>
-
-<section id="limits" aria-labelledby="limits-h">
-  <h2 id="limits-h">Where it stops</h2>
-  <p class="intro">An estimate between lab samples — not a replacement for the lab, and not a plant system.</p>
-  <ul class="limits">
-    <li><b>It under-predicts high values.</b> The error on the top 10% is 4.8× larger, so it is not an
-      off-spec alarm.</li>
-    <li><b>Small data.</b> 253 lab samples and two campaigns: it is shown across one change of operation,
-      not many.</li>
-    <li><b>Coded sensors.</b> The tray behind Temp9 is not disclosed; the simulation narrows it to the
-      lower section, not to one tray.</li>
-    <li><b>One number is optimistic.</b> The best input pair was found by searching the test campaign, so
-      its 0.950 is not an unbiased estimate.</li>
-    <li><b>A prototype.</b> No historian connection, no authentication, no monitoring, no automatic
-      retraining, no field validation.</li>
-    <li><b>Free hosting.</b> The first request after a quiet spell can take up to a minute.</li>
-  </ul>
-</section>
-
-<section aria-labelledby="more-h">
-  <h2 id="more-h">Go further</h2>
-  <div class="links">
-    <a href="https://github.com/EngMtaleb/chemai">Code on GitHub<small>The chemai package, tests and API</small></a>
-    <a href="https://github.com/EngMtaleb/chemai/tree/main/projects/p01_soft_sensor">Project write-up<small>Problem, findings, design decisions</small></a>
-    <a href="https://github.com/EngMtaleb/chemai/blob/main/docs/VALIDATION.md">Validation record<small>Where the model fails, and why</small></a>
-    <a href="https://github.com/EngMtaleb/chemai/blob/main/docs/EDA.md">Exploratory analysis<small>What the data showed first</small></a>
-    <a href="https://chemai-tr2c.onrender.com/docs">API documentation<small>Call the model from your own code</small></a>
-    <span class="soon" id="video">Video walkthrough<small>Coming soon on YouTube</small></span>
-  </div>
-</section>
+<section id="plant"><div class="sh"><span>5</span><h2>What a plant should record to use this</h2></div><p class="intro">Nothing here promises a gain. This is what the method needs. <b>Tick what your plant already records.</b></p><div class="plant"><div class="pr" role="checkbox" aria-checked="false" tabindex="0"><span class="box">✓</span><span><b>Lab results with their sampling time</b><br><span>the time the sample was taken, not the time it was typed in</span></span><span class="gets">→ an estimate that lines up with the readings</span></div><div class="pr" role="checkbox" aria-checked="false" tabindex="0"><span class="box">✓</span><span><b>Which tray each temperature is</b><br><span>the tag list, with positions on the column</span></span><span class="gets">→ inputs that the physics can check</span></div><div class="pr" role="checkbox" aria-checked="false" tabindex="0"><span class="box">✓</span><span><b>More than two operating campaigns</b><br><span>different duties, feeds and seasons</span></span><span class="gets">→ trust across more than one change of operation</span></div><div class="pr" role="checkbox" aria-checked="false" tabindex="0"><span class="box">✓</span><span><b>Samples at high values</b><br><span>near the limit, where it matters</span></span><span class="gets">→ a check where this model is weakest</span></div></div></section>
+<section id="limits"><div class="sh"><span>6</span><h2>Where the answers stop</h2></div><p class="intro">Every result here has a limit, and the limit is part of the result.</p><div class="alarms"><div class="alarm"><span class="p">LIMIT</span><span class="t">Model</span><span><b>It under-predicts high values.</b> The error on the top 10 % is 4.8× larger, so it is not an off-spec alarm.</span></div><div class="alarm"><span class="p">LIMIT</span><span class="t">Data</span><span><b>Small data.</b> 253 lab samples and two campaigns.</span></div><div class="alarm"><span class="p">LIMIT</span><span class="t">Data</span><span><b>Coded sensors.</b> The tray behind Temp9 is not disclosed; the simulation narrows it to the lower section, not to one tray.</span></div><div class="alarm"><span class="p">LIMIT</span><span class="t">Q2</span><span><b>One number is optimistic.</b> The best input pair was found by searching the test campaign.</span></div><div class="alarm"><span class="p">LIMIT</span><span class="t">Service</span><span><b>A prototype.</b> No historian connection, no authentication, no monitoring, no automatic retraining, no field validation.</span></div><div class="alarm"><span class="p">LIMIT</span><span class="t">Service</span><span><b>Free hosting.</b> The first request after a quiet spell can take up to a minute.</span></div></div></section>
+<section id="links"><div class="sh"><span>7</span><h2>The code, and where to go next</h2></div><p class="intro">A complete cycle from raw data to a service anyone can call, with a record of where the model fails.</p><div class="code"><a class="cd" href="https://github.com/EngMtaleb/chemai/tree/main/chemai"><code>chemai</code><h3>The package</h3><p>The model, the tests and the API.</p></a><a class="cd" href="https://github.com/EngMtaleb/chemai/blob/main/docs/VALIDATION.md"><code>docs/VALIDATION.md</code><h3>The validation record</h3><p>Where the model fails, and why.</p></a><a class="cd" href="https://github.com/EngMtaleb/chemai/blob/main/docs/EDA.md"><code>docs/EDA.md</code><h3>The exploratory analysis</h3><p>What the data showed first.</p></a></div><div class="keysnav" style="margin-top:18px"><a href="https://github.com/EngMtaleb/chemai/tree/main/projects/p01_soft_sensor">The write-up<small>problem, findings, design decisions</small></a><a href="https://chemai-tr2c.onrender.com/docs">API documentation<small>call the model from your own code</small></a><a href="../">All projects<small>chemai</small></a></div></section>
 </main>
-
-<footer>
-  <p>Built by Eng. Mohammed Taleb, chemical engineer — <a href="https://www.linkedin.com/in/mohammed-taleb-4b4195115/">LinkedIn</a>.
-    Data: the public <a href="https://openmv.net/info/distillation-tower">distillation-tower dataset</a> from OpenMV.net.</p>
-  <p>Implementation assisted by AI tools; the engineering framing, interpretation and validation are the author's.</p>
-</footer>
+<footer><p>Data: the public distillation-tower dataset from OpenMV.net. A deployed prototype, not a plant system.</p><p>Implementation assisted by AI tools; the engineering framing, interpretation and validation are the author's.</p></footer>
 </div>
+<script>
+(function(){
+var C={ours:"#0C7383",compare:"#8A9AA0",other:"#5FA3AC",alt:"#9C6414",ink:"#13252E",muted:"#4F646D",line:"#D2DEE1"};
+function el(t,a,h){var s="<"+t;for(var k in a){s+=" "+k+'="'+a[k]+'"';}return s+">"+(h==null?"":h)+"</"+t+">";}
+function num(v,dp){return dp==null?String(v):v.toFixed(dp);}
+function bars(r,box,say){
+  var top=Math.max.apply(null,r.rows.map(function(x){return x.value;})),h='<div class="rows">';
+  r.rows.forEach(function(x,k){h+='<div class="row '+(x.kind||"other")+'" tabindex="0" data-k="'+k+'"><span class="lab">'+x.label+'</span><span class="track"><span class="fill" data-w="'+(100*x.value/top)+'"></span><span class="val">'+(x.text||num(x.value,r.dp))+(r.suffix||"")+'</span></span></div>';});
+  box.innerHTML=h+"</div>";
+  box.querySelectorAll(".row").forEach(function(e){var f=function(){var x=r.rows[+e.dataset.k];say(x.say||(x.label+": "+(x.text||num(x.value,r.dp))+(r.suffix||"")+"."));};e.addEventListener("mouseenter",f);e.addEventListener("focus",f);e.addEventListener("click",f);});
+  requestAnimationFrame(function(){requestAnimationFrame(function(){box.querySelectorAll(".fill").forEach(function(f){f.style.width="calc("+f.dataset.w+"% - "+(0.84*f.dataset.w)+"px)";});});});
+}
+function axis(W,H,m,y0,y1,ticks,dp,suffix){
+  var s="";ticks.forEach(function(t){var y=m.t+(H-m.t-m.b)*(1-(t-y0)/(y1-y0));
+    s+=el("line",{x1:m.l,x2:W-m.r,y1:y,y2:y,stroke:t===0?C.muted:C.line,"stroke-width":1});
+    s+=el("text",{x:m.l-8,y:y+4,"text-anchor":"end","font-size":13,fill:C.muted},num(t,dp)+(suffix||""));});return s;}
+function lines(r,box,say){
+  var W=760,H=270,m={l:48,r:150,t:14,b:44},n=r.x.length,y0=r.min||0,y1=r.max;
+  var X=function(i){return m.l+(W-m.l-m.r)*(n===1?0.5:i/(n-1));},Y=function(v){return m.t+(H-m.t-m.b)*(1-(v-y0)/(y1-y0));};
+  var s=axis(W,H,m,y0,y1,r.ticks,r.tdp,r.suffix);
+  r.x.forEach(function(t,i){s+=el("text",{x:X(i),y:H-m.b+20,"text-anchor":"middle","font-size":13.5,fill:C.muted},t);});
+  s+=el("text",{x:(m.l+W-m.r)/2,y:H-4,"text-anchor":"middle","font-size":13.5,fill:C.muted},r.xlabel);
+  r.series.forEach(function(q,j){var col=C[q.kind]||C.other,d="",last=null;
+    q.values.forEach(function(v,i){if(v==null)return;d+=(d?"L":"M")+X(i)+" "+Y(v);last=[X(i),Y(v)];});
+    var len=2000;s+=el("path",{d:d,fill:"none",stroke:col,"stroke-width":q.kind==="ours"?3:2,"stroke-linejoin":"round","stroke-dasharray":len,"stroke-dashoffset":len,style:"transition:stroke-dashoffset 1.2s ease-out "+(0.15*j)+"s","class":"ln"});
+    q.values.forEach(function(v,i){if(v==null)return;s+=el("circle",{cx:X(i),cy:Y(v),r:5,fill:"#fff",stroke:col,"stroke-width":2,"class":"pt"});
+      s+=el("circle",{cx:X(i),cy:Y(v),r:14,fill:"transparent","class":"hit",tabindex:0,"data-s":j,"data-i":i});});
+    s+=el("text",{x:last[0]+10,y:last[1]+(q.dy||0)+4,"font-size":14,"font-weight":q.kind==="ours"?700:500,fill:C.ink},q.name);});
+  box.innerHTML=el("svg",{"class":"chart",viewBox:"0 0 "+W+" "+H,role:"img","aria-label":r.title},s);
+  requestAnimationFrame(function(){requestAnimationFrame(function(){box.querySelectorAll(".ln").forEach(function(p){p.style.strokeDashoffset=0;});});});
+  box.querySelectorAll(".hit").forEach(function(e){var f=function(){var q=r.series[+e.dataset.s],i=+e.dataset.i,t=r.x[i]+" "+r.xunit+" · ";
+    t+=r.series.filter(function(z){return z.values[i]!=null;}).map(function(z){return z.name+" "+num(z.values[i],r.dp)+(r.suffix||"");}).join(", ")+".";say(t);};
+    e.addEventListener("mouseenter",f);e.addEventListener("focus",f);e.addEventListener("click",f);});
+}
+function dots(r,box,say){
+  var W=760,rowH=58,m={l:150,r:30,t:34,b:16},H=m.t+m.b+rowH*r.rows.length,x0=r.min,x1=r.max;
+  var X=function(v){return m.l+(W-m.l-m.r)*(v-x0)/(x1-x0);},s="";
+  r.ticks.forEach(function(t){s+=el("line",{x1:X(t),x2:X(t),y1:m.t-6,y2:H-m.b,stroke:t===0?C.muted:C.line,"stroke-width":1});
+    s+=el("text",{x:X(t),y:m.t-12,"text-anchor":"middle","font-size":13,fill:C.muted},(t>0&&!r.plain?"+":"")+t+(r.suffix||""));});
+  r.rows.forEach(function(row,k){var y=m.t+rowH*(k+0.5);
+    s+=el("text",{x:m.l-16,y:y+5,"text-anchor":"end","font-size":15,"font-weight":600,fill:C.ink},row.label);
+    var vs=row.marks.map(function(q){return q.value;});s+=el("line",{x1:X(Math.min.apply(null,vs)),x2:X(Math.max.apply(null,vs)),y1:y,y2:y,stroke:C.line,"stroke-width":2});
+    row.marks.forEach(function(q,j){var col=C[q.kind]||C.other,meas=q.kind==="ink";
+      s+=meas?el("rect",{x:X(q.value)-2,y:y-17,width:4,height:34,fill:C.ink,"class":"pt"}):el("circle",{cx:X(q.value),cy:y,r:q.kind==="ours"?9:7,fill:col,stroke:"#fff","stroke-width":2,"class":"pt"});
+      s+=el("circle",{cx:X(q.value),cy:y,r:15,fill:"transparent","class":"hit",tabindex:0,"data-k":k,"data-j":j});});});
+  box.innerHTML=el("svg",{"class":"chart",viewBox:"0 0 "+W+" "+H,role:"img","aria-label":r.title},s)+'<div class="keys">'+r.keys.map(function(q){return '<span><i class="o" style="background:'+(q.kind==="ink"?C.ink:C[q.kind])+(q.kind==="ink"?";border-radius:1px;width:4px;height:14px;vertical-align:-3px":"")+'"></i>'+q.name+'</span>';}).join("")+"</div>";
+  box.querySelectorAll(".hit").forEach(function(e){var f=function(){var row=r.rows[+e.dataset.k],q=row.marks[+e.dataset.j],me=row.marks[0];
+    if(r.plain){say(row.say||(row.label+": "+row.marks.map(function(z){return z.name+" "+num(z.value,r.dp)+(r.suffix||"");}).join(", ")+"."));return;}
+    say(row.label+" · "+q.name+": "+(q.value>0?"+":"")+num(q.value,r.dp)+(q===me?" (what the unit measured).":", "+num(Math.abs(q.value-me.value),r.dp)+" away from the measured "+(me.value>0?"+":"")+num(me.value,r.dp)+"."));};
+    e.addEventListener("mouseenter",f);e.addEventListener("focus",f);e.addEventListener("click",f);});
+}
+function scatter(d,box,say){
+  var W=520,H=300,m={l:44,r:14,t:10,b:42},X=function(v){return m.l+(W-m.l-m.r)*(v-d.x[0])/(d.x[1]-d.x[0]);},Y=function(v){return m.t+(H-m.t-m.b)*(1-(v-d.y[0])/(d.y[1]-d.y[0]));},s="";
+  d.yt.forEach(function(t){s+=el("line",{x1:m.l,x2:W-m.r,y1:Y(t),y2:Y(t),stroke:C.line});s+=el("text",{x:m.l-7,y:Y(t)+4,"text-anchor":"end","font-size":12.5,fill:C.muted},t);});
+  d.xt.forEach(function(t){s+=el("text",{x:X(t),y:H-m.b+18,"text-anchor":"middle","font-size":12.5,fill:C.muted},t);});
+  s+=el("text",{x:(m.l+W-m.r)/2,y:H-4,"text-anchor":"middle","font-size":13,fill:C.muted},d.xlabel);
+  s+=el("text",{x:12,y:m.t+6,"font-size":13,fill:C.muted,transform:"rotate(-90 12 "+(m.t+6)+")","text-anchor":"end"},d.ylabel);
+  d.pts.forEach(function(p,i){s+=el("circle",{cx:X(p[0]),cy:Y(p[1]),r:4.2,fill:C.compare,"fill-opacity":.55,stroke:"#fff","stroke-width":1,"class":"pt hit",tabindex:-1,"data-g":p[2],"data-i":i});});
+  box.innerHTML=el("svg",{"class":"chart",viewBox:"0 0 "+W+" "+H,role:"img","aria-label":d.label},s);
+  var all=box.querySelectorAll("circle.pt");
+  function light(g,i){var n=0;all.forEach(function(c){var on=c.dataset.g==g;if(on)n++;c.setAttribute("fill",on?C.ours:C.compare);c.setAttribute("fill-opacity",on?1:.3);c.setAttribute("r",on?5.5:4.2);});
+    var p=d.pts[i];say("Catalyst "+g+": "+n+" runs. This run: catalyst-to-oil "+p[0].toFixed(1)+", conversion "+p[1].toFixed(1)+" wt%.");}
+  all.forEach(function(c){var f=function(){light(c.dataset.g,+c.dataset.i);};c.addEventListener("mouseenter",f);c.addEventListener("click",f);});
+  light(d.first,d.pts.map(function(p){return p[2];}).indexOf(d.first));
+}
+document.querySelectorAll(".qx").forEach(function(box){
+  var V=JSON.parse(box.querySelector("script[type='application/json']").textContent),tabs=box.querySelector(".tabs"),body=box.querySelector(".qbody"),timer=[];
+  function show(i){var v=V[i];timer.forEach(clearTimeout);timer=[];
+    tabs.querySelectorAll(".tab").forEach(function(t,j){t.setAttribute("aria-selected",j===i?"true":"false");});
+    var d=v.data,h='<div class="qhead"><div class="qbadge">'+v.badge+'</div><div><p class="qtext">'+v.q+'</p><p class="qwhy">'+v.why+'</p></div></div><div class="steps">';
+    h+='<div class="step"><h4><b>1</b>The data</h4><p class="src">'+d.source+'</p><p class="srcnote">'+d.note+'</p>';
+    if(d.scatter){h+='<div class="dviz" style="margin-top:12px"></div><p class="say dsay" style="margin-top:8px;font-size:14.5px;min-height:0"></p>';}
+    if(d.matrix){h+='<div class="matrix">'+d.matrix.map(function(g){return new Array(g.n+1).join('<i'+(g.on?' class="on"':'')+'></i>');}).join("")+'</div><div class="mkey">'+d.matrix.map(function(g){return '<span><i style="background:'+(g.on?C.ours:"#B9C6CB")+'"></i>'+g.n+" "+g.label+'</span>';}).join("")+"</div>";}
+    h+='<div class="chips">'+d.chips.map(function(c){return '<span class="chip2"><b>'+c[0]+'</b>'+c[1]+'</span>';}).join("")+'</div></div>';
+    h+='<div class="step"><h4><b>2</b>The model</h4><div class="flow">'+v.model.map(function(k,j){return (j?'<div class="arrow"><svg viewBox="0 0 14 20"><path d="M7 0 V15 M2 10 L7 16 L12 10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div>':'')+'<div class="blk '+k.kind+'"><span class="kind">'+({data:"data",physics:"physics",ai:"AI",opt:"optimiser",out:"answer"})[k.kind]+'</span><b>'+k.title+'</b>'+k.text+'</div>';}).join("")+'</div></div>';
+    var r=v.result;h+='<div class="step wide"><h4><b>3</b>The result</h4><p class="rtitle">'+r.title+'</p><p class="runit">'+r.unit+'</p><div class="rviz"></div><p class="say" aria-live="polite"></p>'+(r.note?'<p class="view-note">'+r.note+'</p>':'')+'</div>';
+    if(v.test){h+='<div class="step"><h4><b>4</b>How it was tested</h4><p class="tst">'+v.test+'</p></div><div class="step"><h4><b>5</b>What it means, and its limit</h4><p class="tst">'+v.means+'</p><p class="tst lim">'+v.limit+'</p></div>';}
+    h+='</div>';
+    body.innerHTML=h;
+    body.querySelectorAll(".blk").forEach(function(e,j){timer.push(setTimeout(function(){e.classList.add("in");},120+220*j));});
+    var sayEl=body.querySelector(".step.wide .say"),say=function(t){sayEl.textContent=t;};say(r.say);
+    ({bars:bars,lines:lines,dots:dots})[r.type](r,body.querySelector(".rviz"),say);
+    if(d.scatter){var ds=body.querySelector(".dsay");scatter(d.scatter,body.querySelector(".dviz"),function(t){ds.textContent=t;});}
+  }
+  V.forEach(function(v,i){var t=document.createElement("button");t.type="button";t.className="tab";t.setAttribute("role","tab");t.innerHTML=v.tab+"<small>"+v.tabsub+"</small>";t.addEventListener("click",function(){show(i);});tabs.appendChild(t);});
+  show(0);
+});
+})();
+</script>
 
 <script>
-// Paste the YouTube link here once the episode is published.
-const VIDEO_URL = "";
+(function(){
+/* the mimic: pellets lose activity, a control run is rare, the sensor follows */
+var pel=[].slice.call(document.querySelectorAll(".mimic .pid g circle")).filter(function(c){return c.getAttribute("r")==="7";});
+pel.forEach(function(c){c.classList.add("pel");});
+var W=600,H=92,N=150,truth=[],old=[],ai=[],t=0,a=1,held=1,svg=document.getElementById("trend");
+function path(v,c,w,d){return '<polyline fill="none" stroke="'+c+'" stroke-width="'+w+'"'+(d?' stroke-dasharray="'+d+'"':'')+' points="'+v.map(function(y,i){return (W-(v.length-1-i)*(W/N)).toFixed(1)+","+(H-8-(y-0.3)/0.75*(H-16)).toFixed(1);}).join(" ")+'"/>';}
+function tick(){t++;a-=0.0042+0.002*Math.sin(t/9);var fresh=false;if(a<0.42){a=1;fresh=true;}
+  if(t%34===0||fresh){held=a;}
+  truth.push(a);old.push(held);ai.push(a+0.018*Math.sin(t*1.7)+0.012*Math.cos(t*0.6));
+  [truth,old,ai].forEach(function(v){if(v.length>N)v.shift();});
+  svg.innerHTML=path(old,"#D29A3A",2,"5 4")+path(truth,"#13252E",1.6)+path(ai,"#0C7383",2.6);
+  document.getElementById("rt").textContent=a.toFixed(2);document.getElementById("ro").textContent=held.toFixed(2);document.getElementById("ra").textContent=ai[ai.length-1].toFixed(2);
+  var dead=Math.round((1-a)/0.58*pel.length*0.8);pel.forEach(function(c,i){c.setAttribute("fill",(i*7%pel.length)<dead?"#C9A66B":"#FFFFFF");});
+}
+if(svg){for(var i=0;i<N;i++)tick();setInterval(tick,140);}
+
+/* take the seat */
+var S=document.getElementById("seat");
+if(S){var R=JSON.parse(S.querySelector("script[type='application/json']").textContent),k=0,log=[],play=S.querySelector(".play"),end=S.querySelector(".end");
+  function fv(r,v){return (r.sign&&v>0?"+":"")+v.toFixed(r.dp==null?1:r.dp)+(r.unit||"");}
+  function trend(m){var W=300,H=110,P=function(v,o){return v.map(function(y,i){return (6+i*(W-12)/(v.length-1)).toFixed(1)+","+(o+40-y*36).toFixed(1);}).join(" ");};
+    return '<svg viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" role="img" aria-label="Controller output and measurement"><polyline fill="none" stroke="#0C7383" stroke-width="1.8" points="'+P(m.op,6)+'"/><polyline fill="none" stroke="#13252E" stroke-width="1.8" points="'+P(m.pv,58)+'"/></svg><span style="font-size:13px;color:#55696F"><b style="color:#0C7383">—</b> controller output &nbsp; <b style="color:#13252E">—</b> measurement</span>';}
+  function head(r){return '<p class="round">Round '+(k+1)+' of '+R.rounds.length+(r.tag?' · '+r.tag:'')+'</p><p class="brief">'+r.brief+'</p><p class="ask">'+r.ask+'</p>';}
+  function nextBtn(){var nx=play.querySelector("#next");nx.hidden=false;nx.textContent=k<R.rounds.length-1?"Next":"See the result";nx.addEventListener("click",function(){k++;if(k<R.rounds.length)load();else finish();});}
+  function slider(r){var lo=r.min,hi=r.max,val,locked=false,X=function(v){return 100*(v-lo)/(hi-lo);};
+    var h=head(r)+'<div class="scale"><div class="rail"></div>';for(var v=lo;v<=hi+1e-9;v+=r.tick){h+='<div class="tick" style="left:'+X(v)+'%"></div><div class="tl" style="left:'+X(v)+'%">'+fv({sign:r.sign,dp:r.tdp||0,unit:""},v)+'</div>';}
+    h+=(r.ref?'<div class="mk lab" style="left:'+X(r.ref.value)+'%"><i></i><em>'+r.ref.label+' '+fv(r,r.ref.value)+'</em></div>':'')+'<div class="mk real hide"><i></i><em></em></div>'+(r.ai?'<div class="mk ai hide"><i></i><em></em></div>':'')+'<div class="mk you" tabindex="0" role="slider" aria-label="Your answer"><i></i><em></em></div></div>';
+    h+='<div class="seatrow"><button class="btn primary" id="lock" type="button">Lock it in</button><button class="btn primary" id="next" type="button" hidden></button></div><p class="verdict" aria-live="polite">Drag the dark marker to your answer, then lock it in.</p>';
+    play.innerHTML=h;var sc=play.querySelector(".scale"),you=sc.querySelector(".you"),real=sc.querySelector(".real"),aim=sc.querySelector(".ai");
+    function set(v){var st=r.step||0.1;val=Math.max(lo,Math.min(hi,Math.round(v/st)*st));you.style.left=X(val)+"%";you.querySelector("em").textContent="you "+fv(r,val);}
+    set(r.start==null?(lo+hi)/2:r.start);
+    function mv(ev){if(locked)return;var bb=sc.getBoundingClientRect();set(lo+(hi-lo)*(ev.clientX-bb.left)/bb.width);}
+    var drag=false;sc.addEventListener("pointerdown",function(ev){drag=true;mv(ev);});window.addEventListener("pointermove",function(ev){if(drag)mv(ev);});window.addEventListener("pointerup",function(){drag=false;});
+    you.addEventListener("keydown",function(ev){if(locked)return;var st=r.step||0.1;if(ev.key==="ArrowLeft")set(val-st);if(ev.key==="ArrowRight")set(val+st);});
+    play.querySelector("#lock").addEventListener("click",function(){locked=true;var me=Math.abs(val-r.real.value);
+      real.style.left=X(r.real.value)+"%";real.querySelector("em").textContent=r.real.label+" "+fv(r,r.real.value);real.classList.remove("hide");
+      var t=r.real.say+" "+fv(r,r.real.value)+". You were "+fv({dp:r.dp,unit:r.unit},me)+" away";
+      if(r.ai){aim.style.left=X(r.ai.value)+"%";aim.querySelector("em").textContent=r.ai.label+" "+fv(r,r.ai.value);setTimeout(function(){aim.classList.remove("hide");},500);
+        var ae=Math.abs(r.ai.value-r.real.value);t+=", "+r.ai.label+" "+ae.toFixed(2)+(r.ref?", "+r.ref.label+" "+fv({dp:r.dp,unit:""},Math.abs(r.ref.value-r.real.value)):"")+". "+(me<ae?"You beat the model on this one.":"The model was closer.");}else{t+=".";}
+      play.querySelector(".verdict").textContent=t+(r.after?" "+r.after:"");log.push({q:r.short,you:fv(r,val),ans:fv(r,r.real.value),d:me});play.querySelector("#lock").hidden=true;nextBtn();});}
+  function pick(r){var o=r.options.slice();if(Math.random()<0.5)o.reverse();
+    var h=head(r)+'<div class="opts">'+o.map(function(x,i){return '<div class="opt" data-i="'+i+'"><span class="nm">'+String.fromCharCode(65+i)+(x.name?' · '+x.name:'')+'</span>'+(x.trend?trend(x.trend):'')+(x.audio?'<audio controls preload="none" src="'+x.audio+'"></audio>':'')+'<button class="btn choose" type="button">'+r.choose+'</button><span class="rev"></span></div>';}).join("")+'</div><div class="seatrow"><button class="btn primary" id="next" type="button" hidden></button></div><p class="verdict" aria-live="polite">'+r.hint+'</p>';
+    play.innerHTML=h;play.querySelectorAll(".opt").forEach(function(el){el.querySelector(".choose").addEventListener("click",function(){var mine=o[+el.dataset.i];
+      play.querySelectorAll(".opt").forEach(function(e2){var x=o[+e2.dataset.i];e2.classList.add(x.correct?"right":"wrong");e2.querySelector(".rev").textContent=x.reveal;e2.querySelector(".choose").hidden=true;});
+      play.querySelectorAll("audio").forEach(function(au){au.pause();});
+      play.querySelector(".verdict").textContent=(mine.correct?"Correct. ":"Not this one. ")+r.after;log.push({q:r.short,you:mine.correct?"right":"wrong",ans:r.answer,ok:mine.correct});nextBtn();});});}
+  function load(){(R.mode==="pick"?pick:slider)(R.rounds[k]);}
+  function finish(){play.hidden=true;end.hidden=false;var msg;
+    if(R.mode==="pick"){var n=log.filter(function(x){return x.ok;}).length;msg="You got "+n+" of "+log.length+". "+R.endmsg;}
+    else if(R.avg){var avg=log.reduce(function(x,y){return x+y.d;},0)/log.length;end.querySelector("#sy").textContent=avg.toFixed(2);msg=(avg<R.avg?"You beat the model over the three rounds. ":"Over the three rounds the model was closer. ")+R.endmsg;}
+    else{msg=R.endmsg;}
+    end.querySelector("#msg").textContent=msg;end.querySelector(".tally").innerHTML=log.map(function(x){return '<div><span>'+x.q+'</span><b>you: '+x.you+'</b><b class="ans">answer: '+x.ans+'</b></div>';}).join("");}
+  end.querySelector("#again").addEventListener("click",function(){k=0;log=[];play.hidden=false;end.hidden=true;load();});
+  load();}
+
+/* faceplates drive the shared question panel */
+var plates=[].slice.call(document.querySelectorAll(".plate")),tabs=function(){return document.querySelectorAll(".qx .tab");};
+plates.forEach(function(p,i){p.addEventListener("click",function(){plates.forEach(function(q,j){q.setAttribute("aria-selected",j===i?"true":"false");});tabs()[i].click();
+  if(p.dataset.scroll!=="0")document.querySelector(".qx").scrollIntoView({behavior:"smooth",block:"nearest"});});});
+var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.querySelectorAll(".cols2 i").forEach(function(b){b.style.height=b.dataset.h+"%";});}});},{threshold:.3});
+var pl=document.querySelector(".plates");if(pl)io.observe(pl);
+var st=[].slice.call(document.querySelectorAll(".top a.step")),spy=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){st.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+x.target.id);});}});},{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("main section").forEach(function(s){spy.observe(s);});
+var seen=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting)x.target.classList.add("seen");});},{threshold:.35});document.querySelectorAll(".sc").forEach(function(s){seen.observe(s);});
+document.querySelectorAll(".fbtn").forEach(function(f){f.addEventListener("click",function(){document.querySelectorAll(".fbtn").forEach(function(g){g.setAttribute("aria-pressed",g===f?"true":"false");});
+  document.querySelectorAll(".so").forEach(function(s){s.classList.toggle("dim",f.dataset.u!=="all"&&s.dataset.u!==f.dataset.u);});});});
+document.querySelectorAll(".pr").forEach(function(r){var t=function(){var on=r.classList.toggle("on");r.setAttribute("aria-checked",on);};r.addEventListener("click",t);r.addEventListener("keydown",function(ev){if(ev.key===" "||ev.key==="Enter"){ev.preventDefault();t();}});});
+})();
+</script>
+<script>
 const API = "https://chemai-tr2c.onrender.com";
 
 const $ = (id) => document.getElementById(id);
 
-if (VIDEO_URL) {
-  const a = document.createElement("a");
-  a.href = VIDEO_URL;
-  a.innerHTML = "Video walkthrough<small>The full episode on YouTube</small>";
-  $("video").replaceWith(a);
-}
 
 function setStatus(kind, text) {
   $("led").className = "led " + kind;
@@ -509,6 +592,4 @@ document.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", ()
 }));
 [$("t"), $("p")].forEach((el) => el.addEventListener("keydown", (e) => { if (e.key === "Enter") estimate(); }));
 health();
-</script>
-</body>
-</html>
+</script></body></html>

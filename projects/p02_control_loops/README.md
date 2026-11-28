@@ -1,6 +1,36 @@
 # Project 2 — Control Loop Performance
 
-**Which ten loops do I fix this week, and who fixes them?**
+<p align="center">
+  <a href="https://engmtaleb.github.io/chemai/control-loops/"><img src="../../control-loops/og.png" width="860" alt="A flow control loop: a transmitter, a controller and a control valve. The setpoint, the measurement and the controller output feed a diagnosis that names a sticky valve; the trend shows the oscillation it causes."></a>
+</p>
+
+<p align="center">
+  <b>Which ten loops do I fix this week, and who fixes them?</b><br>
+  A diagnosis of PID loops from what a plant historian stores, tested on 58 labelled real loops.
+</p>
+
+<p align="center">
+  <a href="https://engmtaleb.github.io/chemai/control-loops/"><b>🌐&nbsp; Project page</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://youtu.be/BzPoTwKvNgE"><b>🎬&nbsp; Watch the episode</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://chemai-tr2c.onrender.com/loops/"><b>⚡&nbsp; Live service</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="VALIDATION.md"><b>🧪&nbsp; Validation record</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="experiments/"><b>📓&nbsp; Experiments</b></a>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h2>0.60 → 0.80</h2>F1 on the 58 real loops<br><sub>the physics rule → a CNN with the valve's physics</sub></td>
+    <td align="center" width="25%"><h2>22 of 26</h2>sticky valves caught by the best method<br><sub>the rule: 12</sub></td>
+    <td align="center" width="25%"><h2>29</h2>methods compared with the rule on the same loops</td>
+    <td align="center" width="25%"><h2>13×</h2>priority of the true root cause over the next loop<br><sub>Eastman, 30 loops</sub></td>
+  </tr>
+</table>
+
+---
 
 A refinery runs hundreds of PID loops. A sticking valve makes one oscillate, the oscillation spreads
 through the unit, and by Monday morning ten loops look faulty. Nine of them are victims. The common
@@ -10,12 +40,6 @@ which is how weeks get spent on a mechanical problem.
 This project diagnoses loops from what a plant historian actually stores: the setpoint, the
 measurement and the controller output. It answers with **the fault, the evidence, a confidence band,
 the action, and the owner** — or it says the data cannot support an answer.
-
-**Episode:** [the full walkthrough on YouTube](https://youtu.be/BzPoTwKvNgE) — the data, every
-model and the results, step by step.
-**Live service:** [chemai-tr2c.onrender.com/loops/](https://chemai-tr2c.onrender.com/loops/) — four
-worked examples whose fault is known, or upload your own CSV.
-**Validation record:** [`VALIDATION.md`](VALIDATION.md) · **Experiments:** [`experiments/`](experiments/)
 
 *Notation:* SP the setpoint · CV the measured variable (PV in historian files) · CO the controller
 output (OP) · MV the valve position, which historians rarely keep.

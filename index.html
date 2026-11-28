@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>chemai — Mohammed Taleb</title>
-<meta name="description" content="AI systems for industrial process problems, built by a chemical engineer: a distillation soft sensor that estimates a lab result before the lab answers, AI for a seawater RO plant that runs on the sun, and a model that hears when a pump goes wrong — each with its limits published.">
+<meta name="description" content="AI systems for industrial process problems, built by a chemical engineer: a distillation soft sensor that estimates a lab result before the lab answers, a diagnosis of control loops, AI for a seawater RO plant that runs on the sun, and a model that hears when a pump goes wrong — each with its limits published.">
 <meta property="og:title" content="chemai — AI for process problems">
 <meta property="og:description" content="A distillation soft sensor — physics-shaped inputs, honest testing, published limits.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -89,7 +89,7 @@ footer p+p{margin-top:6px}
 
 <section aria-labelledby="projects-h">
   <h2 id="projects-h">Projects</h2>
-  <p class="intro">The estimate runs as a live service. Free hosting: the first request after a quiet spell can take up to a minute.</p>
+  <p class="intro">Every project has the same page, in the same seven steps: the problem, a question to try yourself, the data, the questions with their models and results, what a plant should record, the limits, and the code.</p>
 
   <article class="project">
     <svg class="glyph" viewBox="0 0 96 96" aria-hidden="true">
@@ -109,7 +109,29 @@ footer p+p{margin-top:6px}
     </div>
     <div class="go">
       <a class="btn primary" href="soft-sensor/">Open the project</a>
-      <a class="btn" href="soft-sensor/#try">Try the estimate</a>
+      <a class="btn" href="https://github.com/EngMtaleb/chemai/tree/main/projects/p01_soft_sensor">Code and write-up</a>
+    </div>
+  </article>
+
+  <article class="project">
+    <svg class="glyph" viewBox="0 0 96 96" aria-hidden="true">
+      <path d="M48 14 L77 31 V65 L48 82 L19 65 V31 Z" fill="#E2EFF0" stroke="#0C7383" stroke-width="3"/>
+      <path d="M30 52 H40 L56 40 V64 L40 52 M56 52 H66" fill="none" stroke="#0C7383" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M40 40 V64" fill="none" stroke="#0C7383" stroke-width="3"/>
+    </svg>
+    <div>
+      <p class="num">Project 2</p>
+      <h3>Control loop performance</h3>
+      <p>Which ten loops do I fix this week, and who fixes them? A diagnosis of PID loops from what a plant historian stores,
+        tested on real loops from two public archives.</p>
+      <ul class="facts">
+        <li><b>0.60 → 0.80</b>F1 on 58 labelled real loops, the rule → the best method</li>
+        <li><b>22 of 26</b>sticky valves caught</li>
+      </ul>
+    </div>
+    <div class="go">
+      <a class="btn primary" href="control-loops/">Open the project</a>
+      <a class="btn" href="https://github.com/EngMtaleb/chemai/tree/main/projects/p02_control_loops">Code and write-up</a>
     </div>
   </article>
 
@@ -130,8 +152,8 @@ footer p+p{margin-top:6px}
       </ul>
     </div>
     <div class="go">
-      <a class="btn primary" href="ai-for-ro/">Open the deck</a>
-      <a class="btn" href="https://github.com/EngMtaleb/chemai/tree/main/projects/p03_ai_for_ro">Code and notebooks</a>
+      <a class="btn primary" href="ai-for-ro/">Open the project</a>
+      <a class="btn" href="https://github.com/EngMtaleb/chemai/tree/main/projects/p03_ai_for_ro">Code and write-up</a>
     </div>
   </article>
 
@@ -151,8 +173,8 @@ footer p+p{margin-top:6px}
       </ul>
     </div>
     <div class="go">
-      <a class="btn primary" href="machine-sound/">Open the deck</a>
-      <a class="btn" href="https://github.com/EngMtaleb/chemai/tree/main/projects/p04_machine_sound">Code and notebooks</a>
+      <a class="btn primary" href="machine-sound/">Open the project</a>
+      <a class="btn" href="https://github.com/EngMtaleb/chemai/tree/main/projects/p04_machine_sound">Code and write-up</a>
     </div>
   </article>
   <article class="project">
@@ -171,8 +193,8 @@ footer p+p{margin-top:6px}
       </ul>
     </div>
     <div class="go">
-      <a class="btn primary" href="catalytic-reactors/">Open the deck</a>
-      <a class="btn" href="https://github.com/EngMtaleb/chemai/tree/main/projects/p05_catalytic_reactors">Code and notebooks</a>
+      <a class="btn primary" href="catalytic-reactors/">Open the project</a>
+      <a class="btn" href="https://github.com/EngMtaleb/chemai/tree/main/projects/p05_catalytic_reactors">Code and write-up</a>
     </div>
   </article>
 </section>

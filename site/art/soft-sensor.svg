@@ -1,0 +1,67 @@
+<svg class="pid" viewBox="0 0 560 450" role="img" aria-labelledby="pid-title pid-desc">
+    <title id="pid-title">How the soft sensor sits on the column</title>
+    <desc id="pid-desc">A distillation column with a tray temperature and the column pressure feeding a computer function that estimates vapour pressure, next to the lab sample on the bottoms line that answers 1 to 3 hours later.</desc>
+    <!-- process lines -->
+    <g fill="none" stroke="#13252E" stroke-width="2.5" stroke-linejoin="round">
+      <rect x="150" y="40" width="90" height="330" rx="45" fill="#FFFFFF"/>
+      <path d="M40 206 H150"/>
+      <path d="M195 40 V18 H58"/>
+      <path d="M195 370 V404 H336"/>
+    </g>
+    <g fill="#13252E">
+      <path d="M150 206 l-11 -6 v12z"/>
+      <path d="M58 18 l11 -6 v12z"/>
+      <path d="M336 404 l-11 -6 v12z"/>
+    </g>
+    <g stroke="#B9C8CD" stroke-width="1.6" stroke-dasharray="5 4">
+      <path d="M163 82 H227"/><path d="M163 108 H227"/><path d="M163 134 H227"/><path d="M163 160 H227"/>
+      <path d="M163 186 H227"/><path d="M163 238 H227"/><path d="M163 264 H227"/><path d="M163 290 H227"/>
+      <path d="M163 316 H227"/><path d="M163 342 H227"/>
+    </g>
+    <g font-size="17" fill="#4F646D">
+      <text x="40" y="194">Feed</text>
+      <text x="62" y="42">Overhead</text>
+      <text x="206" y="393">Bottoms product</text>
+    </g>
+
+    <!-- instruments: ISA bubbles, control-room line -->
+    <g stroke="#0C7383" stroke-width="2" fill="#FFFFFF">
+      <path d="M240 92 H279" fill="none"/>
+      <path d="M240 302 H279" fill="none"/>
+      <circle cx="300" cy="92" r="21"/><path d="M279 92 H321" fill="none"/>
+      <circle cx="300" cy="302" r="21"/><path d="M279 302 H321" fill="none"/>
+    </g>
+    <g font-size="13" font-weight="700" fill="#0C7383" text-anchor="middle">
+      <text x="300" y="87">PI</text><text x="300" y="107">C1</text>
+      <text x="300" y="297">TI</text><text x="300" y="317">9</text>
+    </g>
+    <g font-size="15.5" fill="#4F646D">
+      <text x="246" y="64">column pressure</text>
+      <text x="246" y="344">tray temperature</text>
+    </g>
+
+    <!-- software links to the computer function -->
+    <path class="draw" style="--len:224" d="M321 92 H430 V166" fill="none" stroke="#0C7383" stroke-width="1.6"/>
+    <path class="draw" style="--len:186" d="M321 302 H430 V226" fill="none" stroke="#0C7383" stroke-width="1.6"/>
+    <g class="link-dots appear">
+      <circle cx="350" cy="92" r="3.6"/><circle cx="380" cy="92" r="3.6"/><circle cx="410" cy="92" r="3.6"/><circle cx="430" cy="128" r="3.6"/>
+      <circle cx="350" cy="302" r="3.6"/><circle cx="380" cy="302" r="3.6"/><circle cx="410" cy="302" r="3.6"/><circle cx="430" cy="264" r="3.6"/>
+    </g>
+    <!-- computer function: hexagon -->
+    <path d="M430 166 L456 181 V211 L430 226 L404 211 V181 Z" fill="#E2EFF0" stroke="#0C7383" stroke-width="2.2"/>
+    <g font-size="13" font-weight="700" fill="#0C7383" text-anchor="middle">
+      <text x="430" y="193">AY</text><text x="430" y="210">VP</text>
+    </g>
+    <g class="appear">
+      <path d="M456 196 H476" stroke="#0C7383" stroke-width="2"/>
+      <text x="482" y="190" font-size="30" font-weight="300" fill="#13252E" style="font-stretch:118%">38.8</text>
+      <text x="482" y="213" font-size="14.5" fill="#4F646D">35.8–41.8</text>
+      <text x="482" y="231" font-size="14.5" fill="#4F646D">now</text>
+    </g>
+
+    <!-- lab path -->
+    <circle cx="318" cy="404" r="5" fill="#FFFFFF" stroke="#9C6414" stroke-width="2"/>
+    <path d="M318 409 V430 H360" fill="none" stroke="#9C6414" stroke-width="2" stroke-dasharray="6 5"/>
+    <rect x="360" y="412" width="180" height="36" rx="5" fill="#F5EBDC" stroke="#9C6414" stroke-width="1.5"/>
+    <text x="370" y="436" font-size="16" fill="#6E4510">Lab result, 1–3 h later</text>
+  </svg>

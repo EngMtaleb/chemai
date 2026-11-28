@@ -1,0 +1,61 @@
+<svg class="pid" viewBox="0 0 560 450" role="img" aria-labelledby="art-t art-d">
+  <title id="art-t">How the estimate sits on a catalytic reactor</title>
+  <desc id="art-d">A reactor with a catalyst bed. The bed temperature and the outlet analyzer feed a computer function that estimates the state of the catalyst now, next to the control run or laboratory sample that arrives rarely.</desc>
+  <g fill="none" stroke="#13252E" stroke-width="2.5" stroke-linejoin="round">
+    <rect x="150" y="50" width="96" height="320" rx="48" fill="#FFFFFF"/>
+    <path d="M40 22 H198 V50"/>
+    <path d="M198 370 V404 H336"/>
+  </g>
+  <g fill="#13252E"><path d="M198 50 l-6 -11 h12z"/><path d="M336 404 l-11 -6 v12z"/></g>
+  <!-- catalyst bed -->
+  <path d="M150 128 H246 V292 H150 Z" fill="#E2EFF0"/>
+  <g stroke="#13252E" stroke-width="1.6"><path d="M150 128 H246"/><path d="M150 292 H246"/></g>
+  <g fill="#FFFFFF" stroke="#0C7383" stroke-width="1.5">
+    <circle cx="166" cy="146" r="7"/><circle cx="186" cy="144" r="7"/><circle cx="208" cy="147" r="7"/><circle cx="229" cy="144" r="7"/>
+    <circle cx="176" cy="164" r="7"/><circle cx="198" cy="166" r="7"/><circle cx="219" cy="164" r="7"/>
+    <circle cx="166" cy="183" r="7"/><circle cx="187" cy="185" r="7"/><circle cx="209" cy="184" r="7"/><circle cx="230" cy="183" r="7"/>
+    <circle cx="176" cy="203" r="7"/><circle cx="198" cy="204" r="7"/><circle cx="220" cy="203" r="7"/>
+    <circle cx="166" cy="222" r="7"/><circle cx="187" cy="223" r="7"/><circle cx="209" cy="222" r="7"/><circle cx="230" cy="222" r="7"/>
+    <circle cx="176" cy="241" r="7"/><circle cx="198" cy="243" r="7"/><circle cx="220" cy="241" r="7"/>
+    <circle cx="166" cy="260" r="7"/><circle cx="187" cy="262" r="7"/><circle cx="209" cy="261" r="7"/><circle cx="230" cy="260" r="7"/>
+    <circle cx="176" cy="278" r="7"/><circle cx="198" cy="279" r="7"/><circle cx="220" cy="278" r="7"/>
+  </g>
+  <g fill="#0C7383" class="appear">
+    <circle cx="187" cy="185" r="7"/><circle cx="220" cy="241" r="7"/><circle cx="176" cy="278" r="7"/><circle cx="229" cy="144" r="7"/><circle cx="198" cy="204" r="7"/>
+  </g>
+  <g font-size="17" fill="#4F646D">
+    <text x="40" y="46">Feed</text>
+    <text x="206" y="393">Product</text>
+    <text x="24" y="206">catalyst</text><text x="24" y="226">bed</text>
+  </g>
+  <path d="M96 210 H148" stroke="#4F646D" stroke-width="1.4"/>
+  <!-- instruments -->
+  <g stroke="#0C7383" stroke-width="2" fill="#FFFFFF">
+    <path d="M246 92 H279" fill="none"/><path d="M246 320 H279" fill="none"/>
+    <circle cx="300" cy="92" r="21"/><path d="M279 92 H321" fill="none"/>
+    <circle cx="300" cy="320" r="21"/><path d="M279 320 H321" fill="none"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#0C7383" text-anchor="middle">
+    <text x="300" y="87">TI</text><text x="300" y="107">1</text>
+    <text x="300" y="315">AI</text><text x="300" y="335">2</text>
+  </g>
+  <g font-size="15.5" fill="#4F646D"><text x="246" y="62">temperature, pressure, flow</text><text x="256" y="362">outlet analyzer</text></g>
+  <path class="draw" style="--len:224" d="M321 92 H430 V166" fill="none" stroke="#0C7383" stroke-width="1.6"/>
+  <path class="draw" style="--len:204" d="M321 320 H430 V226" fill="none" stroke="#0C7383" stroke-width="1.6"/>
+  <g class="link-dots appear">
+    <circle cx="350" cy="92" r="3.6"/><circle cx="380" cy="92" r="3.6"/><circle cx="410" cy="92" r="3.6"/><circle cx="430" cy="128" r="3.6"/>
+    <circle cx="350" cy="320" r="3.6"/><circle cx="380" cy="320" r="3.6"/><circle cx="410" cy="320" r="3.6"/><circle cx="430" cy="272" r="3.6"/>
+  </g>
+  <path d="M430 166 L456 181 V211 L430 226 L404 211 V181 Z" fill="#E2EFF0" stroke="#0C7383" stroke-width="2.2"/>
+  <g font-size="13" font-weight="700" fill="#0C7383" text-anchor="middle"><text x="430" y="193">AY</text><text x="430" y="210">CAT</text></g>
+  <g class="appear">
+    <path d="M456 196 H472" stroke="#0C7383" stroke-width="2"/>
+    <text x="478" y="186" font-size="15" font-weight="700" fill="#13252E">catalyst</text>
+    <text x="478" y="205" font-size="15" font-weight="700" fill="#13252E">state</text>
+    <text x="478" y="225" font-size="14.5" fill="#4F646D">now</text>
+  </g>
+  <circle cx="318" cy="404" r="5" fill="#FFFFFF" stroke="#9C6414" stroke-width="2"/>
+  <path d="M318 409 V430 H346" fill="none" stroke="#9C6414" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="346" y="412" width="206" height="36" rx="5" fill="#F5EBDC" stroke="#9C6414" stroke-width="1.5"/>
+  <text x="356" y="436" font-size="15.5" fill="#6E4510">Control run or lab: rare</text>
+</svg>

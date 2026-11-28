@@ -1,0 +1,600 @@
+{
+ "slug": "soft-sensor",
+ "number": 1,
+ "title": "Distillation soft sensor",
+ "description": "Estimate the lab vapour pressure of a distillation bottoms product from two plant readings, with a 95% range and a warning outside the validated conditions.",
+ "repo": "https://github.com/EngMtaleb/chemai/tree/main/projects/p01_soft_sensor",
+ "extra": true,
+ "lede": "An estimate of the **vapour pressure of the bottoms product** from two readings the plant already has, one tray temperature and the column pressure, with a 95 % range and a warning when not to trust it.",
+ "console": {
+  "kicker": "Project 01 · AI in chemical engineering",
+  "h1": "The column runs every second. <em>The lab answers hours later.</em>",
+  "mimic": "How the idea works",
+  "illus": "Two readings the plant already has feed the estimate. The laboratory stays the reference; the estimate covers the hours in between."
+ },
+ "actions": [
+  {
+   "label": "Try the live estimate",
+   "href": "#try"
+  },
+  {
+   "label": "Code and write-up",
+   "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p01_soft_sensor"
+  }
+ ],
+ "facts": [
+  [
+   "0.98",
+   "R² on a later operating campaign"
+  ],
+  [
+   "2",
+   "inputs, where 21 were available"
+  ],
+  [
+   "−32 %",
+   "error, from giving the model 1/T instead of T"
+  ],
+  [
+   "7.8×",
+   "larger error on the points it flags"
+  ]
+ ],
+ "story": {
+  "title": "The problem, in three steps",
+  "intro": "Before any data or model: what the operator sees, what he does not, and what that costs.",
+  "steps": [
+   {
+    "art": "col",
+    "title": "The operator sets a temperature, not the product",
+    "text": "He cannot set vapour pressure. He sets a temperature on one tray, and the controller holds it by moving steam. **He sees the temperature every second.**"
+   },
+   {
+    "art": "labwait",
+    "title": "The product is measured in the laboratory",
+    "text": "About once a shift, and the result comes 1–3 hours after sampling. **A change in the column can wait 4–8 hours before anyone sees it.**"
+   },
+   {
+    "art": "margin",
+    "title": "So he runs far below the limit",
+    "text": "He adjusts the one thing he can see to control the one thing he cannot, and keeps a wide gap. **He pays for it in steam and in lost product, every hour.**"
+   }
+  ]
+ },
+ "seat": {
+  "title": "Take the engineer's seat",
+  "cta": "Take the engineer's seat",
+  "mode": "slider",
+  "intro": "Before you read our answers, give yours. Three questions the project asked, **each with the number it found**. After them, the live model is yours to try.",
+  "endmsg": "Each of these three numbers is one of the questions below.",
+  "note": "All three numbers are measured on a later operating campaign that the model never trained on.",
+  "rounds": [
+   {
+    "tag": "inputs",
+    "short": "Inputs the model needs",
+    "brief": "The plant logs <b>21 measurements</b> around the column.",
+    "ask": "How many of them does the best model need?",
+    "min": 1,
+    "max": 21,
+    "tick": 2,
+    "step": 1,
+    "dp": 0,
+    "unit": "",
+    "start": 10,
+    "real": {
+     "label": "the answer",
+     "value": 2,
+     "say": "The answer:"
+    },
+    "after": "One tray temperature and the column pressure. Using all 21 makes it worse."
+   },
+   {
+    "tag": "physics",
+    "short": "Error cut from 1/T",
+    "brief": "Same model, same data. The temperature is given as <b>1/T</b>, the shape of Antoine's equation, in place of T.",
+    "ask": "By how much does the error fall?",
+    "min": 0,
+    "max": 100,
+    "tick": 10,
+    "step": 1,
+    "dp": 0,
+    "unit": " %",
+    "start": 50,
+    "real": {
+     "label": "the answer",
+     "value": 32,
+     "say": "The error falls by"
+    },
+    "after": "No new variable: the physics changed the input, not the model."
+   },
+   {
+    "tag": "the warning",
+    "short": "Error on flagged points",
+    "brief": "The model <b>flags</b> the points that are outside the conditions it was tested on.",
+    "ask": "How many times larger is its error on the points it flags?",
+    "min": 1,
+    "max": 15,
+    "tick": 2,
+    "step": 0.1,
+    "dp": 1,
+    "unit": "×",
+    "start": 8,
+    "real": {
+     "label": "the answer",
+     "value": 7.8,
+     "say": "On the flagged points the error is"
+    },
+    "after": "The warning points at the right samples."
+   }
+  ]
+ },
+ "datatitle": "One public record of an industrial column",
+ "dataintro": "The data is public and is not committed to the repository. **The sensors are coded:** their positions on the column are not disclosed.",
+ "sources": [
+  {
+   "u": "a",
+   "for": "Training and test",
+   "title": "Industrial distillation tower dataset",
+   "ref": "OpenMV.net",
+   "big": "253 lab samples",
+   "unit": "21 real measurements, two operating campaigns",
+   "lic": "public dataset"
+  },
+  {
+   "u": "a",
+   "for": "A check of the physics",
+   "title": "A reference column, written from scratch",
+   "ref": "seven hydrocarbons, Wilson K-values, Wang–Henke solution",
+   "big": "25 stages",
+   "unit": "swept over 50 operating cases",
+   "lic": "our own code"
+  }
+ ],
+ "questions": {
+  "title": "Four questions: the data, the model, the result",
+  "nav": "Questions",
+  "intro": "Each card is one question. **Grey is what we compare with, green-blue is our answer.** Press a card to open its data, its model and its result.",
+  "views": [
+   {
+    "tab": "T or 1/T",
+    "tabsub": "the shape of the input",
+    "badge": "Q1",
+    "q": "Does physics belong in the model, or in its input?",
+    "why": "Antoine's equation ties vapour pressure to the inverse of temperature. The same simple model was given T, then 1/T.",
+    "plate": {
+     "compare": [
+      "T",
+      0.953,
+      "0.953"
+     ],
+     "ours": [
+      "1/T",
+      0.645,
+      "0.645"
+     ],
+     "gain": "32 % LOWER ERROR"
+    },
+    "data": {
+     "source": "The distillation tower record",
+     "note": "Trained on one operating campaign, tested on a later one that ran at less than half the reboiler duty.",
+     "matrix": [
+      {
+       "n": 163,
+       "label": "lab samples to train",
+       "on": false
+      },
+      {
+       "n": 67,
+       "label": "from a later campaign, to test",
+       "on": true
+      }
+     ],
+     "chips": [
+      [
+       "2",
+       "campaigns"
+      ],
+      [
+       "never",
+       "a random split"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "Tray temperature and column pressure",
+      "text": "Two readings the plant already has."
+     },
+     {
+      "kind": "physics",
+      "title": "Antoine's shape",
+      "text": "The temperature enters as 1/T."
+     },
+     {
+      "kind": "ai",
+      "title": "A regularised linear model",
+      "text": "With scaled inputs."
+     },
+     {
+      "kind": "out",
+      "title": "The vapour pressure, now",
+      "text": "With a 95 % range."
+     }
+    ],
+    "result": {
+     "type": "bars",
+     "title": "The physics changed the input, not the model",
+     "unit": "mean absolute error on the later campaign · lower is better",
+     "dp": 3,
+     "rows": [
+      {
+       "label": "T and pressure",
+       "value": 0.953,
+       "kind": "compare"
+      },
+      {
+       "label": "1/T and pressure",
+       "value": 0.645,
+       "kind": "ours"
+      }
+     ],
+     "say": "0.953 with T, 0.645 with 1/T: a third less error, with no new variable. R² goes from 0.950 to 0.980."
+    },
+    "test": "Split by operating campaign, never randomly: neighbouring rows are near-copies.",
+    "means": "Before reaching for a bigger model, give a simple one the shape the physics already knows.",
+    "limit": "Limit: shown across one change of operation, not many."
+   },
+   {
+    "tab": "Inputs",
+    "tabsub": "two or twenty-one",
+    "badge": "Q2",
+    "q": "Twenty-one measurements are available. How many should the model use?",
+    "why": "More inputs look safer. With few lab samples they are not.",
+    "plate": {
+     "compare": [
+      "21 inputs",
+      2.52,
+      "2.520"
+     ],
+     "ours": [
+      "2 inputs",
+      0.645,
+      "0.645"
+     ],
+     "gain": "74 % LOWER ERROR"
+    },
+    "data": {
+     "source": "The same record",
+     "note": "21 real measurements after removing derived columns. Every one was tested alone, and all 210 pairs.",
+     "chips": [
+      [
+       "21",
+       "measurements"
+      ],
+      [
+       "210",
+       "pairs tried"
+      ],
+      [
+       "163",
+       "training rows"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "All 21, then 7, then 2",
+      "text": "The same model each time."
+     },
+     {
+      "kind": "physics",
+      "title": "The pair the physics expects",
+      "text": "A tray temperature and the column pressure."
+     },
+     {
+      "kind": "out",
+      "title": "The vapour pressure",
+      "text": "On the later campaign."
+     }
+    ],
+    "result": {
+     "type": "bars",
+     "title": "Two inputs beat twenty-one",
+     "unit": "mean absolute error on the later campaign · lower is better",
+     "dp": 3,
+     "rows": [
+      {
+       "label": "All 21 raw columns",
+       "value": 2.52,
+       "kind": "compare"
+      },
+      {
+       "label": "7 hand-picked",
+       "value": 1.162,
+       "kind": "other"
+      },
+      {
+       "label": "2 raw",
+       "value": 0.953,
+       "kind": "other"
+      },
+      {
+       "label": "2, in Antoine's form",
+       "value": 0.645,
+       "kind": "ours"
+      }
+     ],
+     "say": "2.520 with all 21 columns, 0.645 with two.",
+     "note": "Pressure alone scores an R² of −0.50, worse than guessing the mean; next to temperature it is essential."
+    },
+    "test": "The same split by campaign for every set of inputs.",
+    "means": "Fewer sensors means less calibration, less maintenance and fewer failure points.",
+    "limit": "Limit: the best pair was found by searching the test campaign, so its score is not an unbiased estimate."
+   },
+   {
+    "tab": "A bigger model",
+    "tabsub": "forest, boosting, or a line",
+    "badge": "Q3",
+    "q": "Would a bigger model do better?",
+    "why": "Random forest and XGBoost were given the same inputs.",
+    "plate": {
+     "compare": [
+      "XGBoost",
+      0.9,
+      "0.90"
+     ],
+     "ours": [
+      "Linear, 1/T",
+      0.98,
+      "0.98"
+     ],
+     "gain": "R², HIGHER IS BETTER"
+    },
+    "data": {
+     "source": "The same record",
+     "note": "253 lab samples in all: a small-data problem.",
+     "chips": [
+      [
+       "253",
+       "lab samples"
+      ],
+      [
+       "2",
+       "inputs"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "The same two inputs",
+      "text": "Tray temperature and column pressure."
+     },
+     {
+      "kind": "ai",
+      "title": "Three models",
+      "text": "A random forest, XGBoost, and a regularised linear model on 1/T."
+     },
+     {
+      "kind": "out",
+      "title": "The vapour pressure",
+      "text": "On the later campaign."
+     }
+    ],
+    "result": {
+     "type": "bars",
+     "title": "The bigger models fit the old campaign and missed the new one",
+     "unit": "R² on the later campaign · higher is better",
+     "dp": 2,
+     "rows": [
+      {
+       "label": "Random forest",
+       "value": 0.75,
+       "kind": "other"
+      },
+      {
+       "label": "XGBoost",
+       "value": 0.9,
+       "kind": "compare"
+      },
+      {
+       "label": "Linear model on 1/T",
+       "value": 0.98,
+       "kind": "ours"
+      }
+     ],
+     "say": "R² 0.98 for the linear model on 1/T, 0.90 for XGBoost, 0.75 for the random forest."
+    },
+    "test": "All three on the same later campaign.",
+    "means": "What was learnt is thermodynamic, not operational: that is why it survives the change of regime.",
+    "limit": "Limit: 253 rows. Regularised linear models only."
+   },
+   {
+    "tab": "When to refuse",
+    "tabsub": "the range and the warning",
+    "badge": "Q4",
+    "q": "Does it know when not to be trusted?",
+    "why": "A caller who sees only a value will trust it unconditionally. Every answer carries a range and a warning.",
+    "plate": {
+     "compare": [
+      "Claimed",
+      95,
+      "95 %"
+     ],
+     "ours": [
+      "Held",
+      94,
+      "94 %"
+     ],
+     "gain": "63 OF 67 LAB VALUES"
+    },
+    "data": {
+     "source": "The later campaign",
+     "note": "Each lab value is checked against the range the service gave for it.",
+     "matrix": [
+      {
+       "n": 63,
+       "label": "lab values inside the 95 % range",
+       "on": true
+      },
+      {
+       "n": 4,
+       "label": "outside",
+       "on": false
+      }
+     ],
+     "chips": [
+      [
+       "3",
+       "points flagged as outside the conditions"
+      ],
+      [
+       "7.8×",
+       "their error against the rest"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "ai",
+      "title": "500 refits of the model",
+      "text": "Their spread gives the 95 % range."
+     },
+     {
+      "kind": "physics",
+      "title": "An operating envelope",
+      "text": "A distance that flags unusual combinations of temperature and pressure."
+     },
+     {
+      "kind": "out",
+      "title": "Three fields, not one",
+      "text": "The value, its range, and whether to trust it."
+     }
+    ],
+    "result": {
+     "type": "bars",
+     "title": "The 95 % range holds",
+     "unit": "share of lab values inside the range, % · the claim is 95",
+     "dp": 1,
+     "suffix": " %",
+     "rows": [
+      {
+       "label": "Claimed",
+       "value": 95,
+       "kind": "compare"
+      },
+      {
+       "label": "The service's range",
+       "value": 94,
+       "kind": "ours",
+       "say": "The service's range held 63 of 67 lab values: 94 %."
+      },
+      {
+       "label": "With the model's own spread added",
+       "value": 95.5,
+       "kind": "other",
+       "say": "Adding the model's own spread, as in the validation record: 64 of 67, 95.5 %."
+      }
+     ],
+     "say": "63 of 67 lab values fall inside the service's range: 94 %, for a claim of 95 %."
+    },
+    "test": "On the later campaign. The envelope was tested, not assumed: the error on flagged points is 7.8 times larger.",
+    "means": "The estimate can be used between lab results, and it says when to wait for the lab.",
+    "limit": "Limit: it under-predicts high values, so it is not an off-spec alarm."
+   }
+  ]
+ },
+ "plant": {
+  "title": "What a plant should record to use this",
+  "intro": "Nothing here promises a gain. This is what the method needs. **Tick what your plant already records.**",
+  "rows": [
+   [
+    "Lab results with their sampling time",
+    "the time the sample was taken, not the time it was typed in",
+    "an estimate that lines up with the readings"
+   ],
+   [
+    "Which tray each temperature is",
+    "the tag list, with positions on the column",
+    "inputs that the physics can check"
+   ],
+   [
+    "More than two operating campaigns",
+    "different duties, feeds and seasons",
+    "trust across more than one change of operation"
+   ],
+   [
+    "Samples at high values",
+    "near the limit, where it matters",
+    "a check where this model is weakest"
+   ]
+  ]
+ },
+ "alarms": [
+  [
+   "Model",
+   "**It under-predicts high values.** The error on the top 10 % is 4.8× larger, so it is not an off-spec alarm."
+  ],
+  [
+   "Data",
+   "**Small data.** 253 lab samples and two campaigns."
+  ],
+  [
+   "Data",
+   "**Coded sensors.** The tray behind Temp9 is not disclosed; the simulation narrows it to the lower section, not to one tray."
+  ],
+  [
+   "Q2",
+   "**One number is optimistic.** The best input pair was found by searching the test campaign."
+  ],
+  [
+   "Service",
+   "**A prototype.** No historian connection, no authentication, no monitoring, no automatic retraining, no field validation."
+  ],
+  [
+   "Service",
+   "**Free hosting.** The first request after a quiet spell can take up to a minute."
+  ]
+ ],
+ "codeintro": "A complete cycle from raw data to a service anyone can call, with a record of where the model fails.",
+ "code": [
+  [
+   "chemai",
+   "The package",
+   "The model, the tests and the API.",
+   "https://github.com/EngMtaleb/chemai/tree/main/chemai"
+  ],
+  [
+   "docs/VALIDATION.md",
+   "The validation record",
+   "Where the model fails, and why.",
+   "https://github.com/EngMtaleb/chemai/blob/main/docs/VALIDATION.md"
+  ],
+  [
+   "docs/EDA.md",
+   "The exploratory analysis",
+   "What the data showed first.",
+   "https://github.com/EngMtaleb/chemai/blob/main/docs/EDA.md"
+  ]
+ ],
+ "links": [
+  {
+   "label": "The write-up",
+   "note": "problem, findings, design decisions",
+   "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p01_soft_sensor"
+  },
+  {
+   "label": "API documentation",
+   "note": "call the model from your own code",
+   "href": "https://chemai-tr2c.onrender.com/docs"
+  },
+  {
+   "label": "All projects",
+   "note": "chemai",
+   "href": "../"
+  }
+ ],
+ "footer": "Data: the public distillation-tower dataset from OpenMV.net. A deployed prototype, not a plant system."
+}

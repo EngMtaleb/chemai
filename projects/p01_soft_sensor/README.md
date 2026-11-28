@@ -1,6 +1,34 @@
 # Project 1 — Distillation Soft Sensor
 
-**Project page and live demo:** [engmtaleb.github.io/chemai/soft-sensor](https://engmtaleb.github.io/chemai/soft-sensor/)
+<p align="center">
+  <a href="https://engmtaleb.github.io/chemai/soft-sensor/"><img src="../../soft-sensor/og.png" width="860" alt="A distillation column whose tray temperature and pressure feed an estimate of the bottoms vapour pressure, while the lab result arrives 1–3 hours later."></a>
+</p>
+
+<p align="center">
+  <b>The column runs every second; the lab answers hours later.</b><br>
+  An estimate of the bottoms vapour pressure from two plant readings, with a 95 % range and a warning when not to trust it.
+</p>
+
+<p align="center">
+  <a href="https://engmtaleb.github.io/chemai/soft-sensor/"><b>🌐&nbsp; Project page</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://engmtaleb.github.io/chemai/soft-sensor/#try"><b>⚡&nbsp; Try it live</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="../../docs/VALIDATION.md"><b>🧪&nbsp; Validation record</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#data"><b>📊&nbsp; Data</b></a>
+</p>
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h2>0.980</h2>R² on a later operating campaign</td>
+    <td align="center" width="25%"><h2>−32 %</h2>error, from giving the model 1/T instead of T</td>
+    <td align="center" width="25%"><h2>2</h2>inputs, against 21 available</td>
+    <td align="center" width="25%"><h2>7.8×</h2>larger error on the points it flags</td>
+  </tr>
+</table>
+
+---
 
 ## The problem
 

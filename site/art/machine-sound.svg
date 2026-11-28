@@ -1,0 +1,50 @@
+<svg class="pid" viewBox="0 0 560 450" role="img" aria-labelledby="art-t art-d">
+  <title id="art-t">How the model listens to a pump</title>
+  <desc id="art-d">A centrifugal pump and its motor with a microphone beside it. The sound feeds a computer function that gives an anomaly score for every ten-second clip. The model has heard healthy sound only.</desc>
+  <!-- base and pipes -->
+  <g fill="none" stroke="#13252E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M30 330 H300"/>
+    <rect x="44" y="232" width="92" height="70" rx="8" fill="#FFFFFF"/>
+    <path d="M62 302 V330"/><path d="M118 302 V330"/>
+    <path d="M136 267 H168"/>
+    <circle cx="216" cy="267" r="48" fill="#FFFFFF"/>
+    <path d="M196 314 V330"/><path d="M236 314 V330"/>
+    <path d="M216 219 V150 H130"/>
+    <path d="M264 267 H330"/>
+  </g>
+  <g fill="#13252E"><path d="M130 150 l11 -6 v12z"/><path d="M266 267 l11 -6 v12z"/></g>
+  <g fill="none" stroke="#0C7383" stroke-width="2"><circle cx="216" cy="267" r="9"/>
+    <path d="M216 258 C232 240 250 252 246 270"/><path d="M225 270 C240 288 226 304 208 296"/><path d="M208 270 C190 284 178 268 190 250"/></g>
+  <g stroke="#B9C8CD" stroke-width="1.6"><path d="M58 248 V288"/><path d="M74 248 V288"/><path d="M90 248 V288"/><path d="M106 248 V288"/><path d="M122 248 V288"/></g>
+  <g font-size="17" fill="#4F646D"><text x="62" y="222">Motor</text><text x="196" y="356">Pump</text><text x="60" y="142">Discharge</text><text x="268" y="292" font-size="15.5">Suction</text></g>
+  <!-- microphone -->
+  <g fill="none" stroke="#13252E" stroke-width="2.5" stroke-linecap="round">
+    <path d="M364 330 L386 250"/><path d="M408 330 L386 250"/><path d="M386 330 V250"/><path d="M386 250 V214"/>
+    <rect x="375" y="170" width="22" height="46" rx="11" fill="#FFFFFF" stroke="#0C7383"/>
+  </g>
+  <g stroke="#0C7383" stroke-width="1.4"><path d="M378 184 H394"/><path d="M378 192 H394"/><path d="M378 200 H394"/></g>
+  <g fill="none" stroke="#0C7383" stroke-width="2" stroke-linecap="round" class="appear">
+    <path d="M320 222 A52 52 0 0 1 320 164" opacity=".45"/><path d="M336 214 A36 36 0 0 1 336 172" opacity=".7"/><path d="M352 206 A20 20 0 0 1 352 180"/>
+  </g>
+  <text x="350" y="356" font-size="15.5" fill="#4F646D">microphone</text>
+  <!-- link to function -->
+  <path class="draw" style="--len:150" d="M397 192 H430 V110" fill="none" stroke="#0C7383" stroke-width="1.6"/>
+  <g class="link-dots appear"><circle cx="414" cy="192" r="3.6"/><circle cx="430" cy="166" r="3.6"/><circle cx="430" cy="138" r="3.6"/></g>
+  <path d="M430 50 L456 65 V95 L430 110 L404 95 V65 Z" fill="#E2EFF0" stroke="#0C7383" stroke-width="2.2"/>
+  <g font-size="13" font-weight="700" fill="#0C7383" text-anchor="middle"><text x="430" y="77">AY</text><text x="430" y="94">SND</text></g>
+  <g class="appear">
+    <path d="M456 80 H472" stroke="#0C7383" stroke-width="2"/>
+    <text x="478" y="70" font-size="15" font-weight="700" fill="#13252E">anomaly</text>
+    <text x="478" y="89" font-size="15" font-weight="700" fill="#13252E">score</text>
+    <text x="478" y="109" font-size="14.5" fill="#4F646D">every 10 s</text>
+  </g>
+  <!-- sound trace -->
+  <g class="appear">
+    <path d="M30 404 H300" stroke="#D2DEE1" stroke-width="1.5"/>
+    <path d="M30 404 l6 -8 l6 14 l6 -18 l6 20 l6 -12 l6 9 l6 -15 l6 16 l6 -10 l6 8 l6 -17 l6 19 l6 -11 l6 9 l6 -14 l6 15 l6 -9 l6 7 l6 -13 l6 16 l6 -12 l6 10 l6 -8 l6 6 l6 -16 l6 18 l6 -10 l6 8 l6 -12 l6 14 l6 -30 l6 46 l6 -40 l6 38 l6 -34 l6 30 l6 -22 l6 12 l6 -6 l6 4 l6 -4 l6 4" fill="none" stroke="#0C7383" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M216 372 H262 V436 H216 Z" fill="none" stroke="#9C6414" stroke-width="1.5" stroke-dasharray="5 4"/>
+  </g>
+  <rect x="316" y="386" width="238" height="36" rx="5" fill="#F5EBDC" stroke="#9C6414" stroke-width="1.5"/>
+  <text x="326" y="410" font-size="15.5" fill="#6E4510">A sound it has not heard before</text>
+  <path d="M262 404 H316" stroke="#9C6414" stroke-width="2" stroke-dasharray="6 5"/>
+</svg>

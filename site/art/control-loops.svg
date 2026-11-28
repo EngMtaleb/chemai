@@ -1,0 +1,50 @@
+<svg class="pid" viewBox="0 0 560 450" role="img" aria-labelledby="art-t art-d">
+  <title id="art-t">A flow control loop and what the diagnosis reads</title>
+  <desc id="art-d">A pipe with a flow transmitter, a controller and a control valve. The setpoint, the measurement and the controller output feed a computer function that names the fault and who fixes it. The trend shows an oscillation caused by a sticking valve.</desc>
+  <!-- pipe -->
+  <g fill="none" stroke="#13252E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M20 300 H196"/><path d="M244 300 H400"/>
+    <path d="M196 284 L244 316 V284 L196 316 Z" fill="#FFFFFF"/>
+    <path d="M220 300 V262"/><path d="M196 262 A24 20 0 0 1 244 262 Z" fill="#FFFFFF"/>
+    <path d="M96 290 V310" /><path d="M104 290 V310"/>
+  </g>
+  <g fill="#13252E"><path d="M400 300 l-11 -6 v12z"/></g>
+  <g font-size="17" fill="#4F646D"><text x="20" y="332">Flow</text><text x="256" y="338" font-size="15.5">control valve</text></g>
+  <!-- FT and FIC -->
+  <g stroke="#0C7383" stroke-width="2" fill="#FFFFFF">
+    <path d="M100 290 V231" fill="none"/>
+    <circle cx="100" cy="210" r="21"/>
+    <path d="M100 189 V150 H139" fill="none" stroke-dasharray="6 4"/>
+    <circle cx="160" cy="150" r="21"/><path d="M139 150 H181" fill="none"/>
+    <path d="M181 150 H220 V242" fill="none" stroke-dasharray="6 4"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#0C7383" text-anchor="middle">
+    <text x="100" y="206">FT</text><text x="100" y="224">1</text>
+    <text x="160" y="145">FIC</text><text x="160" y="165">1</text>
+  </g>
+  <g font-size="14.5" fill="#4F646D"><text x="34" y="176">CV</text><text x="228" y="200">CO</text><text x="118" y="112">SP</text></g>
+  <path d="M160 129 V104" stroke="#0C7383" stroke-width="2"/><path d="M160 129 l-5 -10 h10z" fill="#0C7383"/>
+  <!-- links to function -->
+  <path class="draw" style="--len:330" d="M160 104 V60 H404" fill="none" stroke="#0C7383" stroke-width="1.6"/>
+  <g class="link-dots appear"><circle cx="200" cy="60" r="3.6"/><circle cx="240" cy="60" r="3.6"/><circle cx="280" cy="60" r="3.6"/><circle cx="320" cy="60" r="3.6"/><circle cx="360" cy="60" r="3.6"/></g>
+  <path d="M430 30 L456 45 V75 L430 90 L404 75 V45 Z" fill="#E2EFF0" stroke="#0C7383" stroke-width="2.2"/>
+  <g font-size="13" font-weight="700" fill="#0C7383" text-anchor="middle"><text x="430" y="57">AY</text><text x="430" y="74">CLP</text></g>
+  <text x="250" y="48" font-size="14.5" fill="#4F646D">SP, CV, CO</text>
+  <g class="appear">
+    <path d="M430 90 V112" stroke="#0C7383" stroke-width="2"/>
+    <text x="430" y="132" font-size="15" font-weight="700" fill="#13252E" text-anchor="middle">sticky valve</text>
+    <text x="430" y="152" font-size="14.5" fill="#4F646D" text-anchor="middle">the fault, and who fixes it</text>
+  </g>
+  <!-- trend -->
+  <g class="appear">
+    <rect x="290" y="176" width="250" height="96" rx="6" fill="#FFFFFF" stroke="#D2DEE1"/>
+    <path d="M302 224 H528" stroke="#D2DEE1" stroke-width="1.4" stroke-dasharray="4 4"/>
+    <path d="M302 240 L322 206 L324 206 L344 242 L346 242 L366 206 L368 206 L388 242 L390 242 L410 206 L412 206 L432 242 L434 242 L454 206 L456 206 L476 242 L478 242 L498 206 L500 206 L520 242 L528 228" fill="none" stroke="#0C7383" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M302 232 H322 V214 H344 V234 H366 V214 H388 V234 H410 V214 H432 V234 H454 V214 H476 V234 H498 V214 H520 V234 H528" fill="none" stroke="#9C6414" stroke-width="1.6" opacity=".9"/>
+    <text x="302" y="194" font-size="13" fill="#0C7383" font-weight="600">controller output</text>
+    <text x="436" y="194" font-size="13" fill="#6E4510" font-weight="600">measurement</text>
+  </g>
+  <rect x="262" y="386" width="290" height="36" rx="5" fill="#F5EBDC" stroke="#9C6414" stroke-width="1.5"/>
+  <text x="272" y="410" font-size="15.5" fill="#6E4510">Retuning does not free a stuck valve</text>
+  <path d="M220 318 V404 H262" fill="none" stroke="#9C6414" stroke-width="2" stroke-dasharray="6 5"/>
+</svg>
