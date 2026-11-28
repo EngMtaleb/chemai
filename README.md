@@ -24,6 +24,7 @@ The lab checks the bottoms product about once a shift. This estimates its vapour
 <br><br>
 <b><a href="https://engmtaleb.github.io/chemai/soft-sensor/">Project page</a></b> ·
 <a href="https://engmtaleb.github.io/chemai/soft-sensor/#try">Try it live</a> ·
+<a href="https://youtu.be/to7rz5QO7GI">Episode</a> ·
 <a href="projects/p01_soft_sensor/README.md">Write-up</a> ·
 <a href="docs/VALIDATION.md">Validation record</a>
 </td>
@@ -48,6 +49,7 @@ One real plant's published record, ten years of sun and sea, and public membrane
 <br><br>
 <b><a href="https://engmtaleb.github.io/chemai/ai-for-ro/">Project page</a></b> ·
 <a href="https://engmtaleb.github.io/chemai/ai-for-ro/deck/">Deck</a> ·
+<a href="https://youtu.be/99dC_kYTlh8">Episode</a> ·
 <a href="projects/p03_ai_for_ro/README.md">Write-up</a> ·
 <a href="projects/p03_ai_for_ro/notebooks/">Notebooks</a>
 </td>

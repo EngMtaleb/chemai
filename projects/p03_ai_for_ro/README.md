@@ -15,6 +15,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://engmtaleb.github.io/chemai/ai-for-ro/deck/"><b>▶&nbsp; Open the deck</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://youtu.be/99dC_kYTlh8"><b>🎬&nbsp; Watch the episode</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="notebooks/"><b>📓&nbsp; Notebooks</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#how-it-was-tested"><b>🧪&nbsp; How it was tested</b></a>

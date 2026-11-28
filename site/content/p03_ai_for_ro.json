@@ -17,6 +17,10 @@
    "href": "deck/"
   },
   {
+   "label": "Watch the episode",
+   "href": "https://youtu.be/99dC_kYTlh8"
+  },
+  {
    "label": "Code and write-up",
    "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p03_ai_for_ro"
   }
@@ -782,6 +786,11 @@
    "label": "The deck",
    "note": "interactive, in the browser",
    "href": "deck/"
+  },
+  {
+   "label": "The episode",
+   "note": "the full walkthrough on YouTube",
+   "href": "https://youtu.be/99dC_kYTlh8"
   },
   {
    "label": "The write-up",

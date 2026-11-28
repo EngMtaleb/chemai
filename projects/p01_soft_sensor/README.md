@@ -14,6 +14,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://engmtaleb.github.io/chemai/soft-sensor/#try"><b>⚡&nbsp; Try it live</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://youtu.be/to7rz5QO7GI"><b>🎬&nbsp; Watch the episode</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="../../docs/VALIDATION.md"><b>🧪&nbsp; Validation record</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#data"><b>📊&nbsp; Data</b></a>
