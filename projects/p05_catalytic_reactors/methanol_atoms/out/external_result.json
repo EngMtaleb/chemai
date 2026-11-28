@@ -1,0 +1,52 @@
+{
+ "copied": 314,
+ "kept": 309,
+ "dropped": 5,
+ "table": [
+  {
+   "rows": "all kept rows",
+   "n": 309,
+   "failed": 0,
+   "published": 15.949348116313205,
+   "frozen": 20.716589479363968,
+   "published_within20": 0.6990291262135923,
+   "frozen_within20": 0.6504854368932039,
+   "published_ratio": 0.9709879745811956,
+   "frozen_ratio": 0.9224018689568625
+  },
+  {
+   "rows": "0.65 to 0.90",
+   "n": 38,
+   "failed": 0,
+   "published": 27.476198537364105,
+   "frozen": 24.82802608548031,
+   "published_within20": 0.3157894736842105,
+   "frozen_within20": 0.39473684210526316,
+   "published_ratio": 0.9674494138194887,
+   "frozen_ratio": 1.1749581104580678
+  },
+  {
+   "rows": "CO2/COx up to 0.65",
+   "n": 236,
+   "failed": 0,
+   "published": 13.069541690729313,
+   "frozen": 12.87528012268992,
+   "published_within20": 0.7923728813559322,
+   "frozen_within20": 0.788135593220339,
+   "published_ratio": 0.97550307668531,
+   "frozen_ratio": 0.9449207695516393
+  },
+  {
+   "rows": "no CO2 in the feed",
+   "n": 35,
+   "failed": 0,
+   "published": 22.85260527168077,
+   "frozen": 69.12557282629696,
+   "published_within20": 0.4857142857142857,
+   "frozen_within20": 0.0,
+   "published_ratio": 0.8799482092131582,
+   "frozen_ratio": 0.30167051091681235
+  }
+ ],
+ "E1": true
+}

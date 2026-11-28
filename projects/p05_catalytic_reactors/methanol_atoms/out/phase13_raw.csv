@@ -1,0 +1,801 @@
+lab,k,rep,learner,all
+b,5,0,atoms alone,28.160001463720935
+b,5,0,fitted,28.589053378124888
+b,5,0,pre-trained,26.941769127008353
+b,5,0,pre-trained then adapted,26.864746042059497
+b,5,0,settings of the other laboratory,26.91392967949301
+b,5,1,atoms alone,15.48372401827877
+b,5,1,fitted,15.477089514205701
+b,5,1,pre-trained,13.369556975908242
+b,5,1,pre-trained then adapted,14.832994455220724
+b,5,1,settings of the other laboratory,11.914087928216915
+b,5,2,atoms alone,22.66226528730415
+b,5,2,fitted,22.707788470611202
+b,5,2,pre-trained,22.334902158663258
+b,5,2,pre-trained then adapted,22.84602668721961
+b,5,2,settings of the other laboratory,21.568367319270312
+b,5,3,atoms alone,14.57966882247817
+b,5,3,fitted,14.361126093879397
+b,5,3,pre-trained,14.040719565550141
+b,5,3,pre-trained then adapted,14.168674349400353
+b,5,3,settings of the other laboratory,13.421080736776709
+b,5,4,atoms alone,26.321788391306537
+b,5,4,fitted,26.877939030230724
+b,5,4,pre-trained,27.660833889995292
+b,5,4,pre-trained then adapted,26.274634583232952
+b,5,4,settings of the other laboratory,27.196406774841964
+b,5,5,atoms alone,17.427000469318322
+b,5,5,fitted,20.073625724176765
+b,5,5,pre-trained,19.63914460818944
+b,5,5,pre-trained then adapted,19.902223955493312
+b,5,5,settings of the other laboratory,20.3113104402051
+b,5,6,atoms alone,15.88585806424009
+b,5,6,fitted,15.047791401495342
+b,5,6,pre-trained,14.943529647078812
+b,5,6,pre-trained then adapted,15.094376780308322
+b,5,6,settings of the other laboratory,15.028774212773639
+b,5,7,atoms alone,14.918071014406301
+b,5,7,fitted,14.866580930649189
+b,5,7,pre-trained,15.572363615814147
+b,5,7,pre-trained then adapted,15.308048030563139
+b,5,7,settings of the other laboratory,15.802082050076866
+b,5,8,atoms alone,19.288067900435294
+b,5,8,fitted,20.95213260115319
+b,5,8,pre-trained,18.45774430520639
+b,5,8,pre-trained then adapted,20.519638513308937
+b,5,8,settings of the other laboratory,18.939751957506086
+b,5,9,atoms alone,16.003700231096687
+b,5,9,fitted,19.845883876095606
+b,5,9,pre-trained,17.642478699375
+b,5,9,pre-trained then adapted,17.54006632232296
+b,5,9,settings of the other laboratory,15.489340736914338
+b,5,10,atoms alone,20.833518878846284
+b,5,10,fitted,24.16932599089901
+b,5,10,pre-trained,19.268913099772554
+b,5,10,pre-trained then adapted,22.30173877653622
+b,5,10,settings of the other laboratory,17.32997493023715
+b,5,11,atoms alone,18.12422779919491
+b,5,11,fitted,17.230201646456326
+b,5,11,pre-trained,16.99412535305252
+b,5,11,pre-trained then adapted,16.922943124190194
+b,5,11,settings of the other laboratory,16.09482025006109
+b,5,12,atoms alone,15.36696164575319
+b,5,12,fitted,15.35442864757648
+b,5,12,pre-trained,15.154201531778158
+b,5,12,pre-trained then adapted,15.024623540273959
+b,5,12,settings of the other laboratory,14.970527727149067
+b,5,13,atoms alone,14.856747724969148
+b,5,13,fitted,14.728349446466009
+b,5,13,pre-trained,14.688669857299352
+b,5,13,pre-trained then adapted,14.311907914391957
+b,5,13,settings of the other laboratory,14.665545728814422
+b,5,14,atoms alone,14.238548016762515
+b,5,14,fitted,14.468770717368965
+b,5,14,pre-trained,14.390424907427542
+b,5,14,pre-trained then adapted,14.44574813379732
+b,5,14,settings of the other laboratory,14.347343344614409
+b,5,15,atoms alone,15.43989850784206
+b,5,15,fitted,15.60597612475981
+b,5,15,pre-trained,15.87966805376723
+b,5,15,pre-trained then adapted,15.498316604915205
+b,5,15,settings of the other laboratory,15.207656168806267
+b,5,16,atoms alone,19.37000883747236
+b,5,16,fitted,19.720414700349583
+b,5,16,pre-trained,20.532143184259763
+b,5,16,pre-trained then adapted,20.116066410986786
+b,5,16,settings of the other laboratory,20.532395332200146
+b,5,17,atoms alone,13.002605211663887
+b,5,17,fitted,13.006011556677935
+b,5,17,pre-trained,13.119445095515605
+b,5,17,pre-trained then adapted,13.310862319372504
+b,5,17,settings of the other laboratory,13.144733639414502
+b,5,18,atoms alone,20.270940787190064
+b,5,18,fitted,19.48712276684969
+b,5,18,pre-trained,19.24636731197795
+b,5,18,pre-trained then adapted,16.34510766234498
+b,5,18,settings of the other laboratory,17.522627751096696
+b,5,19,atoms alone,13.643567966782149
+b,5,19,fitted,13.866956370041175
+b,5,19,pre-trained,13.622713098984281
+b,5,19,pre-trained then adapted,13.925251963534933
+b,5,19,settings of the other laboratory,14.139171970733608
+b,10,0,atoms alone,14.45908256605731
+b,10,0,fitted,15.242623770022321
+b,10,0,pre-trained,14.232482228030689
+b,10,0,pre-trained then adapted,16.465711958836877
+b,10,0,settings of the other laboratory,14.393364397622383
+b,10,1,atoms alone,14.917737628908256
+b,10,1,fitted,14.557171018373829
+b,10,1,pre-trained,12.144904559813583
+b,10,1,pre-trained then adapted,12.684339707044256
+b,10,1,settings of the other laboratory,12.308980789819406
+b,10,2,atoms alone,18.299162047862705
+b,10,2,fitted,18.273671746053896
+b,10,2,pre-trained,17.868290428502174
+b,10,2,pre-trained then adapted,17.385579641147423
+b,10,2,settings of the other laboratory,16.849005275347437
+b,10,3,atoms alone,18.25492440112398
+b,10,3,fitted,16.910446761438696
+b,10,3,pre-trained,13.689923066678666
+b,10,3,pre-trained then adapted,17.934073961892395
+b,10,3,settings of the other laboratory,13.393766146763168
+b,10,4,atoms alone,14.961529460428501
+b,10,4,fitted,14.486492414256304
+b,10,4,pre-trained,17.221084291458542
+b,10,4,pre-trained then adapted,17.009230434017805
+b,10,4,settings of the other laboratory,15.699370744517307
+b,10,5,atoms alone,16.851126863423282
+b,10,5,fitted,15.581834759681614
+b,10,5,pre-trained,16.82403108719994
+b,10,5,pre-trained then adapted,14.598751200490021
+b,10,5,settings of the other laboratory,15.709985033097638
+b,10,6,atoms alone,23.93496027433087
+b,10,6,fitted,25.460162930580108
+b,10,6,pre-trained,19.128535187240935
+b,10,6,pre-trained then adapted,22.550843384893003
+b,10,6,settings of the other laboratory,17.761017250942665
+b,10,7,atoms alone,15.491848287442632
+b,10,7,fitted,15.201789482994196
+b,10,7,pre-trained,18.54999233914475
+b,10,7,pre-trained then adapted,18.319880474482463
+b,10,7,settings of the other laboratory,17.217725539228244
+b,10,8,atoms alone,15.406689175814504
+b,10,8,fitted,14.770163790916138
+b,10,8,pre-trained,13.716211796413116
+b,10,8,pre-trained then adapted,16.408983601649187
+b,10,8,settings of the other laboratory,12.720240518599212
+b,10,9,atoms alone,13.594807239259262
+b,10,9,fitted,14.218051567070596
+b,10,9,pre-trained,13.421174068223898
+b,10,9,pre-trained then adapted,15.446969912763427
+b,10,9,settings of the other laboratory,13.211261100293704
+b,10,10,atoms alone,32.86251608684301
+b,10,10,fitted,30.800684170051
+b,10,10,pre-trained,28.531602509724596
+b,10,10,pre-trained then adapted,29.917131630512294
+b,10,10,settings of the other laboratory,29.50149865742925
+b,10,11,atoms alone,15.617377824646626
+b,10,11,fitted,15.427080645468767
+b,10,11,pre-trained,13.181241427360067
+b,10,11,pre-trained then adapted,13.932210089356289
+b,10,11,settings of the other laboratory,11.902217081454959
+b,10,12,atoms alone,12.969250497827586
+b,10,12,fitted,11.502994378600938
+b,10,12,pre-trained,14.465469410552618
+b,10,12,pre-trained then adapted,9.742851387347015
+b,10,12,settings of the other laboratory,12.34659710466156
+b,10,13,atoms alone,14.720969975900049
+b,10,13,fitted,14.281519727853377
+b,10,13,pre-trained,13.136895183266937
+b,10,13,pre-trained then adapted,13.222068156977228
+b,10,13,settings of the other laboratory,13.66735533742566
+b,10,14,atoms alone,14.16983589786844
+b,10,14,fitted,17.724477652663307
+b,10,14,pre-trained,15.091046818554918
+b,10,14,pre-trained then adapted,17.018993130487367
+b,10,14,settings of the other laboratory,13.932030368062083
+b,10,15,atoms alone,20.46885824944112
+b,10,15,fitted,21.51028206274583
+b,10,15,pre-trained,20.054185535891456
+b,10,15,pre-trained then adapted,20.750254949098125
+b,10,15,settings of the other laboratory,18.992168911814456
+b,10,16,atoms alone,17.53870272772654
+b,10,16,fitted,17.112834428870684
+b,10,16,pre-trained,17.181460938055015
+b,10,16,pre-trained then adapted,19.694488037162532
+b,10,16,settings of the other laboratory,16.51708691785995
+b,10,17,atoms alone,14.431937460481908
+b,10,17,fitted,13.85540131279048
+b,10,17,pre-trained,11.490611488748105
+b,10,17,pre-trained then adapted,9.832464590506042
+b,10,17,settings of the other laboratory,10.125681600794591
+b,10,18,atoms alone,19.754603014084996
+b,10,18,fitted,19.235748599793848
+b,10,18,pre-trained,18.209875393790103
+b,10,18,pre-trained then adapted,17.40252990072946
+b,10,18,settings of the other laboratory,17.930344014225952
+b,10,19,atoms alone,21.495471246798825
+b,10,19,fitted,21.291613290777146
+b,10,19,pre-trained,19.87157045804762
+b,10,19,pre-trained then adapted,19.584294219503203
+b,10,19,settings of the other laboratory,20.607788377421947
+b,20,0,atoms alone,22.2815009562037
+b,20,0,fitted,9.267677857967461
+b,20,0,pre-trained,11.70484902119421
+b,20,0,pre-trained then adapted,9.081519727431473
+b,20,0,settings of the other laboratory,10.7960015683196
+b,20,1,atoms alone,13.910831040238044
+b,20,1,fitted,8.502680905599835
+b,20,1,pre-trained,7.686928747000292
+b,20,1,pre-trained then adapted,7.6609915389637555
+b,20,1,settings of the other laboratory,7.709657865280705
+b,20,2,atoms alone,15.137099333549664
+b,20,2,fitted,13.095402012223945
+b,20,2,pre-trained,10.014121093438723
+b,20,2,pre-trained then adapted,11.03003098307486
+b,20,2,settings of the other laboratory,9.924301009663573
+b,20,3,atoms alone,13.898028954332439
+b,20,3,fitted,13.855729123421472
+b,20,3,pre-trained,12.99181891946761
+b,20,3,pre-trained then adapted,11.915438571193484
+b,20,3,settings of the other laboratory,11.4097222658709
+b,20,4,atoms alone,14.939116322603052
+b,20,4,fitted,10.93201073464491
+b,20,4,pre-trained,11.167580861167488
+b,20,4,pre-trained then adapted,10.551807383723911
+b,20,4,settings of the other laboratory,10.35410789394955
+b,20,5,atoms alone,18.058653547690252
+b,20,5,fitted,11.812546155731981
+b,20,5,pre-trained,12.735102984494441
+b,20,5,pre-trained then adapted,11.11325497336817
+b,20,5,settings of the other laboratory,12.293035509823405
+b,20,6,atoms alone,15.751946721834527
+b,20,6,fitted,15.68900991894473
+b,20,6,pre-trained,10.158179989117501
+b,20,6,pre-trained then adapted,13.584532090305888
+b,20,6,settings of the other laboratory,10.697827832116642
+b,20,7,atoms alone,12.870229581997378
+b,20,7,fitted,11.421543196371667
+b,20,7,pre-trained,8.89488720711148
+b,20,7,pre-trained then adapted,8.796719335271067
+b,20,7,settings of the other laboratory,9.065965756187524
+b,20,8,atoms alone,17.62949670444877
+b,20,8,fitted,10.329898254834823
+b,20,8,pre-trained,9.447575379602027
+b,20,8,pre-trained then adapted,8.999311997196614
+b,20,8,settings of the other laboratory,10.61515269141294
+b,20,9,atoms alone,12.887317842832212
+b,20,9,fitted,10.732882675955056
+b,20,9,pre-trained,8.333224851640034
+b,20,9,pre-trained then adapted,8.62319229458738
+b,20,9,settings of the other laboratory,8.05234709806086
+b,20,10,atoms alone,13.597843759132015
+b,20,10,fitted,10.65570662565827
+b,20,10,pre-trained,12.563771832889696
+b,20,10,pre-trained then adapted,10.021771932537886
+b,20,10,settings of the other laboratory,12.250578265474374
+b,20,11,atoms alone,13.072381356088183
+b,20,11,fitted,12.65899527104682
+b,20,11,pre-trained,10.508982582616788
+b,20,11,pre-trained then adapted,9.931940598269785
+b,20,11,settings of the other laboratory,9.893539261880823
+b,20,12,atoms alone,21.05520140708459
+b,20,12,fitted,16.076688340744074
+b,20,12,pre-trained,15.790822648667232
+b,20,12,pre-trained then adapted,13.19872979629706
+b,20,12,settings of the other laboratory,17.162018572421186
+b,20,13,atoms alone,12.895433459725972
+b,20,13,fitted,9.962986325406172
+b,20,13,pre-trained,8.821911936037083
+b,20,13,pre-trained then adapted,9.51021652407997
+b,20,13,settings of the other laboratory,9.284375184513577
+b,20,14,atoms alone,15.234458336224476
+b,20,14,fitted,11.505702738781505
+b,20,14,pre-trained,10.953954160263411
+b,20,14,pre-trained then adapted,10.672830827074083
+b,20,14,settings of the other laboratory,10.829561642944029
+b,20,15,atoms alone,13.273035160643062
+b,20,15,fitted,12.204681284795154
+b,20,15,pre-trained,10.36831941980879
+b,20,15,pre-trained then adapted,11.131731064099691
+b,20,15,settings of the other laboratory,10.13699794971261
+b,20,16,atoms alone,13.780054970148699
+b,20,16,fitted,10.539200074481732
+b,20,16,pre-trained,11.059172794867886
+b,20,16,pre-trained then adapted,10.632586067257826
+b,20,16,settings of the other laboratory,10.912213308372857
+b,20,17,atoms alone,14.023758369296946
+b,20,17,fitted,7.131302240941946
+b,20,17,pre-trained,11.405449506274602
+b,20,17,pre-trained then adapted,9.630930273811032
+b,20,17,settings of the other laboratory,10.461853334156983
+b,20,18,atoms alone,14.495004487443152
+b,20,18,fitted,10.950059892297785
+b,20,18,pre-trained,9.800452456783406
+b,20,18,pre-trained then adapted,8.565122524944236
+b,20,18,settings of the other laboratory,9.462573624643726
+b,20,19,atoms alone,12.694367447054717
+b,20,19,fitted,9.265994902577978
+b,20,19,pre-trained,9.697209854880231
+b,20,19,pre-trained then adapted,8.87934293369101
+b,20,19,settings of the other laboratory,7.690544062646413
+b,50,0,atoms alone,13.224277362140633
+b,50,0,fitted,5.6856246845964105
+b,50,0,pre-trained,8.112327639292152
+b,50,0,pre-trained then adapted,6.5035218079754795
+b,50,0,settings of the other laboratory,7.988249247006439
+b,50,1,atoms alone,12.325301687657639
+b,50,1,fitted,4.661868629529962
+b,50,1,pre-trained,7.39771146280759
+b,50,1,pre-trained then adapted,6.048513907449243
+b,50,1,settings of the other laboratory,6.687264925633125
+b,50,2,atoms alone,13.850565088916357
+b,50,2,fitted,7.033762690108712
+b,50,2,pre-trained,7.165112699883204
+b,50,2,pre-trained then adapted,6.390386909643327
+b,50,2,settings of the other laboratory,6.950736171459928
+b,50,3,atoms alone,13.573555592530756
+b,50,3,fitted,6.299435274726394
+b,50,3,pre-trained,7.104649078898494
+b,50,3,pre-trained then adapted,6.117488319912044
+b,50,3,settings of the other laboratory,7.051830545631455
+b,50,4,atoms alone,12.723436531312954
+b,50,4,fitted,6.067827597328742
+b,50,4,pre-trained,6.8631196760179005
+b,50,4,pre-trained then adapted,5.571069987123733
+b,50,4,settings of the other laboratory,5.900324795149105
+b,50,5,atoms alone,16.554179899413086
+b,50,5,fitted,8.324137837513666
+b,50,5,pre-trained,8.796708385333085
+b,50,5,pre-trained then adapted,7.979815290028054
+b,50,5,settings of the other laboratory,8.6863479241061
+b,50,6,atoms alone,17.81320220186376
+b,50,6,fitted,10.219702099679433
+b,50,6,pre-trained,10.690218505410906
+b,50,6,pre-trained then adapted,9.758808352552094
+b,50,6,settings of the other laboratory,10.407660886340663
+b,50,7,atoms alone,13.85534483787891
+b,50,7,fitted,5.6973207161607125
+b,50,7,pre-trained,7.1951571192670825
+b,50,7,pre-trained then adapted,5.568233759218427
+b,50,7,settings of the other laboratory,6.973122581933126
+b,50,8,atoms alone,12.515136906880299
+b,50,8,fitted,5.496146567114017
+b,50,8,pre-trained,8.54271470362977
+b,50,8,pre-trained then adapted,5.521096142945394
+b,50,8,settings of the other laboratory,7.66029680030193
+b,50,9,atoms alone,13.137916715640817
+b,50,9,fitted,5.804764534289282
+b,50,9,pre-trained,7.524287321030854
+b,50,9,pre-trained then adapted,5.357354290405786
+b,50,9,settings of the other laboratory,7.202796078479441
+b,50,10,atoms alone,13.640725206771137
+b,50,10,fitted,5.079923429713494
+b,50,10,pre-trained,8.823166196908508
+b,50,10,pre-trained then adapted,8.273730812481958
+b,50,10,settings of the other laboratory,8.2212883685519
+b,50,11,atoms alone,14.157117778112694
+b,50,11,fitted,7.130012395509943
+b,50,11,pre-trained,6.431900830978532
+b,50,11,pre-trained then adapted,6.282408671316818
+b,50,11,settings of the other laboratory,6.399925429583556
+b,50,12,atoms alone,15.020285319531022
+b,50,12,fitted,5.922579712733412
+b,50,12,pre-trained,6.181963680483385
+b,50,12,pre-trained then adapted,5.199311931376975
+b,50,12,settings of the other laboratory,5.884265655357907
+b,50,13,atoms alone,14.688175823221208
+b,50,13,fitted,6.0423619769438695
+b,50,13,pre-trained,9.216633788292015
+b,50,13,pre-trained then adapted,6.592303972028298
+b,50,13,settings of the other laboratory,8.732115651279257
+b,50,14,atoms alone,12.711122325572905
+b,50,14,fitted,5.3876949358425
+b,50,14,pre-trained,6.7284052181891845
+b,50,14,pre-trained then adapted,5.397752239592666
+b,50,14,settings of the other laboratory,6.3042291320491
+b,50,15,atoms alone,12.924356669027553
+b,50,15,fitted,4.484380296520282
+b,50,15,pre-trained,5.938896282992589
+b,50,15,pre-trained then adapted,4.778090034971016
+b,50,15,settings of the other laboratory,5.929638774776093
+b,50,16,atoms alone,14.550438853613661
+b,50,16,fitted,5.368708595968789
+b,50,16,pre-trained,6.467709110640138
+b,50,16,pre-trained then adapted,5.481459820499849
+b,50,16,settings of the other laboratory,6.156172435660868
+b,50,17,atoms alone,12.737425621984732
+b,50,17,fitted,5.260502435079889
+b,50,17,pre-trained,7.983213060945721
+b,50,17,pre-trained then adapted,5.5935891487552585
+b,50,17,settings of the other laboratory,7.148276319748998
+b,50,18,atoms alone,13.51330528255151
+b,50,18,fitted,6.961019490982142
+b,50,18,pre-trained,6.949242758511526
+b,50,18,pre-trained then adapted,6.539910881704375
+b,50,18,settings of the other laboratory,6.771752206731835
+b,50,19,atoms alone,14.734496823712089
+b,50,19,fitted,6.043288264945226
+b,50,19,pre-trained,6.606056550608624
+b,50,19,pre-trained then adapted,5.19930190888704
+b,50,19,settings of the other laboratory,6.600417855357898
+c,5,0,atoms alone,30.672125644396775
+c,5,0,fitted,28.409088287818566
+c,5,0,pre-trained,26.348603768232973
+c,5,0,pre-trained then adapted,25.714017289044012
+c,5,0,settings of the other laboratory,26.56869408255549
+c,5,1,atoms alone,48.1930811023981
+c,5,1,fitted,15.317069333184902
+c,5,1,pre-trained,18.4148472211372
+c,5,1,pre-trained then adapted,17.649034470716717
+c,5,1,settings of the other laboratory,20.259091741682514
+c,5,2,atoms alone,30.466317922696888
+c,5,2,fitted,29.590831357004447
+c,5,2,pre-trained,14.478877358830257
+c,5,2,pre-trained then adapted,15.857191531908425
+c,5,2,settings of the other laboratory,26.029625681796183
+c,5,3,atoms alone,28.10440199358858
+c,5,3,fitted,25.41037037013428
+c,5,3,pre-trained,20.797595561475156
+c,5,3,pre-trained then adapted,22.560820501734348
+c,5,3,settings of the other laboratory,25.84913477350861
+c,5,4,atoms alone,30.930864723489627
+c,5,4,fitted,27.10087329184145
+c,5,4,pre-trained,12.344273250741498
+c,5,4,pre-trained then adapted,20.788242581564514
+c,5,4,settings of the other laboratory,17.123990794096468
+c,5,5,atoms alone,31.92504893305515
+c,5,5,fitted,20.031066469748477
+c,5,5,pre-trained,17.216208564679054
+c,5,5,pre-trained then adapted,15.544450942034326
+c,5,5,settings of the other laboratory,19.173019254117758
+c,5,6,atoms alone,26.47721147571438
+c,5,6,fitted,24.980299367122033
+c,5,6,pre-trained,14.219614608032142
+c,5,6,pre-trained then adapted,19.098092794789505
+c,5,6,settings of the other laboratory,20.068955057534314
+c,5,7,atoms alone,34.54264520671417
+c,5,7,fitted,15.345711727263133
+c,5,7,pre-trained,16.521628076127023
+c,5,7,pre-trained then adapted,15.966128601071748
+c,5,7,settings of the other laboratory,20.05737761071552
+c,5,8,atoms alone,43.25466680069374
+c,5,8,fitted,44.49328435257457
+c,5,8,pre-trained,45.60902230758231
+c,5,8,pre-trained then adapted,45.141074108045636
+c,5,8,settings of the other laboratory,41.87872641802413
+c,5,9,atoms alone,27.397377501266686
+c,5,9,fitted,21.68708986847497
+c,5,9,pre-trained,20.593553538529555
+c,5,9,pre-trained then adapted,21.369798857610263
+c,5,9,settings of the other laboratory,19.487853657917036
+c,5,10,atoms alone,28.803535051679283
+c,5,10,fitted,22.525018425353334
+c,5,10,pre-trained,20.46571272459599
+c,5,10,pre-trained then adapted,19.756984308968654
+c,5,10,settings of the other laboratory,21.357647542413897
+c,5,11,atoms alone,34.34710336070857
+c,5,11,fitted,22.25797663284316
+c,5,11,pre-trained,16.338220081400493
+c,5,11,pre-trained then adapted,16.927583193703807
+c,5,11,settings of the other laboratory,20.219458303964508
+c,5,12,atoms alone,33.267183038766966
+c,5,12,fitted,32.003481384297366
+c,5,12,pre-trained,15.215767869694975
+c,5,12,pre-trained then adapted,12.530075561953597
+c,5,12,settings of the other laboratory,15.768010306644141
+c,5,13,atoms alone,31.090827504205684
+c,5,13,fitted,17.47889912477041
+c,5,13,pre-trained,17.132140422402273
+c,5,13,pre-trained then adapted,16.021426273723865
+c,5,13,settings of the other laboratory,22.97755076444332
+c,5,14,atoms alone,44.310746819985944
+c,5,14,fitted,36.957116414091935
+c,5,14,pre-trained,14.646642058715397
+c,5,14,pre-trained then adapted,12.711678681133215
+c,5,14,settings of the other laboratory,18.382594721291493
+c,5,15,atoms alone,45.10260876902134
+c,5,15,fitted,35.86495809130506
+c,5,15,pre-trained,19.063594779728966
+c,5,15,pre-trained then adapted,14.956872208278634
+c,5,15,settings of the other laboratory,27.797121233044646
+c,5,16,atoms alone,34.60450664645229
+c,5,16,fitted,19.265161849780437
+c,5,16,pre-trained,13.769384514424555
+c,5,16,pre-trained then adapted,14.785825940995371
+c,5,16,settings of the other laboratory,21.501871317338512
+c,5,17,atoms alone,28.444144943600815
+c,5,17,fitted,37.79265811309117
+c,5,17,pre-trained,18.44042223133833
+c,5,17,pre-trained then adapted,19.092179793946446
+c,5,17,settings of the other laboratory,36.766846637965536
+c,5,18,atoms alone,34.25253526298667
+c,5,18,fitted,22.64823682352558
+c,5,18,pre-trained,15.741380054190069
+c,5,18,pre-trained then adapted,20.550596758803792
+c,5,18,settings of the other laboratory,23.53408182377684
+c,5,19,atoms alone,36.206164260482126
+c,5,19,fitted,14.931689895586226
+c,5,19,pre-trained,14.373348804635995
+c,5,19,pre-trained then adapted,14.5835571763952
+c,5,19,settings of the other laboratory,29.255811181772703
+c,10,0,atoms alone,27.65964824888335
+c,10,0,fitted,16.165400666530314
+c,10,0,pre-trained,10.303045263499593
+c,10,0,pre-trained then adapted,12.069316279838787
+c,10,0,settings of the other laboratory,15.372045444602943
+c,10,1,atoms alone,28.292573122964562
+c,10,1,fitted,15.154885082322453
+c,10,1,pre-trained,7.965369808606351
+c,10,1,pre-trained then adapted,14.276781271789556
+c,10,1,settings of the other laboratory,14.054738021600496
+c,10,2,atoms alone,28.38313555711016
+c,10,2,fitted,16.63274638714431
+c,10,2,pre-trained,19.936365505166982
+c,10,2,pre-trained then adapted,19.703889938868834
+c,10,2,settings of the other laboratory,20.058625425132828
+c,10,3,atoms alone,29.799632704947108
+c,10,3,fitted,12.434128494568684
+c,10,3,pre-trained,8.628794684771563
+c,10,3,pre-trained then adapted,11.747120518626787
+c,10,3,settings of the other laboratory,15.551410923038025
+c,10,4,atoms alone,27.0872083471594
+c,10,4,fitted,26.50668333574883
+c,10,4,pre-trained,9.081357369700314
+c,10,4,pre-trained then adapted,9.654907392214316
+c,10,4,settings of the other laboratory,19.927080955697654
+c,10,5,atoms alone,34.50440927994743
+c,10,5,fitted,10.584889362335913
+c,10,5,pre-trained,10.159362033873576
+c,10,5,pre-trained then adapted,9.912285638663233
+c,10,5,settings of the other laboratory,11.270075259290426
+c,10,6,atoms alone,26.713742372581095
+c,10,6,fitted,17.11735783210161
+c,10,6,pre-trained,10.311462994560523
+c,10,6,pre-trained then adapted,14.187293114462559
+c,10,6,settings of the other laboratory,17.912421798672863
+c,10,7,atoms alone,32.42674354812747
+c,10,7,fitted,22.977838318762235
+c,10,7,pre-trained,11.91903755529403
+c,10,7,pre-trained then adapted,14.372158697890676
+c,10,7,settings of the other laboratory,22.43230388897789
+c,10,8,atoms alone,34.4696241603998
+c,10,8,fitted,11.242176967998452
+c,10,8,pre-trained,6.574282148520401
+c,10,8,pre-trained then adapted,9.910758947592804
+c,10,8,settings of the other laboratory,14.239939779784306
+c,10,9,atoms alone,36.486580727718646
+c,10,9,fitted,14.704171499154702
+c,10,9,pre-trained,18.07491076387715
+c,10,9,pre-trained then adapted,16.707213261696893
+c,10,9,settings of the other laboratory,17.919513290527632
+c,10,10,atoms alone,26.79786495060823
+c,10,10,fitted,14.653677952605275
+c,10,10,pre-trained,10.134784132478593
+c,10,10,pre-trained then adapted,14.655339891140494
+c,10,10,settings of the other laboratory,19.042751082881406
+c,10,11,atoms alone,37.05432274505841
+c,10,11,fitted,19.416007454937994
+c,10,11,pre-trained,16.60431428408798
+c,10,11,pre-trained then adapted,18.521933002099257
+c,10,11,settings of the other laboratory,18.03825089434739
+c,10,12,atoms alone,26.690540737294448
+c,10,12,fitted,16.581764106455008
+c,10,12,pre-trained,7.562766983753175
+c,10,12,pre-trained then adapted,14.212284437772459
+c,10,12,settings of the other laboratory,17.66233265632322
+c,10,13,atoms alone,26.924926557768284
+c,10,13,fitted,21.252511367239553
+c,10,13,pre-trained,13.91607766436158
+c,10,13,pre-trained then adapted,13.58855388215048
+c,10,13,settings of the other laboratory,18.553665318696154
+c,10,14,atoms alone,27.590193552522173
+c,10,14,fitted,14.828091865449737
+c,10,14,pre-trained,16.83712977567338
+c,10,14,pre-trained then adapted,15.437768026298944
+c,10,14,settings of the other laboratory,22.457122174454724
+c,10,15,atoms alone,30.442276503907767
+c,10,15,fitted,11.854891673041621
+c,10,15,pre-trained,11.609630228942917
+c,10,15,pre-trained then adapted,11.451524207225381
+c,10,15,settings of the other laboratory,17.994795018818305
+c,10,16,atoms alone,30.987407514263563
+c,10,16,fitted,12.651677405402495
+c,10,16,pre-trained,8.462845948678622
+c,10,16,pre-trained then adapted,9.00027218222871
+c,10,16,settings of the other laboratory,13.030083970297786
+c,10,17,atoms alone,28.92956834973254
+c,10,17,fitted,15.88818240419348
+c,10,17,pre-trained,14.806760088706566
+c,10,17,pre-trained then adapted,15.435675162502534
+c,10,17,settings of the other laboratory,23.816248204016684
+c,10,18,atoms alone,27.097898690671713
+c,10,18,fitted,17.406712031690727
+c,10,18,pre-trained,13.760614407179197
+c,10,18,pre-trained then adapted,15.254724007974941
+c,10,18,settings of the other laboratory,18.284231383160403
+c,10,19,atoms alone,27.098462309124073
+c,10,19,fitted,18.310182935664006
+c,10,19,pre-trained,11.908265377205671
+c,10,19,pre-trained then adapted,12.810429989216608
+c,10,19,settings of the other laboratory,20.727451562523356
+c,20,0,atoms alone,26.451175096070028
+c,20,0,fitted,11.081488898106954
+c,20,0,pre-trained,8.940877216944743
+c,20,0,pre-trained then adapted,10.642897586124208
+c,20,0,settings of the other laboratory,11.28853483257978
+c,20,1,atoms alone,27.16283488268323
+c,20,1,fitted,11.68972704038887
+c,20,1,pre-trained,6.138482823776323
+c,20,1,pre-trained then adapted,9.656079858042805
+c,20,1,settings of the other laboratory,14.454778992238213
+c,20,2,atoms alone,27.453436269424063
+c,20,2,fitted,8.525983425296403
+c,20,2,pre-trained,8.714465705168342
+c,20,2,pre-trained then adapted,8.995883463386875
+c,20,2,settings of the other laboratory,18.68063419625008
+c,20,3,atoms alone,30.538309484966003
+c,20,3,fitted,6.863059178790522
+c,20,3,pre-trained,6.990398951320281
+c,20,3,pre-trained then adapted,7.632751128179058
+c,20,3,settings of the other laboratory,14.938261239016395
+c,20,4,atoms alone,27.35669989905437
+c,20,4,fitted,7.034454176171638
+c,20,4,pre-trained,6.8043586357587635
+c,20,4,pre-trained then adapted,7.127165899659124
+c,20,4,settings of the other laboratory,15.98694159284489
+c,20,5,atoms alone,27.986109561004113
+c,20,5,fitted,9.767850990597648
+c,20,5,pre-trained,8.475957100444441
+c,20,5,pre-trained then adapted,9.363854092668335
+c,20,5,settings of the other laboratory,14.171409069281161
+c,20,6,atoms alone,32.802025378379504
+c,20,6,fitted,7.912595293092508
+c,20,6,pre-trained,7.461594804989946
+c,20,6,pre-trained then adapted,7.41488567803471
+c,20,6,settings of the other laboratory,15.879222931827627
+c,20,7,atoms alone,25.88106255822083
+c,20,7,fitted,17.18607903642053
+c,20,7,pre-trained,7.21305639689684
+c,20,7,pre-trained then adapted,15.944227874326135
+c,20,7,settings of the other laboratory,16.67970331615819
+c,20,8,atoms alone,27.838883683297958
+c,20,8,fitted,11.65168561358536
+c,20,8,pre-trained,7.768296450751642
+c,20,8,pre-trained then adapted,10.142103722670901
+c,20,8,settings of the other laboratory,15.394199206586942
+c,20,9,atoms alone,29.886408515506865
+c,20,9,fitted,7.974238661161074
+c,20,9,pre-trained,8.501542494254876
+c,20,9,pre-trained then adapted,7.594073860528418
+c,20,9,settings of the other laboratory,14.093066238913993
+c,20,10,atoms alone,30.389654568738983
+c,20,10,fitted,9.918146459986724
+c,20,10,pre-trained,9.401202451790823
+c,20,10,pre-trained then adapted,9.135563612331605
+c,20,10,settings of the other laboratory,13.148602316725711
+c,20,11,atoms alone,26.948019033080477
+c,20,11,fitted,9.175731998400359
+c,20,11,pre-trained,7.275715748587553
+c,20,11,pre-trained then adapted,10.404742359171298
+c,20,11,settings of the other laboratory,18.866044615451845
+c,20,12,atoms alone,27.23622552412375
+c,20,12,fitted,10.044146321900255
+c,20,12,pre-trained,7.338719790181444
+c,20,12,pre-trained then adapted,8.759066984486262
+c,20,12,settings of the other laboratory,15.559441841362837
+c,20,13,atoms alone,29.512080011438464
+c,20,13,fitted,17.704352093063523
+c,20,13,pre-trained,6.771285571746503
+c,20,13,pre-trained then adapted,10.596062628030595
+c,20,13,settings of the other laboratory,22.033747441401285
+c,20,14,atoms alone,26.196848469715093
+c,20,14,fitted,10.623226467356318
+c,20,14,pre-trained,9.851773767491704
+c,20,14,pre-trained then adapted,10.538431578767334
+c,20,14,settings of the other laboratory,15.846432162105774
+c,20,15,atoms alone,38.33075492206041
+c,20,15,fitted,8.312997844336339
+c,20,15,pre-trained,8.88388684110883
+c,20,15,pre-trained then adapted,8.119995086372915
+c,20,15,settings of the other laboratory,11.94714508680656
+c,20,16,atoms alone,32.1603199997513
+c,20,16,fitted,5.372113989021583
+c,20,16,pre-trained,8.050019843441113
+c,20,16,pre-trained then adapted,13.067216862946681
+c,20,16,settings of the other laboratory,12.617714946549901
+c,20,17,atoms alone,25.758409444631965
+c,20,17,fitted,10.56605751348778
+c,20,17,pre-trained,8.609766178984989
+c,20,17,pre-trained then adapted,9.412970321678307
+c,20,17,settings of the other laboratory,14.475023942001341
+c,20,18,atoms alone,26.519526772816896
+c,20,18,fitted,9.01276182199577
+c,20,18,pre-trained,7.780188236071959
+c,20,18,pre-trained then adapted,9.124354622602157
+c,20,18,settings of the other laboratory,14.267338831441423
+c,20,19,atoms alone,38.03333839886289
+c,20,19,fitted,14.79525903110569
+c,20,19,pre-trained,7.959745820462369
+c,20,19,pre-trained then adapted,14.25897063360893
+c,20,19,settings of the other laboratory,13.68459204035128
+c,50,0,atoms alone,29.64624495992861
+c,50,0,fitted,6.034799725185224
+c,50,0,pre-trained,5.847333759717636
+c,50,0,pre-trained then adapted,6.046808304292492
+c,50,0,settings of the other laboratory,7.910804589188275
+c,50,1,atoms alone,28.524429918226804
+c,50,1,fitted,7.85780531544602
+c,50,1,pre-trained,7.213197251117456
+c,50,1,pre-trained then adapted,7.481221143775968
+c,50,1,settings of the other laboratory,7.740860835118405
+c,50,2,atoms alone,31.13609965290883
+c,50,2,fitted,5.898652110774484
+c,50,2,pre-trained,5.706647115186365
+c,50,2,pre-trained then adapted,5.915121413466199
+c,50,2,settings of the other laboratory,8.787757638743484
+c,50,3,atoms alone,27.220385399826725
+c,50,3,fitted,4.999413384872694
+c,50,3,pre-trained,4.540164640777091
+c,50,3,pre-trained then adapted,4.833083619229336
+c,50,3,settings of the other laboratory,7.903695341487421
+c,50,4,atoms alone,29.070268539444633
+c,50,4,fitted,5.7364349895490845
+c,50,4,pre-trained,5.8774593344385275
+c,50,4,pre-trained then adapted,5.718049522575765
+c,50,4,settings of the other laboratory,7.8280381688807665
+c,50,5,atoms alone,29.68102782785415
+c,50,5,fitted,5.504667036687736
+c,50,5,pre-trained,5.353401883572055
+c,50,5,pre-trained then adapted,5.534820370643441
+c,50,5,settings of the other laboratory,7.356749926224092
+c,50,6,atoms alone,30.605221323652916
+c,50,6,fitted,6.377311854509943
+c,50,6,pre-trained,6.600366410102589
+c,50,6,pre-trained then adapted,6.445913204734774
+c,50,6,settings of the other laboratory,9.592426750058559
+c,50,7,atoms alone,30.892382246790568
+c,50,7,fitted,6.0890086539929635
+c,50,7,pre-trained,6.365940981851142
+c,50,7,pre-trained then adapted,6.100056376056741
+c,50,7,settings of the other laboratory,6.7839836550631
+c,50,8,atoms alone,30.674383116639387
+c,50,8,fitted,7.013573605092333
+c,50,8,pre-trained,4.595995438003019
+c,50,8,pre-trained then adapted,6.988907812954874
+c,50,8,settings of the other laboratory,7.185702418891385
+c,50,9,atoms alone,34.72064007888661
+c,50,9,fitted,5.7904954578762835
+c,50,9,pre-trained,5.856391025053818
+c,50,9,pre-trained then adapted,5.763541989320699
+c,50,9,settings of the other laboratory,8.02282983315609
+c,50,10,atoms alone,28.067569353741305
+c,50,10,fitted,4.842420023328881
+c,50,10,pre-trained,5.2179649058753625
+c,50,10,pre-trained then adapted,6.105464350934121
+c,50,10,settings of the other laboratory,7.0995472952793515
+c,50,11,atoms alone,27.35106279484811
+c,50,11,fitted,5.964839318493547
+c,50,11,pre-trained,6.1600204410137245
+c,50,11,pre-trained then adapted,5.997659214078767
+c,50,11,settings of the other laboratory,6.433107236756095
+c,50,12,atoms alone,28.196023915398367
+c,50,12,fitted,7.337288514605832
+c,50,12,pre-trained,5.685447981969251
+c,50,12,pre-trained then adapted,7.373853745911853
+c,50,12,settings of the other laboratory,10.099270973875383
+c,50,13,atoms alone,28.009401335325425
+c,50,13,fitted,4.941884157290374
+c,50,13,pre-trained,4.8869524239532405
+c,50,13,pre-trained then adapted,5.003744867831714
+c,50,13,settings of the other laboratory,7.747616578311951
+c,50,14,atoms alone,26.15932041088505
+c,50,14,fitted,4.615290514005507
+c,50,14,pre-trained,4.702731625052179
+c,50,14,pre-trained then adapted,4.6055287872454125
+c,50,14,settings of the other laboratory,6.717100408367761
+c,50,15,atoms alone,25.87644882121027
+c,50,15,fitted,7.229646871915423
+c,50,15,pre-trained,5.440525250948826
+c,50,15,pre-trained then adapted,7.046326233964885
+c,50,15,settings of the other laboratory,6.736136407728416
+c,50,16,atoms alone,31.04945042116698
+c,50,16,fitted,5.07803497320827
+c,50,16,pre-trained,5.154388181991824
+c,50,16,pre-trained then adapted,4.797859702289403
+c,50,16,settings of the other laboratory,7.279045302910595
+c,50,17,atoms alone,34.3287565880551
+c,50,17,fitted,7.60970064080891
+c,50,17,pre-trained,6.536727283845775
+c,50,17,pre-trained then adapted,7.743853066735136
+c,50,17,settings of the other laboratory,9.64881779199103
+c,50,18,atoms alone,29.43893615581344
+c,50,18,fitted,4.2710092656808305
+c,50,18,pre-trained,4.342079896371971
+c,50,18,pre-trained then adapted,4.300621168976615
+c,50,18,settings of the other laboratory,7.896127253391021
+c,50,19,atoms alone,30.39442069535778
+c,50,19,fitted,5.6594251812272836
+c,50,19,pre-trained,5.615064991299209
+c,50,19,pre-trained then adapted,5.656186838644504
+c,50,19,settings of the other laboratory,8.82521882869149

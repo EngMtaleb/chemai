@@ -83,6 +83,20 @@ pre-trained audio model, on three public tests.
 - **Its main limit:** these are not challenge entries. The challenges are closed, and the system uses a pre-trained model the
   2020 and 2022 teams did not have; the two later results rest on choices made after a first scoring.
 
+## AI for Catalytic Reactors
+
+A catalyst changes while it works: how do we know its state from little data? Two reactors, public data only: methanol synthesis in
+a laboratory reactor, and FCC in a refinery. Three questions each, every result on real measurements.
+
+[Write-up](projects/p05_catalytic_reactors/README.md)
+
+- **Methanol:** catalyst activity read from the running data, error 28 % → 3.4 % when the last control run is four experiments old;
+  the outlet minute by minute, 6.6 % → 4.8 % with a small AI on the physics; a new laboratory from 5 runs, 25.7 % against 34.5 %
+  for the AI alone.
+- **FCC:** a different catalyst from one laboratory run, 0.65 against 1.37 wt% conversion for the simple rule; a once-a-day number
+  between two samples on a commercial unit, 46 % lower error than keeping the last sample; laboratory to unit, 0.21 against 0.67 wt%.
+- **Its main limits:** a laboratory reactor is not a plant, and the laboratory-to-unit test rests on four catalysts of one refinery.
+
 ## Run it
 
 ```bash

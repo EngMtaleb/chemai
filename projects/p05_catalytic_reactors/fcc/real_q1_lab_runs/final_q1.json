@@ -1,0 +1,55 @@
+{
+ "mae": {
+  "1": {
+   "simple rule": 1.372,
+   "new runs only": 1.127,
+   "properties only": 0.735,
+   "ours": 0.654
+  },
+  "2": {
+   "simple rule": 1.156,
+   "new runs only": 0.973,
+   "properties only": 0.742,
+   "ours": 0.604
+  },
+  "3": {
+   "simple rule": 1.106,
+   "new runs only": 0.914,
+   "properties only": 0.725,
+   "ours": 0.567
+  }
+ },
+ "share": {
+  "1": 0.73,
+  "2": 0.84,
+  "3": 0.89
+ },
+ "chosen": {
+  "gaussian process": 12,
+  "linear": 1
+ },
+ "n_cases": {
+  "1": 3920,
+  "2": 3120,
+  "3": 2320
+ },
+ "cats_better": {
+  "1": [
+   10,
+   10
+  ],
+  "2": [
+   10,
+   10
+  ],
+  "3": [
+   10,
+   10
+  ]
+ },
+ "gain_vs_simple_pct": {
+  "1": 52.3,
+  "2": 47.8,
+  "3": 48.7
+ }
+}

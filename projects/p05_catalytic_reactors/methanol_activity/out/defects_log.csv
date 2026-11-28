@@ -1,0 +1,125 @@
+code,severity,scope,where,count,description,action
+GC-EDGE-STAMP,info,dataset,all experiments,126,GC rows stamped exactly at the first or last inlet timestamp of their file (true sampling time may differ by up to one GC interval),flagged f_edge_stamp
+GC-NEG-Y,minor,experiment,MeOH_019,1,GC rows with a negative mole fraction (y_h2o: 1),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_020,1,GC rows with a negative mole fraction (y_h2o: 1),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_022,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_023,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_024,2,GC rows with a negative mole fraction (y_h2o: 2),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_025,2,GC rows with a negative mole fraction (y_h2o: 2),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_026,2,GC rows with a negative mole fraction (y_h2o: 2),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_027,10,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 10)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_028,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_029,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_030,1,GC rows with a negative mole fraction (y_h2o: 1),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_031,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_032,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_033,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_034,6,GC rows with a negative mole fraction (y_h2o: 6),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_035,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_036,1,GC rows with a negative mole fraction (y_h2o: 1),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_037,1,GC rows with a negative mole fraction (y_h2o: 1),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_038,2,GC rows with a negative mole fraction (y_h2o: 2),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_039,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_040,2,GC rows with a negative mole fraction (y_h2o: 2),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_041,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_042,2,GC rows with a negative mole fraction (y_h2o: 2),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_043,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_044,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_045,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_046,3,GC rows with a negative mole fraction (y_h2o: 3),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_047,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_048,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_049,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_050,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_051,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_052,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_053,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_054,2,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_055,3,GC rows with a negative mole fraction (y_h2o: 3),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_056,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_058,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_059,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_060,1,GC rows with a negative mole fraction (y_h2o: 1),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_061,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_067,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_072,3,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 3)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_073,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_074,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_076,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_077,2,"GC rows with a negative mole fraction (y_co: 2, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_078,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_079,1,GC rows with a negative mole fraction (y_h2o: 1),raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_080,1,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_082,2,"GC rows with a negative mole fraction (y_co: 2, y_h2o: 2)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_083,1,"GC rows with a negative mole fraction (y_co2: 1, y_co: 1, y_h2o: 1)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_084,3,"GC rows with a negative mole fraction (y_co: 1, y_h2o: 3)",raw value kept and flagged f_neg_y
+GC-NEG-Y,minor,experiment,MeOH_091,1,GC rows with a negative mole fraction (y_meoh: 1),raw value kept and flagged f_neg_y
+GC-NO-INLET,minor,experiment,MeOH_020,2,GC rows with no inlet sample within 5 s (feed conditions unknown),flagged f_no_inlet
+GC-NO-INLET,minor,experiment,MeOH_026,15,GC rows with no inlet sample within 5 s (feed conditions unknown),flagged f_no_inlet
+GC-NO-INLET,major,experiment,MeOH_036,181,GC rows with no inlet sample within 5 s (feed conditions unknown),flagged f_no_inlet
+GC-NO-INLET,minor,experiment,MeOH_037,2,GC rows with no inlet sample within 5 s (feed conditions unknown),flagged f_no_inlet
+GC-NO-INLET,major,experiment,MeOH_042,33,GC rows with no inlet sample within 5 s (feed conditions unknown),flagged f_no_inlet
+GC-TS-COLLAPSED,minor,experiment,MeOH_020,2,GC rows that share one timestamp: they were measured while the inlet log was paused or had ended (est_in_gap: 2),time estimated in column t (logged value kept in t_logged); quality in t_quality
+GC-TS-COLLAPSED,minor,experiment,MeOH_026,15,GC rows that share one timestamp: they were measured while the inlet log was paused or had ended (est_in_gap: 15),time estimated in column t (logged value kept in t_logged); quality in t_quality
+GC-TS-COLLAPSED,major,experiment,MeOH_036,181,GC rows that share one timestamp: they were measured while the inlet log was paused or had ended (est_after_log_end: 181),time estimated in column t (logged value kept in t_logged); quality in t_quality
+GC-TS-COLLAPSED,minor,experiment,MeOH_037,2,GC rows that share one timestamp: they were measured while the inlet log was paused or had ended (est_before_log_start: 2),time estimated in column t (logged value kept in t_logged); quality in t_quality
+GC-TS-COLLAPSED,major,experiment,MeOH_042,34,GC rows that share one timestamp: they were measured while the inlet log was paused or had ended (est_in_gap: 34),time estimated in column t (logged value kept in t_logged); quality in t_quality
+GC-YSUM-BIAS,major,dataset,all experiments,15801,GC mole fractions do not sum to one: median 1.0336 (5th to 95th percentile 1.0247 to 1.0401),raw values kept; y_sum provided; no normalisation applied at this stage
+GC-YSUM-LOW,minor,experiment,MeOH_027,11,GC rows whose mole fractions sum below 0.90 (lowest 0.770),flagged f_ysum_low
+GC-YSUM-LOW,minor,experiment,MeOH_044,17,GC rows whose mole fractions sum below 0.90 (lowest 0.772),flagged f_ysum_low
+IN-EMPTY,minor,experiment,MeOH_042,2,"inlet lines with no timestamp and no values (written as NaT, NaN, ...)",rows dropped
+IN-GAP,minor,experiment,MeOH_020,5,"pauses in the inlet log longer than 10 s (longest 280 s, total 404 s)",log split into numbered blocks (column block)
+IN-GAP,major,experiment,MeOH_022,1,"pauses in the inlet log longer than 10 s (longest 1514 s, total 1514 s)",log split into numbered blocks (column block)
+IN-GAP,major,experiment,MeOH_026,5,"pauses in the inlet log longer than 10 s (longest 690 s, total 1484 s)",log split into numbered blocks (column block)
+IN-GAP,major,experiment,MeOH_042,2,"pauses in the inlet log longer than 10 s (longest 3084 s, total 3094 s)",log split into numbered blocks (column block)
+IN-GAP,major,experiment,MeOH_060,1,"pauses in the inlet log longer than 10 s (longest 25093 s, total 25093 s)",log split into numbered blocks (column block)
+IN-GAP,major,experiment,MeOH_065,1,"pauses in the inlet log longer than 10 s (longest 13317 s, total 13317 s)",log split into numbered blocks (column block)
+IN-GAP,major,experiment,MeOH_069,1,"pauses in the inlet log longer than 10 s (longest 16128 s, total 16128 s)",log split into numbered blocks (column block)
+IN-GAP,major,experiment,MeOH_091,1,"pauses in the inlet log longer than 10 s (longest 18908 s, total 18908 s)",log split into numbered blocks (column block)
+IN-NEG-CO2,minor,experiment,MeOH_056,3,negative CO2 mass flow (lowest -0.133 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_058,1,negative CO2 mass flow (lowest -0.112 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_059,11,negative CO2 mass flow (lowest -0.145 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_060,2425,negative CO2 mass flow (lowest -2.574 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_061,5,negative CO2 mass flow (lowest -0.128 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_062,1,negative CO2 mass flow (lowest -0.081 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_063,3,negative CO2 mass flow (lowest -0.148 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_065,1,negative CO2 mass flow (lowest -0.129 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_067,7,negative CO2 mass flow (lowest -0.124 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_068,4,negative CO2 mass flow (lowest -0.105 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_072,5,negative CO2 mass flow (lowest -0.093 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_073,2,negative CO2 mass flow (lowest -0.154 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_074,15,negative CO2 mass flow (lowest -0.230 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_076,3,negative CO2 mass flow (lowest -0.186 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_077,6,negative CO2 mass flow (lowest -0.230 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_078,4,negative CO2 mass flow (lowest -0.229 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_079,5,negative CO2 mass flow (lowest -0.180 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_080,3,negative CO2 mass flow (lowest -0.148 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_082,5,negative CO2 mass flow (lowest -0.234 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_083,3,negative CO2 mass flow (lowest -0.217 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-NEG-CO2,minor,experiment,MeOH_084,3,negative CO2 mass flow (lowest -0.144 g/h),raw value kept and flagged; treated as zero in the molar flows
+IN-P-LOW,minor,experiment,MeOH_077,52,"pressure below 1 bar, of which 12 rows negative",flagged f_p_low
+IN-RPM-NA,minor,experiment,MeOH_060,14324,stirrer speed not recorded (14324 of 14324 rows),left empty and flagged f_rpm_missing
+IN-RPM-NA,minor,experiment,MeOH_068,11445,stirrer speed not recorded (11445 of 11445 rows),left empty and flagged f_rpm_missing
+IN-TS-1S,minor,experiment,MeOH_019,14800,inlet logged twice per second but timestamps keep whole seconds only,second row of each pair shifted by 0.5 s and flagged f_ts_estimated
+IN-TS-1S,minor,experiment,MeOH_041,12829,inlet logged twice per second but timestamps keep whole seconds only,second row of each pair shifted by 0.5 s and flagged f_ts_estimated
+IN-TS-1S,minor,experiment,MeOH_048,31840,inlet logged twice per second but timestamps keep whole seconds only,second row of each pair shifted by 0.5 s and flagged f_ts_estimated
+IN-TS-1S,minor,experiment,MeOH_060,7161,inlet logged twice per second but timestamps keep whole seconds only,second row of each pair shifted by 0.5 s and flagged f_ts_estimated
+IN-TS-1S,minor,experiment,MeOH_068,5722,inlet logged twice per second but timestamps keep whole seconds only,second row of each pair shifted by 0.5 s and flagged f_ts_estimated
+INFO-ACT-BLANK,info,dataset,DataInfo-1.csv,6,info rows without a published activity value (62 rows carry one),left empty
+INFO-MASS,major,charge,charge 6,2,catalyst mass listed as 4.3072 g for MeOH_039 MeOH_040 while the rest of the charge has 4.3501 g,published value kept; column mass_differs_from_charge set to 1
+INFO-TWO-TABLES,minor,dataset,DataInfo.csv vs DataInfo-1.csv,1,activity differs between the two information tables for: MeOH_027,DataInfo-1.csv used (it also carries time on stream)
+SET-COVERAGE,major,charge,charge 12,2,files cover 0.43 d of logged operation; last published time on stream 7.36 d; last published runtime 130.9 d,none possible; history between files is unknown
+SET-COVERAGE,info,charge,charge 5,20,files cover 7.50 d of logged operation; last published time on stream 7.36 d; last published runtime 118.7 d,none possible; history between files is unknown
+SET-COVERAGE,major,charge,charge 6,42,files cover 8.65 d of logged operation; last published time on stream 12.09 d; last published runtime 162.1 d,none possible; history between files is unknown
+SET-MISSING-IDS,major,dataset,MeOH_019..MeOH_097,15,experiment numbers absent from the deposit: 057 070 071 081 085 086 087 088 089 090 092 093 094 095 096,none possible; time between experiments is not covered by data
+TS-DATE-LOST,major,experiment,MeOH_022,31997,timestamps hold minutes and seconds only; date and hour are missing,date and hour rebuilt from charge start + published runtime (first stamp agrees within 0.00 s); all rows flagged
+SS-NO-CARBON,info,dataset,steady_segments.csv,1,"constant-input periods fed with H2 and N2 only, no CO or CO2 (a catalyst treatment, not synthesis): MeOH_072_S02",kept with empty outlet and balance columns (has_outlet = 0)
+SS-NOT-SETTLED,major,dataset,steady_segments.csv,35,periods whose methanol fraction still drifts by more than 4 %/h at the end (35 of 159 periods with outlet data; drift from -37.6 to 47.9 %/h),flagged settled = 0; balances still reported
+BAL-C,minor,dataset,settled periods,124,"carbon balance out/in with N2 as tracer: median 0.976, range 0.903 to 1.062 (charge 5: 0.973, charge 6: 0.982, charge 12: 1.048)",reported per period; no correction applied
+BAL-H,major,dataset,settled periods,124,"hydrogen balance out/in with N2 as tracer: median 0.863, range 0.821 to 0.914 (charge 5: 0.866, charge 6: 0.858, charge 12: 0.861)",reported per period; no correction applied
+BAL-O,minor,dataset,settled periods,124,"oxygen balance out/in with N2 as tracer: median 0.978, range 0.885 to 1.062 (charge 5: 0.970, charge 6: 0.990, charge 12: 1.051)",reported per period; no correction applied
+BAL-N2,major,dataset,settled periods,124,normalised GC N2 fraction over feed N2 fraction: median 1.118 where mole contraction alone gives 1.020; the same ratio for H2: median 0.918 where 0.983 is expected,reported per period; GC calibration bias to be handled in the model step
+ACT-NOT-REPRODUCED,major,dataset,activity_vs_published.csv,11,"published activity values not reproduced within 2 % (51 of 62 reproduced, median |difference| 0.35 % over the 61 comparable): MeOH_030 row 1: within 5 %; MeOH_031 row 1: within 5 %; MeOH_032 row 1: within 5 %; MeOH_036 row 1: within 5 %; MeOH_037 row 1: within 5 %; MeOH_038 row 1: within 5 %; MeOH_042 row 1: no reference-point period in the file; MeOH_054 row 1: within 5 %; MeOH_060 row 2: not reproduced; MeOH_072 row 1: another period of the file matches; MeOH_097 row 1: measured before the deposited file starts",listed with status; computed timeline used where a period exists
+ACT-OFFSET,minor,charge,charge 5 after day 80,9,computed activity is consistently above the published one late in charge 5 (difference from 1.6 to 2.7 %),none; reported
+ACT-TOS,major,dataset,experiments.csv,29,"from one experiment to the next, the published time on stream advances by an amount that differs from the file length by more than 1 h in 29 of 61 cases: 21 advance more (operation that is not in the deposit) and 8 advance less; largest +168 h (MeOH_091) and -68 h (MeOH_026)","three time axes kept side by side: runtime_d (exact), tos_logged_d (exact lower bound), tos_published_d (as published)"
+ACT-UNLOGGED,major,dataset,between experiments,11,"activity is higher at the start of an experiment than at the end of the previous one by more than 2 % (11 of 54 transitions, largest +28 % from MeOH_067 to MeOH_068): something between the files restores activity and is not logged",none possible; transitions listed by this script's printout

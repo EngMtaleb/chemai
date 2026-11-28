@@ -1,0 +1,29 @@
+test,method,n,median_abs_pct,mean_abs_pct,within_10_pct,within_20_pct,rank_corr
+"rate of a period, activity known (leave one experiment out)",ml_feed,48,6.379147702824806,14.646494423398279,27,35,
+"rate of a period, activity known (leave one experiment out)",ml_reactor,48,6.436114393101167,11.656835246033438,30,37,
+"rate of a period, activity known (leave one experiment out)",physics,48,3.2098213654998653,6.460174156044739,37,46,
+"rate of a period, activity known (leave one experiment out)",hybrid,48,3.869391391681243,7.097067684234696,36,43,
+activity of an experiment (leave one experiment out),ml_feed,27,7.54807599242,14.182974534190565,16,18,0.8791208791208791
+activity of an experiment (leave one experiment out),ml_reactor,27,4.116691389611016,9.673651159953156,19,23,0.9157509157509156
+activity of an experiment (leave one experiment out),physics,27,3.429621321057996,5.67371343300069,22,27,0.989010989010989
+activity of an experiment (leave one experiment out),hybrid,27,2.9375397144992377,5.195064498354348,23,25,0.963980463980464
+activity of an experiment (leave one experiment out),mean_of_others,27,34.929496773943434,52.89826700370715,2,5,-0.9975579975579975
+activity of an experiment (leave one experiment out),time_law,27,4.833697002590287,12.363501975775662,20,22,0.9633699633699633
+activity of an experiment (leave one experiment out),previous_control_run,26,6.381698322607699,18.949984944432877,17,20,0.8352136752136751
+"activity of an experiment, inside the envelope only",ml_feed,25,7.54807599242,14.124998877033885,15,17,0.8915384615384616
+"activity of an experiment, inside the envelope only",ml_reactor,25,4.116691389611016,8.83286135722987,18,22,0.9338461538461538
+"activity of an experiment, inside the envelope only",physics,25,3.481715784480821,6.074571644342502,20,25,0.9876923076923078
+"activity of an experiment, inside the envelope only",hybrid,25,3.2462061446813406,5.459344696775329,21,23,0.966923076923077
+"activity of an experiment, charge 5 never seen (one calibration run)",ml_feed,5,13.810705149977176,16.704909877993906,0,3,
+"activity of an experiment, charge 5 never seen (one calibration run)",ml_reactor,5,8.352879741316531,11.36425128325315,3,4,
+"activity of an experiment, charge 5 never seen (one calibration run)",physics,5,5.748151872682494,5.2850909007098945,5,5,
+"activity of an experiment, charge 5 never seen (one calibration run)",hybrid,5,9.051572484486448,8.507101808690564,3,5,
+"activity of an experiment, charge 6 never seen (one calibration run)",ml_feed,21,33.481976389678536,49.12022387466417,3,6,
+"activity of an experiment, charge 6 never seen (one calibration run)",ml_reactor,21,18.536167673476434,44.12249829309809,2,11,
+"activity of an experiment, charge 6 never seen (one calibration run)",physics,21,6.393330430751165,8.375000410085104,14,19,
+"activity of an experiment, charge 6 never seen (one calibration run)",hybrid,21,7.045773211415973,8.839232522269084,13,19,
+"activity from one period: not settled, CO+CO2 feed",hybrid,12,9.818511978641698,15.575497393767803,6,7,
+"activity from one period: not settled, CO+CO2 feed - flagged outside the envelope",hybrid,4,7.871641372734873,12.82604750852842,3,3,
+"activity from one period: not settled, CO+CO2 feed - not flagged",hybrid,8,15.232338529231537,16.950222336387494,3,4,
+activity from one period: single carbon source (CO only or CO2 only),hybrid,10,348.86769558035945,465.169642751421,0,0,
+activity from one period: single carbon source (CO only or CO2 only) - flagged outside the envelope,hybrid,10,348.86769558035945,465.169642751421,0,0,
