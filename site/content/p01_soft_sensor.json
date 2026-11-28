@@ -18,6 +18,10 @@
    "href": "#try"
   },
   {
+   "label": "Watch the episode",
+   "href": "https://youtu.be/to7rz5QO7GI"
+  },
+  {
    "label": "Code and write-up",
    "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p01_soft_sensor"
   }
@@ -580,6 +584,11 @@
   ]
  ],
  "links": [
+  {
+   "label": "The episode",
+   "note": "the full walkthrough on YouTube",
+   "href": "https://youtu.be/to7rz5QO7GI"
+  },
   {
    "label": "The write-up",
    "note": "problem, findings, design decisions",
