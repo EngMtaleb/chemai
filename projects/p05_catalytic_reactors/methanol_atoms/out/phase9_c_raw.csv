@@ -1,0 +1,161 @@
+k,rep,learner,all
+5,0,virtual catalysts,29.032311109666203
+5,0,virtual catalysts + GP,25.878912301405876
+5,1,virtual catalysts,26.30073615693201
+5,1,virtual catalysts + GP,24.07011170311807
+5,2,virtual catalysts,24.88919588867575
+5,2,virtual catalysts + GP,24.320198837295543
+5,3,virtual catalysts,25.48706259766282
+5,3,virtual catalysts + GP,20.55864087413174
+5,4,virtual catalysts,24.712216466029403
+5,4,virtual catalysts + GP,22.01116219496729
+5,5,virtual catalysts,23.896267687413605
+5,5,virtual catalysts + GP,16.119161676240363
+5,6,virtual catalysts,24.104676616826428
+5,6,virtual catalysts + GP,23.68947763525228
+5,7,virtual catalysts,25.659255923948564
+5,7,virtual catalysts + GP,22.700927880029212
+5,8,virtual catalysts,32.418714891650865
+5,8,virtual catalysts + GP,32.98924972806189
+5,9,virtual catalysts,26.295342925423714
+5,9,virtual catalysts + GP,19.362902147984855
+5,10,virtual catalysts,25.289535746653726
+5,10,virtual catalysts + GP,19.860677453673166
+5,11,virtual catalysts,25.966758452671762
+5,11,virtual catalysts + GP,29.351092840532893
+5,12,virtual catalysts,25.158856240517366
+5,12,virtual catalysts + GP,21.32840202032176
+5,13,virtual catalysts,22.67102890470448
+5,13,virtual catalysts + GP,14.270911755128143
+5,14,virtual catalysts,25.621850041811122
+5,14,virtual catalysts + GP,27.776607049559868
+5,15,virtual catalysts,21.81266297711868
+5,15,virtual catalysts + GP,13.552919888099135
+5,16,virtual catalysts,25.749206188408483
+5,16,virtual catalysts + GP,15.712277565472546
+5,17,virtual catalysts,27.637517743734673
+5,17,virtual catalysts + GP,27.617265918362044
+5,18,virtual catalysts,24.097206519114245
+5,18,virtual catalysts + GP,18.18673086465183
+5,19,virtual catalysts,34.52176191025128
+5,19,virtual catalysts + GP,34.09842222801732
+10,0,virtual catalysts,23.937800133542062
+10,0,virtual catalysts + GP,16.63157294484085
+10,1,virtual catalysts,23.562006998184724
+10,1,virtual catalysts + GP,12.424763605041422
+10,2,virtual catalysts,23.52049337662634
+10,2,virtual catalysts + GP,10.4156819882041
+10,3,virtual catalysts,27.779461196522924
+10,3,virtual catalysts + GP,12.238631815159946
+10,4,virtual catalysts,23.406675638830375
+10,4,virtual catalysts + GP,13.951117373377352
+10,5,virtual catalysts,27.26616752337942
+10,5,virtual catalysts + GP,12.123597968511536
+10,6,virtual catalysts,22.274777565829183
+10,6,virtual catalysts + GP,12.466464482792125
+10,7,virtual catalysts,36.46828105185351
+10,7,virtual catalysts + GP,19.64301832090386
+10,8,virtual catalysts,26.00527927414376
+10,8,virtual catalysts + GP,13.27037406399217
+10,9,virtual catalysts,26.078098651460852
+10,9,virtual catalysts + GP,10.488192655339756
+10,10,virtual catalysts,24.252596436582344
+10,10,virtual catalysts + GP,16.087467294135497
+10,11,virtual catalysts,27.646659344194468
+10,11,virtual catalysts + GP,13.528028286718305
+10,12,virtual catalysts,24.601560722969776
+10,12,virtual catalysts + GP,17.415379834328302
+10,13,virtual catalysts,24.873353966386453
+10,13,virtual catalysts + GP,18.90679420134623
+10,14,virtual catalysts,24.23751446074627
+10,14,virtual catalysts + GP,13.919920292708214
+10,15,virtual catalysts,28.15829499557623
+10,15,virtual catalysts + GP,9.45694132218719
+10,16,virtual catalysts,24.147548136581186
+10,16,virtual catalysts + GP,11.383368706210707
+10,17,virtual catalysts,23.29313434038353
+10,17,virtual catalysts + GP,12.647865921976058
+10,18,virtual catalysts,24.662375120459973
+10,18,virtual catalysts + GP,17.356395619611607
+10,19,virtual catalysts,25.234247600624773
+10,19,virtual catalysts + GP,11.95151374763714
+20,0,virtual catalysts,24.00808692650589
+20,0,virtual catalysts + GP,8.979773074820026
+20,1,virtual catalysts,22.58405165125804
+20,1,virtual catalysts + GP,7.2827889394725975
+20,2,virtual catalysts,23.329852740412083
+20,2,virtual catalysts + GP,11.60121280272013
+20,3,virtual catalysts,27.92004414530178
+20,3,virtual catalysts + GP,6.348191596580332
+20,4,virtual catalysts,25.1387731122459
+20,4,virtual catalysts + GP,16.58675924414835
+20,5,virtual catalysts,22.1299804556933
+20,5,virtual catalysts + GP,7.447867900466274
+20,6,virtual catalysts,29.355220677708715
+20,6,virtual catalysts + GP,13.595838267210311
+20,7,virtual catalysts,24.116738590327067
+20,7,virtual catalysts + GP,10.206131338678857
+20,8,virtual catalysts,22.509543767707875
+20,8,virtual catalysts + GP,8.24980726229203
+20,9,virtual catalysts,28.12954820620297
+20,9,virtual catalysts + GP,4.923011421103083
+20,10,virtual catalysts,26.594611574355202
+20,10,virtual catalysts + GP,7.966148496876471
+20,11,virtual catalysts,25.735621611758322
+20,11,virtual catalysts + GP,11.662955006140098
+20,12,virtual catalysts,23.569241054706715
+20,12,virtual catalysts + GP,8.173541896332534
+20,13,virtual catalysts,25.760173416745214
+20,13,virtual catalysts + GP,14.191756756788292
+20,14,virtual catalysts,24.125697158164918
+20,14,virtual catalysts + GP,11.218304338608982
+20,15,virtual catalysts,26.503827300739744
+20,15,virtual catalysts + GP,10.947974018317854
+20,16,virtual catalysts,23.330965270023192
+20,16,virtual catalysts + GP,9.529165407656825
+20,17,virtual catalysts,23.913968070950716
+20,17,virtual catalysts + GP,8.274655883290444
+20,18,virtual catalysts,24.18892079656913
+20,18,virtual catalysts + GP,6.3599481471545545
+20,19,virtual catalysts,26.308631746926512
+20,19,virtual catalysts + GP,10.20461810313157
+50,0,virtual catalysts,23.24078370433804
+50,0,virtual catalysts + GP,4.598704603343861
+50,1,virtual catalysts,24.74798267051692
+50,1,virtual catalysts + GP,8.385196366832265
+50,2,virtual catalysts,27.885351106938085
+50,2,virtual catalysts + GP,5.4448703756458245
+50,3,virtual catalysts,22.8545624823069
+50,3,virtual catalysts + GP,4.799129077241634
+50,4,virtual catalysts,28.976665361093065
+50,4,virtual catalysts + GP,7.573691928873239
+50,5,virtual catalysts,26.471196680356933
+50,5,virtual catalysts + GP,4.331163951910907
+50,6,virtual catalysts,21.46873405071073
+50,6,virtual catalysts + GP,5.513039899405365
+50,7,virtual catalysts,27.10809585902199
+50,7,virtual catalysts + GP,5.463707567652964
+50,8,virtual catalysts,22.67650577811862
+50,8,virtual catalysts + GP,6.435881245247617
+50,9,virtual catalysts,31.19351749372787
+50,9,virtual catalysts + GP,6.6073907472851285
+50,10,virtual catalysts,24.664480125368627
+50,10,virtual catalysts + GP,3.9634885262057384
+50,11,virtual catalysts,23.456999213113875
+50,11,virtual catalysts + GP,4.384703104385931
+50,12,virtual catalysts,26.701840104342367
+50,12,virtual catalysts + GP,7.679519603489308
+50,13,virtual catalysts,25.605283238201363
+50,13,virtual catalysts + GP,3.8817855447202323
+50,14,virtual catalysts,25.45244325604763
+50,14,virtual catalysts + GP,4.179489769572823
+50,15,virtual catalysts,19.883497455996064
+50,15,virtual catalysts + GP,4.840322881173534
+50,16,virtual catalysts,27.022412675740007
+50,16,virtual catalysts + GP,4.309037525966624
+50,17,virtual catalysts,30.579886527840817
+50,17,virtual catalysts + GP,5.7772490396177
+50,18,virtual catalysts,25.093741534404742
+50,18,virtual catalysts + GP,5.982171713211025
+50,19,virtual catalysts,23.139598786468728
+50,19,virtual catalysts + GP,4.044173833292544

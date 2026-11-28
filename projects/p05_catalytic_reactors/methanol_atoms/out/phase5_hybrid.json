@@ -1,0 +1,70 @@
+{
+ "theta_kJ": {
+  "formate on Cu/Zn": 1.88,
+  "formate on Cu": -8.83,
+  "barrier R11": 0.66,
+  "barrier R15": -0.2,
+  "barrier R17": -11.31
+ },
+ "theta_eV": {
+  "formate on Cu/Zn": 0.02,
+  "formate on Cu": -0.092,
+  "barrier R11": 0.007,
+  "barrier R15": -0.002,
+  "barrier R17": -0.117
+ },
+ "theta_fold_min": {
+  "formate on Cu/Zn": 1.59,
+  "formate on Cu": -9.18,
+  "barrier R11": -1.27,
+  "barrier R15": -0.69,
+  "barrier R17": -12.81
+ },
+ "theta_fold_max": {
+  "formate on Cu/Zn": 2.15,
+  "formate on Cu": -5.17,
+  "barrier R11": 4.08,
+  "barrier R15": 0.1,
+  "barrier R17": -10.41
+ },
+ "all_periods": {
+  "median": 3.8661850922685312,
+  "mean": 5.039635746792953,
+  "worst": 27.466306083486458,
+  "within20": 0.9791666666666666,
+  "level": 1.227094640486772
+ },
+ "fingerprint": {
+  "Ea_kJ": 101.0112188965049,
+  "n_co": 0.1577524334437655,
+  "n_co2": -0.04637047668393089,
+  "n_h2": 0.6733851170436947
+ },
+ "left_out": {
+  "median": 4.424884667956519,
+  "mean": 5.440419965483617,
+  "worst": 27.867784136916207,
+  "within20": 0.9791666666666666
+ },
+ "vs_graaf": [
+  -3.3350193695667625,
+  -5.322379637557081,
+  -1.4362135746530018
+ ],
+ "vs_power_law": [
+  -0.6953316794306912,
+  -2.083334931650441,
+  0.6300149810234851
+ ],
+ "H1": true,
+ "H2": true,
+ "M3_parts": {
+  "Ea": true,
+  "h2": true,
+  "co": true,
+  "co2": true
+ },
+ "H3": true,
+ "formate_in_atomic_range": false,
+ "H4": true
+}

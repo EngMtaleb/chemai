@@ -1,0 +1,501 @@
+history,redraw,method,error,error_change
+1,1,simple rule: hold the last laboratory value,0.0175153413221684,0.012173305683604677
+1,1,phase 2 sensor: Gaussian process on 23 signals + bias update,0.015081056365974987,0.01657192168080139
+1,1,"1: physics features, linear + bias update",0.01062566792119718,0.00829480761357597
+1,1,"1+2: physics features, linear, retrained",0.00972383772969728,0.0050057361351973344
+1,1,"1+2: physics features, Gaussian process, retrained",0.009519395742011865,0.006263873405424353
+1,1,"2: 23 signals, Gaussian process, retrained",0.01809422747318366,0.02129669452287407
+1,1,"3: pre-trained, no laboratory sample used",0.038236578558165334,0.0416070860051539
+1,1,3: pre-trained + bias update,0.026200917325678415,0.02854797192346074
+1,1,3: pre-trained + bias averaged over 3 samples,0.02863632210925505,0.0394591050468072
+1,1,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.026206186617200318,0.028616622948008614
+1,2,simple rule: hold the last laboratory value,0.013796839431770094,0.012666854602005923
+1,2,phase 2 sensor: Gaussian process on 23 signals + bias update,0.009296680746639117,0.01192694507019885
+1,2,"1: physics features, linear + bias update",0.01074328931447271,0.013493032070129815
+1,2,"1+2: physics features, linear, retrained",0.008041506783659438,0.010473993881811203
+1,2,"1+2: physics features, Gaussian process, retrained",0.007309630266741507,0.009543129267546364
+1,2,"2: 23 signals, Gaussian process, retrained",0.013705436943453947,0.016875527209506247
+1,2,"3: pre-trained, no laboratory sample used",0.03849392553319454,0.04246021523907661
+1,2,3: pre-trained + bias update,0.02452418248849828,0.024156627537575224
+1,2,3: pre-trained + bias averaged over 3 samples,0.02644740188056863,0.030198147377915055
+1,2,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.024697258010172883,0.02424417150549512
+1,3,simple rule: hold the last laboratory value,0.018737307348908695,0.019482318234951612
+1,3,phase 2 sensor: Gaussian process on 23 signals + bias update,0.01644436072623311,0.017584594296198366
+1,3,"1: physics features, linear + bias update",0.015050416169858576,0.015685121281296496
+1,3,"1+2: physics features, linear, retrained",0.013237298067182279,0.012773710762462146
+1,3,"1+2: physics features, Gaussian process, retrained",0.012587987040569832,0.011398045759691298
+1,3,"2: 23 signals, Gaussian process, retrained",0.020574969814015593,0.027084604557969648
+1,3,"3: pre-trained, no laboratory sample used",0.03795578868908208,0.04095159335806217
+1,3,3: pre-trained + bias update,0.03142219560462178,0.03500384912794758
+1,3,3: pre-trained + bias averaged over 3 samples,0.03455494830547177,0.04744601863254028
+1,3,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.03143746525965687,0.03501184949969785
+1,4,simple rule: hold the last laboratory value,0.015098309309650962,0.009853467728178807
+1,4,phase 2 sensor: Gaussian process on 23 signals + bias update,0.010340990224466605,0.005471551769304191
+1,4,"1: physics features, linear + bias update",0.011146484420839691,0.00703958182946637
+1,4,"1+2: physics features, linear, retrained",0.008937173646375167,0.0054695377143454404
+1,4,"1+2: physics features, Gaussian process, retrained",0.008682288952900607,0.00426780609835147
+1,4,"2: 23 signals, Gaussian process, retrained",0.01410902481568103,0.018501777817590534
+1,4,"3: pre-trained, no laboratory sample used",0.03903772515443393,0.04279885881567478
+1,4,3: pre-trained + bias update,0.03454487636704234,0.02591962191708856
+1,4,3: pre-trained + bias averaged over 3 samples,0.031231904766947954,0.034082535257801645
+1,4,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.03461077745857233,0.026033548100161296
+1,5,simple rule: hold the last laboratory value,0.014537109871822983,0.013423414894731638
+1,5,phase 2 sensor: Gaussian process on 23 signals + bias update,0.009410478471068223,0.006558702218064086
+1,5,"1: physics features, linear + bias update",0.008750118149150818,0.008112808513469209
+1,5,"1+2: physics features, linear, retrained",0.008394334516566074,0.006876647032904296
+1,5,"1+2: physics features, Gaussian process, retrained",0.008188457004654478,0.007474364955398488
+1,5,"2: 23 signals, Gaussian process, retrained",0.011441114717716541,0.011106408169707017
+1,5,"3: pre-trained, no laboratory sample used",0.03812936918651155,0.042231234052199564
+1,5,3: pre-trained + bias update,0.02848670933951794,0.029428841985899415
+1,5,3: pre-trained + bias averaged over 3 samples,0.029790624379111296,0.034899913073325205
+1,5,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.028498956915962593,0.02944315439282097
+1,6,simple rule: hold the last laboratory value,0.016980423723132337,0.016410026462806957
+1,6,phase 2 sensor: Gaussian process on 23 signals + bias update,0.012673670080131014,0.011274838201156937
+1,6,"1: physics features, linear + bias update",0.00983139640658959,0.010100960058376802
+1,6,"1+2: physics features, linear, retrained",0.008789377600327282,0.009485995519063364
+1,6,"1+2: physics features, Gaussian process, retrained",0.008967648030038286,0.00910517992444334
+1,6,"2: 23 signals, Gaussian process, retrained",0.013003090651407024,0.015897960807298894
+1,6,"3: pre-trained, no laboratory sample used",0.039183736274345474,0.0427144488569228
+1,6,3: pre-trained + bias update,0.02768116414129918,0.033860504212807056
+1,6,3: pre-trained + bias averaged over 3 samples,0.030166543693364148,0.039286241116966256
+1,6,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.027734290681966953,0.03398441093271956
+1,7,simple rule: hold the last laboratory value,0.014507375915104214,0.01189566934542872
+1,7,phase 2 sensor: Gaussian process on 23 signals + bias update,0.011910105266462048,0.01466893892797124
+1,7,"1: physics features, linear + bias update",0.00871206663665858,0.011318539880307416
+1,7,"1+2: physics features, linear, retrained",0.00838649475395493,0.012248819247262557
+1,7,"1+2: physics features, Gaussian process, retrained",0.007060988991079821,0.007822202314648129
+1,7,"2: 23 signals, Gaussian process, retrained",0.013848199218997154,0.017325804022859763
+1,7,"3: pre-trained, no laboratory sample used",0.0379506927004913,0.041315164099509444
+1,7,3: pre-trained + bias update,0.026012725137105674,0.02834223137345144
+1,7,3: pre-trained + bias averaged over 3 samples,0.030917825486506213,0.035701079335032665
+1,7,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.026015829972872637,0.028339527044709274
+1,8,simple rule: hold the last laboratory value,0.016283784452854992,0.019831829069496612
+1,8,phase 2 sensor: Gaussian process on 23 signals + bias update,0.011774029333319986,0.013080479828956493
+1,8,"1: physics features, linear + bias update",0.01270565224527715,0.021027069057443292
+1,8,"1+2: physics features, linear, retrained",0.00919613257418847,0.011236495623795468
+1,8,"1+2: physics features, Gaussian process, retrained",0.010553486487107973,0.014919146771699088
+1,8,"2: 23 signals, Gaussian process, retrained",0.013094152629117428,0.01559538334186709
+1,8,"3: pre-trained, no laboratory sample used",0.03830037434842602,0.041662471014054354
+1,8,3: pre-trained + bias update,0.031187250120851693,0.04901167663093369
+1,8,3: pre-trained + bias averaged over 3 samples,0.036462064006065366,0.054823821198913165
+1,8,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.03207997278924983,0.05070990466916877
+1,9,simple rule: hold the last laboratory value,0.01488831183673441,0.01604697004096195
+1,9,phase 2 sensor: Gaussian process on 23 signals + bias update,0.00929369852776025,0.010232922380410535
+1,9,"1: physics features, linear + bias update",0.011469505914720131,0.011791611772041098
+1,9,"1+2: physics features, linear, retrained",0.00874914206293855,0.010372053466007045
+1,9,"1+2: physics features, Gaussian process, retrained",0.007157531084388449,0.009547328107856877
+1,9,"2: 23 signals, Gaussian process, retrained",0.01357532971745801,0.016752902006632635
+1,9,"3: pre-trained, no laboratory sample used",0.03897393177749796,0.04229386083990873
+1,9,3: pre-trained + bias update,0.029399978208030995,0.03537635408995188
+1,9,3: pre-trained + bias averaged over 3 samples,0.035460259983796864,0.044062702896490495
+1,9,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.029515956098283717,0.03556773552280787
+1,10,simple rule: hold the last laboratory value,0.017384146091457196,0.01625009532168714
+1,10,phase 2 sensor: Gaussian process on 23 signals + bias update,0.009276861069205096,0.007402649064333597
+1,10,"1: physics features, linear + bias update",0.010416605362621442,0.00983589476536332
+1,10,"1+2: physics features, linear, retrained",0.009165905211465668,0.006722562766137799
+1,10,"1+2: physics features, Gaussian process, retrained",0.0094178165142959,0.010393279513454303
+1,10,"2: 23 signals, Gaussian process, retrained",0.010626204330301273,0.01198143197217358
+1,10,"3: pre-trained, no laboratory sample used",0.03857751192805858,0.04220169144930831
+1,10,3: pre-trained + bias update,0.02530218749600843,0.02653252125519338
+1,10,3: pre-trained + bias averaged over 3 samples,0.029207104092829162,0.0354853009243116
+1,10,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.02523808908831475,0.026579944986313647
+2,1,simple rule: hold the last laboratory value,0.017846482762028573,0.0227935105908307
+2,1,phase 2 sensor: Gaussian process on 23 signals + bias update,0.01132369878751855,0.008801525932786368
+2,1,"1: physics features, linear + bias update",0.013257608303692466,0.010724581816662918
+2,1,"1+2: physics features, linear, retrained",0.013754622799571509,0.011239672026937632
+2,1,"1+2: physics features, Gaussian process, retrained",0.011801608270763788,0.010719046300945364
+2,1,"2: 23 signals, Gaussian process, retrained",0.008594308139765548,0.0064922426247017795
+2,1,"3: pre-trained, no laboratory sample used",0.05422043610827098,0.0496917584496882
+2,1,3: pre-trained + bias update,0.026975815082901988,0.02095511940898865
+2,1,3: pre-trained + bias averaged over 3 samples,0.02921072276673474,0.03247704297518682
+2,1,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.026318067666893905,0.021125605620953742
+2,2,simple rule: hold the last laboratory value,0.020283176371562434,0.028191310912279072
+2,2,phase 2 sensor: Gaussian process on 23 signals + bias update,0.01718853564944749,0.01639304303807827
+2,2,"1: physics features, linear + bias update",0.011475392193768036,0.010826704209409906
+2,2,"1+2: physics features, linear, retrained",0.01071307109008552,0.011041749910352776
+2,2,"1+2: physics features, Gaussian process, retrained",0.008921895321327748,0.008882252040635922
+2,2,"2: 23 signals, Gaussian process, retrained",0.013547675090598251,0.010005523291685574
+2,2,"3: pre-trained, no laboratory sample used",0.054321052584545025,0.0491750286225765
+2,2,3: pre-trained + bias update,0.020457564882529512,0.012200720036333658
+2,2,3: pre-trained + bias averaged over 3 samples,0.029442923714153406,0.02980372949028034
+2,2,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.02175489004521969,0.014827530348895565
+2,3,simple rule: hold the last laboratory value,0.01504426028514661,0.021254175934951245
+2,3,phase 2 sensor: Gaussian process on 23 signals + bias update,0.011108525244835427,0.015362312830152254
+2,3,"1: physics features, linear + bias update",0.010951794529400738,0.013441251443491694
+2,3,"1+2: physics features, linear, retrained",0.011007545691122816,0.012092510176268226
+2,3,"1+2: physics features, Gaussian process, retrained",0.009586273246902137,0.010331860609324174
+2,3,"2: 23 signals, Gaussian process, retrained",0.009705199581783275,0.009731647119459114
+2,3,"3: pre-trained, no laboratory sample used",0.054667380836620545,0.0498484802909874
+2,3,3: pre-trained + bias update,0.023876272039687674,0.017371411822075536
+2,3,3: pre-trained + bias averaged over 3 samples,0.028383710956616674,0.028971811196930746
+2,3,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.02377214428809682,0.017610524172076085
+2,4,simple rule: hold the last laboratory value,0.0191513471248489,0.026991573618052534
+2,4,phase 2 sensor: Gaussian process on 23 signals + bias update,0.014979395742758422,0.014606999822451993
+2,4,"1: physics features, linear + bias update",0.013696420707418989,0.014371341426313487
+2,4,"1+2: physics features, linear, retrained",0.013360651697346359,0.01393738570199363
+2,4,"1+2: physics features, Gaussian process, retrained",0.010572061075828997,0.012536293312840362
+2,4,"2: 23 signals, Gaussian process, retrained",0.009702348431313505,0.007392105645642543
+2,4,"3: pre-trained, no laboratory sample used",0.05477404230496825,0.049463641167143954
+2,4,3: pre-trained + bias update,0.022952222823258237,0.01774642572717887
+2,4,3: pre-trained + bias averaged over 3 samples,0.029999545190040725,0.02734916105768736
+2,4,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.020964282581273128,0.017388081656754515
+2,5,simple rule: hold the last laboratory value,0.019206842437123946,0.02490509334290755
+2,5,phase 2 sensor: Gaussian process on 23 signals + bias update,0.01053455209348112,0.012556880929480851
+2,5,"1: physics features, linear + bias update",0.01757049856952553,0.017019205022256265
+2,5,"1+2: physics features, linear, retrained",0.014495945490425327,0.012908934987187218
+2,5,"1+2: physics features, Gaussian process, retrained",0.011600817117948307,0.011125442935986548
+2,5,"2: 23 signals, Gaussian process, retrained",0.010075488348975235,0.01031993793947082
+2,5,"3: pre-trained, no laboratory sample used",0.05466050314511428,0.049940454231620066
+2,5,3: pre-trained + bias update,0.02263727142299777,0.02216523481199177
+2,5,3: pre-trained + bias averaged over 3 samples,0.031690091966435754,0.03382848354284232
+2,5,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.021901173057579385,0.02161287857423992
+2,6,simple rule: hold the last laboratory value,0.014767902727498393,0.023856308611762172
+2,6,phase 2 sensor: Gaussian process on 23 signals + bias update,0.009403158250199339,0.00937457754054631
+2,6,"1: physics features, linear + bias update",0.00885153871355652,0.00883641370323994
+2,6,"1+2: physics features, linear, retrained",0.009624026137460414,0.008786456697753721
+2,6,"1+2: physics features, Gaussian process, retrained",0.008387560727142059,0.005734094229427707
+2,6,"2: 23 signals, Gaussian process, retrained",0.01306389028189757,0.019275915148827958
+2,6,"3: pre-trained, no laboratory sample used",0.054771193273474156,0.04885367047572139
+2,6,3: pre-trained + bias update,0.021997148154766718,0.01572641378436172
+2,6,3: pre-trained + bias averaged over 3 samples,0.030210468847013176,0.029000183360750734
+2,6,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.021030351404391304,0.016324771541289567
+2,7,simple rule: hold the last laboratory value,0.016660552760240276,0.017191484180997165
+2,7,phase 2 sensor: Gaussian process on 23 signals + bias update,0.010372713804767245,0.006982285217596757
+2,7,"1: physics features, linear + bias update",0.010294002550971286,0.008369082347004182
+2,7,"1+2: physics features, linear, retrained",0.010440698828834378,0.007461532221022752
+2,7,"1+2: physics features, Gaussian process, retrained",0.00870012256339073,0.005982710267513216
+2,7,"2: 23 signals, Gaussian process, retrained",0.01336152402321552,0.020500163015278343
+2,7,"3: pre-trained, no laboratory sample used",0.05502592051720849,0.05082896116605598
+2,7,3: pre-trained + bias update,0.020422365763934396,0.014080650901973683
+2,7,3: pre-trained + bias averaged over 3 samples,0.028321718805257315,0.027273230177223287
+2,7,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.020154773151154187,0.014224496631121571
+2,8,simple rule: hold the last laboratory value,0.0184468873831095,0.02736278325784347
+2,8,phase 2 sensor: Gaussian process on 23 signals + bias update,0.013016837323859809,0.01392103534136879
+2,8,"1: physics features, linear + bias update",0.011093105535274326,0.014319285791099238
+2,8,"1+2: physics features, linear, retrained",0.011413008827731315,0.01390528746766003
+2,8,"1+2: physics features, Gaussian process, retrained",0.009018765354463713,0.009451075206076139
+2,8,"2: 23 signals, Gaussian process, retrained",0.013222468336551156,0.014254621900498754
+2,8,"3: pre-trained, no laboratory sample used",0.054417411416278295,0.04895699605172098
+2,8,3: pre-trained + bias update,0.021143222652782633,0.015612527866704671
+2,8,3: pre-trained + bias averaged over 3 samples,0.029194453335774154,0.028048734750169335
+2,8,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.02015854114024587,0.014207409901566603
+2,9,simple rule: hold the last laboratory value,0.02312145479737809,0.0372755175640841
+2,9,phase 2 sensor: Gaussian process on 23 signals + bias update,0.02196408770491691,0.02855166020344405
+2,9,"1: physics features, linear + bias update",0.014330539720064105,0.021732476143428672
+2,9,"1+2: physics features, linear, retrained",0.013758635147979027,0.021182289419625425
+2,9,"1+2: physics features, Gaussian process, retrained",0.011017645361173313,0.016151736822350413
+2,9,"2: 23 signals, Gaussian process, retrained",0.017936538350176487,0.02649530996227087
+2,9,"3: pre-trained, no laboratory sample used",0.054960166208074084,0.049420183941966546
+2,9,3: pre-trained + bias update,0.024209524548959496,0.025611618986355448
+2,9,3: pre-trained + bias averaged over 3 samples,0.02823803616581538,0.02108154621631229
+2,9,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.023872643102846824,0.025670037828493125
+2,10,simple rule: hold the last laboratory value,0.02182083235217759,0.03242707803682113
+2,10,phase 2 sensor: Gaussian process on 23 signals + bias update,0.016376179587029145,0.020212792467733172
+2,10,"1: physics features, linear + bias update",0.015795895519813426,0.02073708098514818
+2,10,"1+2: physics features, linear, retrained",0.015364673191456438,0.019007678436914845
+2,10,"1+2: physics features, Gaussian process, retrained",0.011819031178744815,0.013697951318572345
+2,10,"2: 23 signals, Gaussian process, retrained",0.011334154486524795,0.00907089854985951
+2,10,"3: pre-trained, no laboratory sample used",0.0542220073467347,0.04941943675173701
+2,10,3: pre-trained + bias update,0.02226388727183946,0.019800998350297964
+2,10,3: pre-trained + bias averaged over 3 samples,0.02778325933086409,0.028029463026101112
+2,10,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.025207722675476094,0.023318303496789664
+3,1,simple rule: hold the last laboratory value,0.03642080757199408,0.05492157492134605
+3,1,phase 2 sensor: Gaussian process on 23 signals + bias update,0.015054473870481795,0.01759323889528293
+3,1,"1: physics features, linear + bias update",0.026271251943651604,0.03973855274466765
+3,1,"1+2: physics features, linear, retrained",0.022930814038543534,0.03389382060079163
+3,1,"1+2: physics features, Gaussian process, retrained",0.015734731265174953,0.022320132730774687
+3,1,"2: 23 signals, Gaussian process, retrained",0.015701794261704757,0.020388508997325847
+3,1,"3: pre-trained, no laboratory sample used",0.06154860265460231,0.07366254111117808
+3,1,3: pre-trained + bias update,0.04568138512252194,0.03532558981056136
+3,1,3: pre-trained + bias averaged over 3 samples,0.040512464904816636,0.034616826243270636
+3,1,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.0378527568632342,0.032233618291292426
+3,2,simple rule: hold the last laboratory value,0.03238399587431657,0.05555952717102221
+3,2,phase 2 sensor: Gaussian process on 23 signals + bias update,0.013195334325386613,0.015793694812036702
+3,2,"1: physics features, linear + bias update",0.02441409812179084,0.04494210338739666
+3,2,"1+2: physics features, linear, retrained",0.018881133216459893,0.03417896539470336
+3,2,"1+2: physics features, Gaussian process, retrained",0.013664377014124141,0.02420211017443101
+3,2,"2: 23 signals, Gaussian process, retrained",0.010303615393275737,0.010997619590546452
+3,2,"3: pre-trained, no laboratory sample used",0.061153208411286956,0.07375879485786006
+3,2,3: pre-trained + bias update,0.04753847991755852,0.03412602490371503
+3,2,3: pre-trained + bias averaged over 3 samples,0.0430549217491965,0.03328281273441109
+3,2,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.04652435854693275,0.04672848640453401
+3,3,simple rule: hold the last laboratory value,0.0340753751770629,0.055199243519551223
+3,3,phase 2 sensor: Gaussian process on 23 signals + bias update,0.019604068278812115,0.023103429753558627
+3,3,"1: physics features, linear + bias update",0.02814206600333595,0.044521917424275345
+3,3,"1+2: physics features, linear, retrained",0.018527124097956444,0.025094615127660418
+3,3,"1+2: physics features, Gaussian process, retrained",0.017099164556995155,0.02376670892054296
+3,3,"2: 23 signals, Gaussian process, retrained",0.015084249184335468,0.021294840602846015
+3,3,"3: pre-trained, no laboratory sample used",0.06212292766179066,0.07468256967692938
+3,3,3: pre-trained + bias update,0.046070873513412734,0.03467547315989989
+3,3,3: pre-trained + bias averaged over 3 samples,0.040416721988311484,0.027937994133196174
+3,3,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.03989563774576164,0.03274056763395243
+3,4,simple rule: hold the last laboratory value,0.03091642062850981,0.05306266392740267
+3,4,phase 2 sensor: Gaussian process on 23 signals + bias update,0.012737867677650451,0.01683765514447107
+3,4,"1: physics features, linear + bias update",0.025520688598017142,0.04013928713822883
+3,4,"1+2: physics features, linear, retrained",0.020652696901678716,0.03293235844681146
+3,4,"1+2: physics features, Gaussian process, retrained",0.015306348699900033,0.0235397846881248
+3,4,"2: 23 signals, Gaussian process, retrained",0.013994739148486946,0.014992856516242584
+3,4,"3: pre-trained, no laboratory sample used",0.06149763660159361,0.07353656905352167
+3,4,3: pre-trained + bias update,0.046345070864140664,0.03437092080474828
+3,4,3: pre-trained + bias averaged over 3 samples,0.042098608638421,0.027522677968989776
+3,4,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.041057218310637814,0.04059904595848738
+3,5,simple rule: hold the last laboratory value,0.03368892832790696,0.0637660650633086
+3,5,phase 2 sensor: Gaussian process on 23 signals + bias update,0.0157318230694431,0.027761544246552656
+3,5,"1: physics features, linear + bias update",0.02579475478092981,0.0476515011664953
+3,5,"1+2: physics features, linear, retrained",0.019519416268758843,0.03483555887974305
+3,5,"1+2: physics features, Gaussian process, retrained",0.011363755335246454,0.020995197624105302
+3,5,"2: 23 signals, Gaussian process, retrained",0.012063733577553182,0.023930528500443596
+3,5,"3: pre-trained, no laboratory sample used",0.06111481093003259,0.07399412780450798
+3,5,3: pre-trained + bias update,0.04708702062333348,0.03485360427278854
+3,5,3: pre-trained + bias averaged over 3 samples,0.04038715116690759,0.02733161770099155
+3,5,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.040906863629999346,0.04025975969393869
+3,6,simple rule: hold the last laboratory value,0.03738353490163369,0.06400062457921218
+3,6,phase 2 sensor: Gaussian process on 23 signals + bias update,0.01971311023020663,0.029949810853955785
+3,6,"1: physics features, linear + bias update",0.02980510654995804,0.054607202485792206
+3,6,"1+2: physics features, linear, retrained",0.022809884234980083,0.03842465750494946
+3,6,"1+2: physics features, Gaussian process, retrained",0.01761795020868814,0.03246409367072411
+3,6,"2: 23 signals, Gaussian process, retrained",0.01576845036751983,0.026080271118228554
+3,6,"3: pre-trained, no laboratory sample used",0.06128542250424164,0.07402586558940585
+3,6,3: pre-trained + bias update,0.045332769041876816,0.03444745484251981
+3,6,3: pre-trained + bias averaged over 3 samples,0.042651385177520325,0.0372120588172254
+3,6,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.044057835491064644,0.03471795809641969
+3,7,simple rule: hold the last laboratory value,0.03493995939851151,0.05359581366164941
+3,7,phase 2 sensor: Gaussian process on 23 signals + bias update,0.042354409167801,0.04991407551778456
+3,7,"1: physics features, linear + bias update",0.022962112198358784,0.03136357637870012
+3,7,"1+2: physics features, linear, retrained",0.015112574622793012,0.021729890994900154
+3,7,"1+2: physics features, Gaussian process, retrained",0.013460005410917079,0.016654420319907208
+3,7,"2: 23 signals, Gaussian process, retrained",0.04149270771437421,0.04672272069696001
+3,7,"3: pre-trained, no laboratory sample used",0.06104000954402496,0.07265774673666395
+3,7,3: pre-trained + bias update,0.04312341476425785,0.0331328018737708
+3,7,3: pre-trained + bias averaged over 3 samples,0.03824434360103868,0.02712316112167765
+3,7,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.04077040759199978,0.03737114992789673
+3,8,simple rule: hold the last laboratory value,0.03267439513545525,0.056304258899264444
+3,8,phase 2 sensor: Gaussian process on 23 signals + bias update,0.014922868267005542,0.023088383859982686
+3,8,"1: physics features, linear + bias update",0.02050827521486547,0.03835142889842476
+3,8,"1+2: physics features, linear, retrained",0.0185305615264543,0.03398589208063968
+3,8,"1+2: physics features, Gaussian process, retrained",0.014356138682749544,0.022682294231736417
+3,8,"2: 23 signals, Gaussian process, retrained",0.013619853917986919,0.02080114170944394
+3,8,"3: pre-trained, no laboratory sample used",0.06151286445434826,0.07361840618821297
+3,8,3: pre-trained + bias update,0.048286227004723146,0.039527482114136654
+3,8,3: pre-trained + bias averaged over 3 samples,0.04117822513686168,0.025248297014091665
+3,8,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.046684529785847306,0.04968738094242568
+3,9,simple rule: hold the last laboratory value,0.03366817839629176,0.05798394320790522
+3,9,phase 2 sensor: Gaussian process on 23 signals + bias update,0.015894204740088007,0.021300892054043227
+3,9,"1: physics features, linear + bias update",0.020996076674710026,0.038398130565379836
+3,9,"1+2: physics features, linear, retrained",0.01833150321184263,0.03277764346173713
+3,9,"1+2: physics features, Gaussian process, retrained",0.014293501333723577,0.02732953405724559
+3,9,"2: 23 signals, Gaussian process, retrained",0.012382925183864938,0.015815579428787366
+3,9,"3: pre-trained, no laboratory sample used",0.061592869265989204,0.07419764719528692
+3,9,3: pre-trained + bias update,0.04616720266805288,0.04897545743695959
+3,9,3: pre-trained + bias averaged over 3 samples,0.039096344421145124,0.026329145074410587
+3,9,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.043952828604968186,0.04676416084295773
+3,10,simple rule: hold the last laboratory value,0.03339491378153475,0.05769255559672083
+3,10,phase 2 sensor: Gaussian process on 23 signals + bias update,0.018238795791500197,0.021209143609340873
+3,10,"1: physics features, linear + bias update",0.03675625989346352,0.05631514059608225
+3,10,"1+2: physics features, linear, retrained",0.02574539566878594,0.0420321148895084
+3,10,"1+2: physics features, Gaussian process, retrained",0.019522712876536313,0.028321635687121482
+3,10,"2: 23 signals, Gaussian process, retrained",0.01989429326065409,0.02386817249848621
+3,10,"3: pre-trained, no laboratory sample used",0.061751730217549296,0.07479184489875378
+3,10,3: pre-trained + bias update,0.04593851133866251,0.038302339067293995
+3,10,3: pre-trained + bias averaged over 3 samples,0.039495934088970786,0.02758264829432555
+3,10,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.04106724624687868,0.04422999203100031
+4,1,simple rule: hold the last laboratory value,0.01673644992193967,0.01344626598121266
+4,1,phase 2 sensor: Gaussian process on 23 signals + bias update,0.011104570242410931,0.011007383147320155
+4,1,"1: physics features, linear + bias update",0.012475163022146267,0.012171823377776256
+4,1,"1+2: physics features, linear, retrained",0.011589118852771271,0.01022571349055656
+4,1,"1+2: physics features, Gaussian process, retrained",0.00942595934682977,0.004061321209419124
+4,1,"2: 23 signals, Gaussian process, retrained",0.009420742397295585,0.009693693941538212
+4,1,"3: pre-trained, no laboratory sample used",0.038830568354607374,0.027464824443110648
+4,1,3: pre-trained + bias update,0.030185325494747214,0.03296332482613573
+4,1,3: pre-trained + bias averaged over 3 samples,0.026283131964855242,0.01804846021711083
+4,1,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.03011312203306036,0.03842865288071034
+4,2,simple rule: hold the last laboratory value,0.011070859622416825,0.012290911455458397
+4,2,phase 2 sensor: Gaussian process on 23 signals + bias update,0.010131923912128553,0.009152196241752251
+4,2,"1: physics features, linear + bias update",0.009416096138917992,0.008127469820335215
+4,2,"1+2: physics features, linear, retrained",0.00928089667718299,0.008151050124503642
+4,2,"1+2: physics features, Gaussian process, retrained",0.008830605158545082,0.0075104740056002196
+4,2,"2: 23 signals, Gaussian process, retrained",0.008365240721348678,0.0068116716355589736
+4,2,"3: pre-trained, no laboratory sample used",0.03929341069223267,0.028148006742122873
+4,2,3: pre-trained + bias update,0.02843907582455866,0.023354086054814538
+4,2,3: pre-trained + bias averaged over 3 samples,0.0287492441681027,0.014446806717236672
+4,2,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.0294541402434173,0.027793689778668924
+4,3,simple rule: hold the last laboratory value,0.011910785706133709,0.011427063045439504
+4,3,phase 2 sensor: Gaussian process on 23 signals + bias update,0.007601300086774413,0.003954564510143013
+4,3,"1: physics features, linear + bias update",0.008051854148091847,0.006584534959046502
+4,3,"1+2: physics features, linear, retrained",0.007676471825043063,0.006080747695486525
+4,3,"1+2: physics features, Gaussian process, retrained",0.007409385496088686,0.005583545627907382
+4,3,"2: 23 signals, Gaussian process, retrained",0.008405174758398665,0.004581114892982514
+4,3,"3: pre-trained, no laboratory sample used",0.03918168093786188,0.027497142231582186
+4,3,3: pre-trained + bias update,0.02406999073792015,0.025703415629123854
+4,3,3: pre-trained + bias averaged over 3 samples,0.027314676435841102,0.01800916319891414
+4,3,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.02382936075759936,0.029994112398851303
+4,4,simple rule: hold the last laboratory value,0.012888317939926635,0.012362452724234717
+4,4,phase 2 sensor: Gaussian process on 23 signals + bias update,0.009727201650035518,0.007352361861823534
+4,4,"1: physics features, linear + bias update",0.008741140561685535,0.005086906448411276
+4,4,"1+2: physics features, linear, retrained",0.008093767247934636,0.004866567886029717
+4,4,"1+2: physics features, Gaussian process, retrained",0.0059468636602009375,0.0052488341454992775
+4,4,"2: 23 signals, Gaussian process, retrained",0.006964558198086993,0.004993447821858852
+4,4,"3: pre-trained, no laboratory sample used",0.038628228354907035,0.0274051020718779
+4,4,3: pre-trained + bias update,0.02448541152636002,0.025838799415987584
+4,4,3: pre-trained + bias averaged over 3 samples,0.02635178562414003,0.01592305796872477
+4,4,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.02795781457222537,0.032865811972359237
+4,5,simple rule: hold the last laboratory value,0.0118053001152546,0.007470984993921717
+4,5,phase 2 sensor: Gaussian process on 23 signals + bias update,0.012096925337363415,0.010448392771263486
+4,5,"1: physics features, linear + bias update",0.008487903121440498,0.007977555942791698
+4,5,"1+2: physics features, linear, retrained",0.007913581578109804,0.007937584816582136
+4,5,"1+2: physics features, Gaussian process, retrained",0.007887428004766748,0.007920194459724826
+4,5,"2: 23 signals, Gaussian process, retrained",0.01216283055297762,0.012604489521494549
+4,5,"3: pre-trained, no laboratory sample used",0.03941254236199991,0.027778250918123533
+4,5,3: pre-trained + bias update,0.03045863616591115,0.035413763449223465
+4,5,3: pre-trained + bias averaged over 3 samples,0.029733271243004584,0.017501492527991047
+4,5,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.029031923339413658,0.0429761557889433
+4,6,simple rule: hold the last laboratory value,0.012522655236754143,0.008239263056584607
+4,6,phase 2 sensor: Gaussian process on 23 signals + bias update,0.007383391493178098,0.004458247852045063
+4,6,"1: physics features, linear + bias update",0.0067773943792225535,0.0038778686159215486
+4,6,"1+2: physics features, linear, retrained",0.006635344769890306,0.00353166971160162
+4,6,"1+2: physics features, Gaussian process, retrained",0.0076220816453159675,0.0030098213020878888
+4,6,"2: 23 signals, Gaussian process, retrained",0.0067011559514044226,0.005490608921433428
+4,6,"3: pre-trained, no laboratory sample used",0.039442545233760076,0.027388669991076482
+4,6,3: pre-trained + bias update,0.029065317920128078,0.025867570534550504
+4,6,3: pre-trained + bias averaged over 3 samples,0.03034762208443902,0.016254513508671346
+4,6,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.03142848135762881,0.03900209683525533
+4,7,simple rule: hold the last laboratory value,0.010954422472622745,0.008596495723366872
+4,7,phase 2 sensor: Gaussian process on 23 signals + bias update,0.012282247053515827,0.015194544703194602
+4,7,"1: physics features, linear + bias update",0.009402560042329486,0.01419589398982854
+4,7,"1+2: physics features, linear, retrained",0.009070125416696707,0.013358534630236481
+4,7,"1+2: physics features, Gaussian process, retrained",0.00927849474544738,0.013335709058111067
+4,7,"2: 23 signals, Gaussian process, retrained",0.010470164839793966,0.012173879646227003
+4,7,"3: pre-trained, no laboratory sample used",0.038474919476951905,0.027616360705364003
+4,7,3: pre-trained + bias update,0.0301472190633091,0.030225892345961902
+4,7,3: pre-trained + bias averaged over 3 samples,0.028067632291478448,0.014786235859266325
+4,7,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.030375291525686656,0.03883789435586382
+4,8,simple rule: hold the last laboratory value,0.011553083725776923,0.00993796878501367
+4,8,phase 2 sensor: Gaussian process on 23 signals + bias update,0.008562935880444041,0.0054148573972988895
+4,8,"1: physics features, linear + bias update",0.006946284760544323,0.003410070526242712
+4,8,"1+2: physics features, linear, retrained",0.006553704316823291,0.0034087128954852167
+4,8,"1+2: physics features, Gaussian process, retrained",0.006359982880794218,0.0033155963576864404
+4,8,"2: 23 signals, Gaussian process, retrained",0.006241467503051435,0.003085692080273499
+4,8,"3: pre-trained, no laboratory sample used",0.039332871947351154,0.02769443708990718
+4,8,3: pre-trained + bias update,0.02681815574145525,0.025722856153216976
+4,8,3: pre-trained + bias averaged over 3 samples,0.028028140214852924,0.016777557997016284
+4,8,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.02523001657747898,0.027771416843328588
+4,9,simple rule: hold the last laboratory value,0.014039743514673523,0.012407003688139009
+4,9,phase 2 sensor: Gaussian process on 23 signals + bias update,0.008454396651760138,0.005722198948210859
+4,9,"1: physics features, linear + bias update",0.007685028633232315,0.0033779251485321804
+4,9,"1+2: physics features, linear, retrained",0.0074650571750737955,0.0034581856772961444
+4,9,"1+2: physics features, Gaussian process, retrained",0.0073689704988586765,0.003372289011902105
+4,9,"2: 23 signals, Gaussian process, retrained",0.007472979541167372,0.004821006711448791
+4,9,"3: pre-trained, no laboratory sample used",0.04060291806656091,0.02766719266333819
+4,9,3: pre-trained + bias update,0.03072722461450063,0.031246192508351797
+4,9,3: pre-trained + bias averaged over 3 samples,0.028494986650779194,0.015133134886017443
+4,9,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.031047128185911276,0.03697370406253196
+4,10,simple rule: hold the last laboratory value,0.013136785482191956,0.011110826197270211
+4,10,phase 2 sensor: Gaussian process on 23 signals + bias update,0.009621288711566362,0.0071713310661871265
+4,10,"1: physics features, linear + bias update",0.00888372084508624,0.005521153512862952
+4,10,"1+2: physics features, linear, retrained",0.00895388796215153,0.005776918665225183
+4,10,"1+2: physics features, Gaussian process, retrained",0.008971276651561694,0.005823524409269075
+4,10,"2: 23 signals, Gaussian process, retrained",0.009962754638663238,0.007479998842223731
+4,10,"3: pre-trained, no laboratory sample used",0.03975685171334727,0.028334201319633417
+4,10,3: pre-trained + bias update,0.02471453301367387,0.021568654176879
+4,10,3: pre-trained + bias averaged over 3 samples,0.026594231522012766,0.014783531980684946
+4,10,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.02751507804006438,0.026647407704223466
+5,1,simple rule: hold the last laboratory value,0.029060043229619213,0.039489970667134125
+5,1,phase 2 sensor: Gaussian process on 23 signals + bias update,0.010309925422988064,0.010493687305727093
+5,1,"1: physics features, linear + bias update",0.03305364220468253,0.030709314432794035
+5,1,"1+2: physics features, linear, retrained",0.025648001748096488,0.03106951541221477
+5,1,"1+2: physics features, Gaussian process, retrained",0.015730183740448267,0.023955138132273485
+5,1,"2: 23 signals, Gaussian process, retrained",0.014497291058130125,0.018240093198060484
+5,1,"3: pre-trained, no laboratory sample used",0.06517537798340144,0.06876696954171517
+5,1,3: pre-trained + bias update,0.039111076699033485,0.07942769744067826
+5,1,3: pre-trained + bias averaged over 3 samples,0.046576482654753254,0.09606396974295625
+5,1,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.059990458171154136,0.08540702622800213
+5,2,simple rule: hold the last laboratory value,0.03129379027168799,0.04819476126486852
+5,2,phase 2 sensor: Gaussian process on 23 signals + bias update,0.019196716499190285,0.03235027298509492
+5,2,"1: physics features, linear + bias update",0.06742957259239107,0.06999884200986704
+5,2,"1+2: physics features, linear, retrained",0.03297434466989722,0.048648283053290525
+5,2,"1+2: physics features, Gaussian process, retrained",0.019045706699827792,0.03428056214086509
+5,2,"2: 23 signals, Gaussian process, retrained",0.013409432505793536,0.02128459601671231
+5,2,"3: pre-trained, no laboratory sample used",0.06576563926856127,0.06623983108513078
+5,2,3: pre-trained + bias update,0.04382692627821091,0.07629681242132061
+5,2,3: pre-trained + bias averaged over 3 samples,0.04571798635750234,0.08630639575133833
+5,2,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.06325850262643207,0.09332287158298808
+5,3,simple rule: hold the last laboratory value,0.03246123176312324,0.0523016175558511
+5,3,phase 2 sensor: Gaussian process on 23 signals + bias update,0.02615445474851316,0.043257533828485475
+5,3,"1: physics features, linear + bias update",0.027158372181802237,0.035620081898280254
+5,3,"1+2: physics features, linear, retrained",0.029478703911444398,0.03945772453303383
+5,3,"1+2: physics features, Gaussian process, retrained",0.0207725192238681,0.036318404438223144
+5,3,"2: 23 signals, Gaussian process, retrained",0.03196104721576952,0.04430309001964741
+5,3,"3: pre-trained, no laboratory sample used",0.06479988599083036,0.0686266669152115
+5,3,3: pre-trained + bias update,0.03646889022617029,0.07338626075065864
+5,3,3: pre-trained + bias averaged over 3 samples,0.0426267983550559,0.08800357862432
+5,3,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.05486329634559374,0.07590268816283147
+5,4,simple rule: hold the last laboratory value,0.030199732490943917,0.04933480945976904
+5,4,phase 2 sensor: Gaussian process on 23 signals + bias update,0.018976903099430967,0.03067718128029519
+5,4,"1: physics features, linear + bias update",0.03982693825129261,0.035196281474570074
+5,4,"1+2: physics features, linear, retrained",0.028702119786397848,0.03234731326658427
+5,4,"1+2: physics features, Gaussian process, retrained",0.01658410837526818,0.029669256633776658
+5,4,"2: 23 signals, Gaussian process, retrained",0.017885465218320545,0.028585303477284926
+5,4,"3: pre-trained, no laboratory sample used",0.06554343323345295,0.06747546948729213
+5,4,3: pre-trained + bias update,0.042539609015885466,0.08321890984217029
+5,4,3: pre-trained + bias averaged over 3 samples,0.04946356546493567,0.09619284092443978
+5,4,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.060076862687707476,0.09302325083938406
+5,5,simple rule: hold the last laboratory value,0.03359651217142559,0.05686125096628089
+5,5,phase 2 sensor: Gaussian process on 23 signals + bias update,0.023775221920526727,0.0426041723624024
+5,5,"1: physics features, linear + bias update",0.027548109259486215,0.04759342767005362
+5,5,"1+2: physics features, linear, retrained",0.03229387485815023,0.06088170984884763
+5,5,"1+2: physics features, Gaussian process, retrained",0.02524053683382039,0.05317961235393731
+5,5,"2: 23 signals, Gaussian process, retrained",0.01626781859558187,0.02820710534596729
+5,5,"3: pre-trained, no laboratory sample used",0.06474170587200614,0.0671095813378934
+5,5,3: pre-trained + bias update,0.03952405777030794,0.07882775903527185
+5,5,3: pre-trained + bias averaged over 3 samples,0.04932549910147816,0.09113058906104698
+5,5,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.04741593554995112,0.0826676617930825
+5,6,simple rule: hold the last laboratory value,0.033320232256169514,0.05887633048563105
+5,6,phase 2 sensor: Gaussian process on 23 signals + bias update,0.023182381953418624,0.04583701672366868
+5,6,"1: physics features, linear + bias update",0.03373229223162542,0.03833472425521151
+5,6,"1+2: physics features, linear, retrained",0.030733178751258722,0.03496821184487217
+5,6,"1+2: physics features, Gaussian process, retrained",0.01633043629219342,0.032664100846663574
+5,6,"2: 23 signals, Gaussian process, retrained",0.01529735433673048,0.025841091753876524
+5,6,"3: pre-trained, no laboratory sample used",0.06448246752203722,0.06672726029285517
+5,6,3: pre-trained + bias update,0.03942031455208782,0.07383823566179165
+5,6,3: pre-trained + bias averaged over 3 samples,0.04424654135016534,0.08369448339119265
+5,6,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.05853156809109859,0.07799070026499975
+5,7,simple rule: hold the last laboratory value,0.031567437800488714,0.04660989323844183
+5,7,phase 2 sensor: Gaussian process on 23 signals + bias update,0.026001266209980462,0.0373977933282191
+5,7,"1: physics features, linear + bias update",0.02488649404876057,0.031511700040966734
+5,7,"1+2: physics features, linear, retrained",0.027882532708082518,0.03027302993605094
+5,7,"1+2: physics features, Gaussian process, retrained",0.016099860913950742,0.03047201709210354
+5,7,"2: 23 signals, Gaussian process, retrained",0.022149778707858128,0.0390720587977822
+5,7,"3: pre-trained, no laboratory sample used",0.06576290021146794,0.06917633712325623
+5,7,3: pre-trained + bias update,0.04362218038996392,0.08904218642784506
+5,7,3: pre-trained + bias averaged over 3 samples,0.053264659288068006,0.10037739612874082
+5,7,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.06905905827692338,0.0955502664893095
+5,8,simple rule: hold the last laboratory value,0.034079441534993496,0.05120377904746129
+5,8,phase 2 sensor: Gaussian process on 23 signals + bias update,0.025206888318546488,0.041116681693657266
+5,8,"1: physics features, linear + bias update",0.029425123087275358,0.036466380999784706
+5,8,"1+2: physics features, linear, retrained",0.0294019430359125,0.03818700257745683
+5,8,"1+2: physics features, Gaussian process, retrained",0.019987783991560513,0.03317894734445713
+5,8,"2: 23 signals, Gaussian process, retrained",0.022642510845330338,0.03802832125209571
+5,8,"3: pre-trained, no laboratory sample used",0.0654893148074422,0.06924185882762132
+5,8,3: pre-trained + bias update,0.033868792794553404,0.0719716398992079
+5,8,3: pre-trained + bias averaged over 3 samples,0.042198173201932344,0.08451508827489981
+5,8,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.05087212933909212,0.08028917388323803
+5,9,simple rule: hold the last laboratory value,0.031508818326951266,0.047530571574811824
+5,9,phase 2 sensor: Gaussian process on 23 signals + bias update,0.022945422498964373,0.03754786052184005
+5,9,"1: physics features, linear + bias update",0.023382392599756996,0.035737940362756425
+5,9,"1+2: physics features, linear, retrained",0.02527421434062048,0.035909983831496094
+5,9,"1+2: physics features, Gaussian process, retrained",0.017966484975471746,0.03288135829739626
+5,9,"2: 23 signals, Gaussian process, retrained",0.015054924235246446,0.02437109424381406
+5,9,"3: pre-trained, no laboratory sample used",0.06506134388368402,0.06870504523400307
+5,9,3: pre-trained + bias update,0.03959316586413895,0.07820408505956314
+5,9,3: pre-trained + bias averaged over 3 samples,0.048248840564155224,0.08846411552468525
+5,9,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.042976771690275556,0.077588609484017
+5,10,simple rule: hold the last laboratory value,0.03156581535792576,0.053435743864894296
+5,10,phase 2 sensor: Gaussian process on 23 signals + bias update,0.023413667343153356,0.042341884806704214
+5,10,"1: physics features, linear + bias update",0.026602802162529277,0.03911947664173886
+5,10,"1+2: physics features, linear, retrained",0.03222820521575217,0.04130913984979883
+5,10,"1+2: physics features, Gaussian process, retrained",0.02360413524739063,0.04036223210023761
+5,10,"2: 23 signals, Gaussian process, retrained",0.020127611531785335,0.031676160776510004
+5,10,"3: pre-trained, no laboratory sample used",0.06460077223952382,0.06752982756905218
+5,10,3: pre-trained + bias update,0.03565383706073067,0.07742273005423622
+5,10,3: pre-trained + bias averaged over 3 samples,0.04389279862561356,0.08900361966512092
+5,10,"1+2+3: pre-trained + correction learnt from the samples, retrained",0.05019408094144901,0.09638438828040798
