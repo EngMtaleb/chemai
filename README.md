@@ -75,6 +75,7 @@ Methanol synthesis in a laboratory reactor and FCC in a refinery: six questions 
 <br><br>
 <b><a href="https://engmtaleb.github.io/chemai/catalytic-reactors/">Project page</a></b> ·
 <a href="https://engmtaleb.github.io/chemai/catalytic-reactors/deck/">Deck</a> ·
+<a href="https://youtu.be/_acw86cEiD4">Episode (Arabic)</a> ·
 <a href="projects/p05_catalytic_reactors/README.md">Write-up</a>
 </td>
 </tr>

@@ -15,6 +15,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://engmtaleb.github.io/chemai/catalytic-reactors/deck/"><b>▶&nbsp; Open the deck</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://youtu.be/_acw86cEiD4"><b>🎬&nbsp; Watch the episode (Arabic)</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#notebooks"><b>📓&nbsp; Notebooks</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#how-it-was-tested"><b>🧪&nbsp; How it was tested</b></a>
