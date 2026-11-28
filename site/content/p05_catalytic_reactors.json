@@ -1,0 +1,2193 @@
+{
+ "slug": "catalytic-reactors",
+ "number": 5,
+ "title": "AI for Catalytic Reactors",
+ "description": "A catalyst changes while it works: can we know its state from little data? Methanol synthesis in a laboratory reactor and FCC in a refinery, three questions each, on public real measurements.",
+ "lede": "Methanol synthesis in a laboratory reactor and FCC in a refinery. **Six questions, public real measurements,** and each answer next to the simple thing a plant would do without it.",
+ "actions": [
+  {
+   "label": "Open the deck",
+   "href": "deck/"
+  },
+  {
+   "label": "Code and write-up",
+   "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p05_catalytic_reactors"
+  }
+ ],
+ "cover": {
+  "href": "deck/",
+  "alt": "The cover of the deck: AI for Catalytic Reactors, from a lab methanol reactor to the FCC unit. An FCC unit at dusk (an AI-generated illustration).",
+  "caption": "The deck: 110 interactive pages, in the browser."
+ },
+ "results": {
+  "intro": "Six questions. Each answer is judged by its error against the measured value, next to the error of the simple thing a plant would do without it. Lower is better.",
+  "groups": [
+   {
+    "label": "Part 1 · Methanol, in a laboratory reactor",
+    "cards": [
+     {
+      "q": "How active is the catalyst right now?",
+      "big": "28 % → 3.4 %",
+      "what": "error of the catalyst activity, read with no control run",
+      "sub": "Last control run four experiments old."
+     },
+     {
+      "q": "What will leave the reactor, minute by minute?",
+      "big": "6.6 % → 4.8 %",
+      "what": "error on the four outlet gases",
+      "sub": "49 experiments."
+     },
+     {
+      "q": "Does it work in another laboratory, with only 5 runs?",
+      "big": "25.7 % vs 34.5 %",
+      "what": "error of the outlet methanol in a third laboratory",
+      "sub": "5 runs shown, 89 hidden."
+     }
+    ]
+   },
+   {
+    "label": "Part 2 · FCC, in a refinery",
+    "cards": [
+     {
+      "q": "A different catalyst is offered. What will it give, from one test run?",
+      "big": "0.65 vs 1.37",
+      "what": "wt% error of the conversion",
+      "sub": "Better for 10 of 10 catalysts. 176 laboratory runs."
+     },
+     {
+      "q": "A number arrives once a day. What is it now, between two samples?",
+      "big": "46 % lower",
+      "what": "error against keeping the last sample, on a commercial unit",
+      "sub": "The last 72 days; better on 54 of them."
+     },
+     {
+      "q": "Does a laboratory result hold in the real unit?",
+      "big": "0.21 vs 0.67",
+      "what": "wt% error of the change of conversion, laboratory to unit",
+      "sub": "Three catalysts of one refinery: a small test."
+     }
+    ]
+   }
+  ]
+ },
+ "question": [
+  "A catalyst is a solid that speeds up a reaction on its surface. It is not used up, but it slowly loses activity, and sooner or later a different one is offered.",
+  "Measuring its state is exact and rare: a control run that stops the reactor's work, a laboratory sample once a day, a few test runs before tonnes are bought. **Between two measurements, the plant does not know.** Each question here is one form of that gap."
+ ],
+ "limits": [
+  "**A laboratory reactor is not a plant.** The methanol results say what the method does on this reactor.",
+  "**Methanol 3:** a later variant reaches 18.6 %, but it was thought of after the 25.7 % had been scored, so it is not a blind result.",
+  "**FCC 1 predicts conversion only.** The real runs hold no other yield.",
+  "**FCC 2 follows a masked number of the unit** that we make arrive once a day. It is not coke on regenerated catalyst.",
+  "**FCC 3 rests on the catalysts of one refinery,** our way was built after the unit's numbers were opened, and in one of the three cases a simpler way is closer than ours.",
+  "**Nothing here is operating advice** for a particular unit."
+ ],
+ "links": [
+  {
+   "label": "The deck",
+   "note": "110 pages, interactive, in the browser",
+   "href": "deck/"
+  },
+  {
+   "label": "The write-up",
+   "note": "every question, test and source",
+   "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p05_catalytic_reactors"
+  },
+  {
+   "label": "Code and notebooks",
+   "note": "methanol and FCC, phase by phase",
+   "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p05_catalytic_reactors#notebooks"
+  },
+  {
+   "label": "The episode (Arabic)",
+   "note": "coming soon"
+  },
+  {
+   "label": "Run it on Kaggle",
+   "note": "coming soon"
+  },
+  {
+   "label": "All projects",
+   "note": "chemai",
+   "href": "../"
+  }
+ ],
+ "footer": "Data: public data sets, each cited with its licence in the write-up. These are results on those data sets, not on a plant.",
+ "questions": {
+  "title": "The six questions: the data, the model, the result",
+  "nav": "The six questions",
+  "intro": "Each card is one question. **Grey is the simple thing a plant would do, green-blue is our answer, and lower is better.** Press a card to open its data, its model and its result.",
+  "views": [
+   {
+    "tab": "Methanol 1",
+    "tabsub": "activity now",
+    "badge": "M1",
+    "q": "How active is the catalyst right now?",
+    "why": "The exact answer needs a control run, and a control run stops the reactor's work. Between two control runs the old number is kept, and it ages.",
+    "data": {
+     "source": "Methanol synthesis in a Berty reactor with a CZA catalyst",
+     "note": "Max Planck Society, public record (CC BY 4.0), DOI 10.17617/3.ANXNFF.",
+     "matrix": [
+      {
+       "n": 64,
+       "label": "experiments",
+       "on": true
+      }
+     ],
+     "chips": [
+      [
+       "398",
+       "logged hours"
+      ],
+      [
+       "3",
+       "catalyst charges"
+      ],
+      [
+       "1",
+       "laboratory reactor"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "The running data",
+      "text": "Temperature, pressure, flow and the outlet gas, as the reactor logs them."
+     },
+     {
+      "kind": "physics",
+      "title": "A rate law",
+      "text": "What a catalyst of full activity would make at these conditions."
+     },
+     {
+      "kind": "ai",
+      "title": "A small AI on what the law gets wrong",
+      "text": "Gradient boosting learns the error the rate law leaves."
+     },
+     {
+      "kind": "out",
+      "title": "The activity, now",
+      "text": "Read with no control run."
+     }
+    ],
+    "result": {
+     "type": "lines",
+     "title": "The old number ages. The sensor does not.",
+     "unit": "error of the catalyst activity, % · lower is better",
+     "x": [
+      "0",
+      "1",
+      "2",
+      "4",
+      "8"
+     ],
+     "xlabel": "age of the last control run, in experiments",
+     "xunit": "experiments since the last control run",
+     "max": 60,
+     "ticks": [
+      0,
+      20,
+      40,
+      60
+     ],
+     "suffix": " %",
+     "dp": 2,
+     "series": [
+      {
+       "name": "Old number kept",
+       "kind": "compare",
+       "values": [
+        null,
+        5.86,
+        14.73,
+        28.46,
+        54.46
+       ]
+      },
+      {
+       "name": "Our sensor",
+       "kind": "ours",
+       "values": [
+        4.69,
+        4.36,
+        4.69,
+        3.35,
+        5.3
+       ]
+      }
+     ],
+     "say": "When the last control run is four experiments old: 28.46 % with the old number, 3.35 % with the sensor.",
+     "note": "Point at a dot to read both lines at that age."
+    },
+    "plate": {
+     "compare": [
+      "Old number",
+      28.46,
+      "28.46 %"
+     ],
+     "ours": [
+      "Sensor",
+      3.35,
+      "3.35 %"
+     ],
+     "gain": "8.5× LOWER ERROR"
+    },
+    "test": "Experiments are held out by group, and the sensor is also checked on a catalyst charge it never saw.",
+    "means": "A plant could read the activity between two control runs, and run fewer of them.",
+    "limit": "Limit: A laboratory reactor is not a plant: this says what the method does on this reactor."
+   },
+   {
+    "tab": "Methanol 2",
+    "tabsub": "the outlet, minute by minute",
+    "badge": "M2",
+    "q": "What will leave the reactor, minute by minute?",
+    "why": "After a change of conditions the outlet takes time to settle. A model that follows the whole curve tells what is coming.",
+    "data": {
+     "source": "The same Berty-reactor record",
+     "note": "The outlet composition logged through each experiment, not only its settled end.",
+     "matrix": [
+      {
+       "n": 64,
+       "label": "experiments",
+       "on": true
+      }
+     ],
+     "chips": [
+      [
+       "4",
+       "outlet gases followed"
+      ],
+      [
+       "49",
+       "experiments scored"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "Inlet and conditions",
+      "text": "What goes in, at which temperature, pressure and flow."
+     },
+     {
+      "kind": "physics",
+      "title": "The reactor as a stirred tank",
+      "text": "Two reactions, tuned on the whole outlet curve."
+     },
+     {
+      "kind": "ai",
+      "title": "A guarded AI layer",
+      "text": "Learns the error left on each gas, and is held back where it is unsure. Kept for CO, CO₂ and water."
+     },
+     {
+      "kind": "out",
+      "title": "The four outlet gases",
+      "text": "Minute by minute."
+     }
+    ],
+    "result": {
+     "type": "dots",
+     "plain": true,
+     "title": "Gas by gas: where the AI layer helps, and where it does not",
+     "unit": "error on each outlet gas, %, 49 experiments · lower is better",
+     "min": 0,
+     "max": 12,
+     "ticks": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12
+     ],
+     "dp": 2,
+     "suffix": " %",
+     "keys": [
+      {
+       "name": "physics alone",
+       "kind": "compare"
+      },
+      {
+       "name": "physics + AI",
+       "kind": "ours"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Methanol",
+       "marks": [
+        {
+         "name": "physics alone",
+         "kind": "compare",
+         "value": 6.01
+        },
+        {
+         "name": "physics + AI",
+         "kind": "ours",
+         "value": 6.01
+        }
+       ],
+       "say": "Methanol: 6.01 % both ways. The AI layer did not pass our own bar for methanol, so the physics is kept alone there."
+      },
+      {
+       "label": "CO",
+       "marks": [
+        {
+         "name": "physics alone",
+         "kind": "compare",
+         "value": 3.25
+        },
+        {
+         "name": "physics + AI",
+         "kind": "ours",
+         "value": 1.9
+        }
+       ]
+      },
+      {
+       "label": "CO₂",
+       "marks": [
+        {
+         "name": "physics alone",
+         "kind": "compare",
+         "value": 6.57
+        },
+        {
+         "name": "physics + AI",
+         "kind": "ours",
+         "value": 4.05
+        }
+       ]
+      },
+      {
+       "label": "Water",
+       "marks": [
+        {
+         "name": "physics alone",
+         "kind": "compare",
+         "value": 10.75
+        },
+        {
+         "name": "physics + AI",
+         "kind": "ours",
+         "value": 7.21
+        }
+       ]
+      }
+     ],
+     "say": "Mean of the four gases: 6.65 % with the physics alone, 4.79 % with the AI layer where it is kept.",
+     "note": "The AI layer is kept for CO, CO₂ and water. For methanol it did not help, and that is reported as it is. Point at a gas to read both numbers."
+    },
+    "plate": {
+     "compare": [
+      "Physics",
+      6.65,
+      "6.65 %"
+     ],
+     "ours": [
+      "+ AI",
+      4.79,
+      "4.79 %"
+     ],
+     "gain": "28 % LOWER ERROR"
+    },
+    "test": "The same held-out experiments; the error is scored over the whole outlet curve of the four gases.",
+    "means": "The outlet can be followed while conditions change, not only once they settle.",
+    "limit": "Limit: 49 experiments of one laboratory reactor."
+   },
+   {
+    "tab": "Methanol 3",
+    "tabsub": "another laboratory, 5 runs",
+    "badge": "M3",
+    "q": "Does it work in another laboratory, with only 5 runs?",
+    "why": "A model trained in one laboratory meets a different reactor and a different catalyst batch. A new laboratory can afford only a few runs.",
+    "data": {
+     "source": "Two published sets of laboratory runs",
+     "note": "Campos et al., React. Chem. Eng. 6 (2021) 868, for the mechanism; Slotboom et al., Chem. Eng. J. 389 (2020) 124181 (CC BY 4.0), for the third laboratory.",
+     "matrix": [
+      {
+       "n": 5,
+       "label": "runs shown to the model",
+       "on": true
+      },
+      {
+       "n": 89,
+       "label": "hidden, to score it",
+       "on": false
+      }
+     ],
+     "chips": [
+      [
+       "94",
+       "runs in the third laboratory"
+      ],
+      [
+       "20",
+       "random draws of the 5"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "physics",
+      "title": "A published mechanism, built from the atoms",
+      "text": "25 reaction steps."
+     },
+     {
+      "kind": "physics",
+      "title": "30 guesses of its uncertain numbers",
+      "text": "Each guess is one possible version of the chemistry."
+     },
+     {
+      "kind": "data",
+      "title": "The 5 runs keep the close guesses",
+      "text": "The versions far from the new laboratory are dropped."
+     },
+     {
+      "kind": "ai",
+      "title": "A Gaussian process learns the gap",
+      "text": "Between the kept chemistry and the 5 runs."
+     },
+     {
+      "kind": "out",
+      "title": "The outlet methanol",
+      "text": "In a laboratory the model never trained on."
+     }
+    ],
+    "result": {
+     "type": "bars",
+     "title": "Chemistry gives the AI a head start",
+     "unit": "error of the outlet methanol in the third laboratory · lower is better",
+     "dp": 1,
+     "suffix": " %",
+     "rows": [
+      {
+       "label": "AI alone",
+       "value": 34.5,
+       "kind": "compare"
+      },
+      {
+       "label": "Chemistry + AI",
+       "value": 25.7,
+       "kind": "ours"
+      },
+      {
+       "label": "With pre-training (not a blind result)",
+       "value": 18.6,
+       "kind": "other",
+       "say": "With pre-training on 300 simulated reactors: 18.6 %. It was thought of after the 25.7 % had been scored, so it is not a blind result."
+      }
+     ],
+     "say": "From 5 runs: 34.5 % for the AI alone, 25.7 % with the chemistry under it."
+    },
+    "plate": {
+     "compare": [
+      "AI alone",
+      34.5,
+      "34.5 %"
+     ],
+     "ours": [
+      "+ chemistry",
+      25.7,
+      "25.7 %"
+     ],
+     "gain": "26 % LOWER ERROR"
+    },
+    "test": "Train on one laboratory, choose on a second, test once on a third: 5 runs shown, 89 hidden, 20 random draws.",
+    "means": "A new reactor does not start from zero: published chemistry carries part of the knowledge over.",
+    "limit": "Limit: The 18.6 % variant was thought of after the 25.7 % had been scored, so it is not a blind result."
+   },
+   {
+    "tab": "FCC 1",
+    "tabsub": "a new catalyst, one test run",
+    "badge": "F1",
+    "q": "A different catalyst is offered. What will it give, from one test run?",
+    "why": "Tonnes of catalyst are bought on a handful of laboratory runs. The fewer runs needed for a sound answer, the better.",
+    "data": {
+     "source": "Laboratory cracking runs at LUKOIL Neftohim Burgas",
+     "note": "Stratiev et al., Processes 14 (2026) 110 (CC BY). We read the runs from the plots of its supplementary material. Point at a run to light up its catalyst.",
+     "scatter": {
+      "label": "The 176 runs: conversion against catalyst-to-oil ratio",
+      "xlabel": "catalyst-to-oil ratio",
+      "ylabel": "conversion, wt%",
+      "x": [
+       3,
+       12
+      ],
+      "y": [
+       30,
+       90
+      ],
+      "xt": [
+       3,
+       5,
+       7,
+       9,
+       11
+      ],
+      "yt": [
+       30,
+       40,
+       50,
+       60,
+       70,
+       80,
+       90
+      ],
+      "pts": [
+       [
+        3.5,
+        52.01,
+        3
+       ],
+       [
+        4.31,
+        56.88,
+        3
+       ],
+       [
+        5.11,
+        61.11,
+        3
+       ],
+       [
+        5.9,
+        64.97,
+        3
+       ],
+       [
+        6.71,
+        67.87,
+        3
+       ],
+       [
+        7.51,
+        69.55,
+        3
+       ],
+       [
+        3.5,
+        52.82,
+        3
+       ],
+       [
+        4.31,
+        58.0,
+        3
+       ],
+       [
+        5.11,
+        62.41,
+        3
+       ],
+       [
+        5.92,
+        65.43,
+        3
+       ],
+       [
+        6.71,
+        68.55,
+        3
+       ],
+       [
+        7.51,
+        70.64,
+        3
+       ],
+       [
+        3.51,
+        43.15,
+        3
+       ],
+       [
+        4.31,
+        49.65,
+        3
+       ],
+       [
+        5.12,
+        54.62,
+        3
+       ],
+       [
+        5.91,
+        58.62,
+        3
+       ],
+       [
+        6.72,
+        62.07,
+        3
+       ],
+       [
+        7.52,
+        64.39,
+        3
+       ],
+       [
+        3.51,
+        40.73,
+        4
+       ],
+       [
+        4.31,
+        48.2,
+        4
+       ],
+       [
+        5.12,
+        54.64,
+        4
+       ],
+       [
+        5.92,
+        58.16,
+        4
+       ],
+       [
+        6.72,
+        61.95,
+        4
+       ],
+       [
+        7.53,
+        64.64,
+        4
+       ],
+       [
+        3.51,
+        37.08,
+        4
+       ],
+       [
+        4.31,
+        43.83,
+        4
+       ],
+       [
+        5.12,
+        48.18,
+        4
+       ],
+       [
+        5.92,
+        52.7,
+        4
+       ],
+       [
+        6.72,
+        57.36,
+        4
+       ],
+       [
+        7.53,
+        60.07,
+        4
+       ],
+       [
+        3.51,
+        38.72,
+        4
+       ],
+       [
+        4.31,
+        46.39,
+        4
+       ],
+       [
+        5.11,
+        51.13,
+        4
+       ],
+       [
+        5.92,
+        56.05,
+        4
+       ],
+       [
+        6.72,
+        60.54,
+        4
+       ],
+       [
+        7.52,
+        63.6,
+        4
+       ],
+       [
+        3.52,
+        50.02,
+        2
+       ],
+       [
+        4.53,
+        56.31,
+        2
+       ],
+       [
+        5.53,
+        60.44,
+        2
+       ],
+       [
+        6.54,
+        65.35,
+        2
+       ],
+       [
+        7.54,
+        67.53,
+        2
+       ],
+       [
+        3.51,
+        38.3,
+        1
+       ],
+       [
+        4.32,
+        46.32,
+        1
+       ],
+       [
+        5.12,
+        50.7,
+        1
+       ],
+       [
+        5.93,
+        55.91,
+        1
+       ],
+       [
+        6.73,
+        59.78,
+        1
+       ],
+       [
+        7.53,
+        63.61,
+        1
+       ],
+       [
+        4.31,
+        46.78,
+        7
+       ],
+       [
+        4.91,
+        51.23,
+        7
+       ],
+       [
+        5.51,
+        52.68,
+        7
+       ],
+       [
+        6.11,
+        54.97,
+        7
+       ],
+       [
+        6.71,
+        56.27,
+        7
+       ],
+       [
+        7.31,
+        58.96,
+        7
+       ],
+       [
+        4.31,
+        43.06,
+        7
+       ],
+       [
+        4.91,
+        46.57,
+        7
+       ],
+       [
+        5.51,
+        48.65,
+        7
+       ],
+       [
+        6.11,
+        51.08,
+        7
+       ],
+       [
+        6.71,
+        52.94,
+        7
+       ],
+       [
+        7.32,
+        54.74,
+        7
+       ],
+       [
+        4.31,
+        46.18,
+        7
+       ],
+       [
+        4.91,
+        49.41,
+        7
+       ],
+       [
+        5.56,
+        51.38,
+        7
+       ],
+       [
+        6.11,
+        54.86,
+        7
+       ],
+       [
+        6.71,
+        56.3,
+        7
+       ],
+       [
+        7.31,
+        58.84,
+        7
+       ],
+       [
+        4.3,
+        34.9,
+        8
+       ],
+       [
+        4.91,
+        39.08,
+        8
+       ],
+       [
+        5.51,
+        41.0,
+        8
+       ],
+       [
+        6.11,
+        45.48,
+        8
+       ],
+       [
+        6.71,
+        47.43,
+        8
+       ],
+       [
+        7.31,
+        49.31,
+        8
+       ],
+       [
+        4.31,
+        31.98,
+        8
+       ],
+       [
+        4.91,
+        35.97,
+        8
+       ],
+       [
+        5.51,
+        38.18,
+        8
+       ],
+       [
+        6.11,
+        41.59,
+        8
+       ],
+       [
+        6.71,
+        43.43,
+        8
+       ],
+       [
+        7.31,
+        45.89,
+        8
+       ],
+       [
+        4.31,
+        38.3,
+        8
+       ],
+       [
+        4.91,
+        42.66,
+        8
+       ],
+       [
+        5.51,
+        45.82,
+        8
+       ],
+       [
+        6.11,
+        47.9,
+        8
+       ],
+       [
+        6.71,
+        51.17,
+        8
+       ],
+       [
+        7.31,
+        53.12,
+        8
+       ],
+       [
+        4.3,
+        46.81,
+        10
+       ],
+       [
+        4.91,
+        49.97,
+        10
+       ],
+       [
+        5.51,
+        52.36,
+        10
+       ],
+       [
+        6.11,
+        54.31,
+        10
+       ],
+       [
+        6.71,
+        55.9,
+        10
+       ],
+       [
+        7.31,
+        58.83,
+        10
+       ],
+       [
+        4.31,
+        43.7,
+        10
+       ],
+       [
+        4.91,
+        46.57,
+        10
+       ],
+       [
+        5.51,
+        48.61,
+        10
+       ],
+       [
+        6.11,
+        50.63,
+        10
+       ],
+       [
+        6.71,
+        52.43,
+        10
+       ],
+       [
+        7.32,
+        53.6,
+        10
+       ],
+       [
+        4.31,
+        45.05,
+        10
+       ],
+       [
+        4.91,
+        51.42,
+        10
+       ],
+       [
+        5.51,
+        53.48,
+        10
+       ],
+       [
+        6.11,
+        55.23,
+        10
+       ],
+       [
+        6.71,
+        57.47,
+        10
+       ],
+       [
+        7.31,
+        58.66,
+        10
+       ],
+       [
+        3.51,
+        56.67,
+        9
+       ],
+       [
+        4.3,
+        61.91,
+        9
+       ],
+       [
+        5.11,
+        65.85,
+        9
+       ],
+       [
+        5.91,
+        68.7,
+        9
+       ],
+       [
+        6.71,
+        70.25,
+        9
+       ],
+       [
+        7.51,
+        71.4,
+        9
+       ],
+       [
+        3.5,
+        60.93,
+        11
+       ],
+       [
+        4.31,
+        65.22,
+        11
+       ],
+       [
+        5.11,
+        68.75,
+        11
+       ],
+       [
+        5.91,
+        70.59,
+        11
+       ],
+       [
+        6.71,
+        71.85,
+        11
+       ],
+       [
+        7.51,
+        73.71,
+        11
+       ],
+       [
+        3.51,
+        62.02,
+        12
+       ],
+       [
+        4.31,
+        67.44,
+        12
+       ],
+       [
+        5.11,
+        69.91,
+        12
+       ],
+       [
+        5.91,
+        71.84,
+        12
+       ],
+       [
+        6.71,
+        72.9,
+        12
+       ],
+       [
+        7.51,
+        74.58,
+        12
+       ],
+       [
+        4.91,
+        61.74,
+        6
+       ],
+       [
+        5.51,
+        64.2,
+        6
+       ],
+       [
+        6.11,
+        66.64,
+        6
+       ],
+       [
+        6.71,
+        68.86,
+        6
+       ],
+       [
+        7.31,
+        70.19,
+        6
+       ],
+       [
+        4.3,
+        57.63,
+        6
+       ],
+       [
+        4.91,
+        60.59,
+        6
+       ],
+       [
+        5.51,
+        63.59,
+        6
+       ],
+       [
+        6.11,
+        65.8,
+        6
+       ],
+       [
+        6.71,
+        68.2,
+        6
+       ],
+       [
+        7.31,
+        68.82,
+        6
+       ],
+       [
+        4.3,
+        63.25,
+        20
+       ],
+       [
+        4.91,
+        66.52,
+        20
+       ],
+       [
+        5.5,
+        68.56,
+        20
+       ],
+       [
+        6.11,
+        68.78,
+        20
+       ],
+       [
+        6.71,
+        71.2,
+        20
+       ],
+       [
+        7.31,
+        72.5,
+        20
+       ],
+       [
+        4.31,
+        60.02,
+        20
+       ],
+       [
+        4.91,
+        64.01,
+        20
+       ],
+       [
+        6.11,
+        67.68,
+        20
+       ],
+       [
+        6.71,
+        68.91,
+        20
+       ],
+       [
+        7.31,
+        70.76,
+        20
+       ],
+       [
+        4.31,
+        65.63,
+        21
+       ],
+       [
+        4.91,
+        69.19,
+        21
+       ],
+       [
+        5.51,
+        70.81,
+        21
+       ],
+       [
+        6.11,
+        71.75,
+        21
+       ],
+       [
+        6.71,
+        73.66,
+        21
+       ],
+       [
+        7.31,
+        74.32,
+        21
+       ],
+       [
+        4.31,
+        64.12,
+        21
+       ],
+       [
+        4.91,
+        67.23,
+        21
+       ],
+       [
+        5.51,
+        68.72,
+        21
+       ],
+       [
+        6.11,
+        70.42,
+        21
+       ],
+       [
+        6.71,
+        72.0,
+        21
+       ],
+       [
+        7.31,
+        72.87,
+        21
+       ],
+       [
+        3.5,
+        63.79,
+        3
+       ],
+       [
+        4.3,
+        67.87,
+        3
+       ],
+       [
+        5.1,
+        72.21,
+        3
+       ],
+       [
+        5.91,
+        74.48,
+        3
+       ],
+       [
+        6.71,
+        76.76,
+        3
+       ],
+       [
+        7.52,
+        77.96,
+        3
+       ],
+       [
+        3.52,
+        60.51,
+        3
+       ],
+       [
+        4.34,
+        66.42,
+        3
+       ],
+       [
+        5.15,
+        70.15,
+        3
+       ],
+       [
+        5.95,
+        72.08,
+        3
+       ],
+       [
+        6.76,
+        74.81,
+        3
+       ],
+       [
+        7.57,
+        75.83,
+        3
+       ],
+       [
+        3.53,
+        61.1,
+        3
+       ],
+       [
+        4.33,
+        64.75,
+        3
+       ],
+       [
+        5.14,
+        70.12,
+        3
+       ],
+       [
+        6.75,
+        73.35,
+        3
+       ],
+       [
+        7.56,
+        75.17,
+        3
+       ],
+       [
+        4.69,
+        72.66,
+        10
+       ],
+       [
+        5.94,
+        76.83,
+        10
+       ],
+       [
+        7.1,
+        78.81,
+        10
+       ],
+       [
+        7.41,
+        79.5,
+        10
+       ],
+       [
+        9.52,
+        81.86,
+        10
+       ],
+       [
+        11.72,
+        84.04,
+        10
+       ]
+      ],
+      "first": 3
+     },
+     "chips": [
+      [
+       "176",
+       "runs"
+      ],
+      [
+       "13",
+       "catalysts"
+      ],
+      [
+       "17",
+       "feeds"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "Properties of the catalyst and the feed",
+      "text": "What the laboratory report already gives."
+     },
+     {
+      "kind": "ai",
+      "title": "A Gaussian process predicts the conversion",
+      "text": "It has learnt from the other catalysts."
+     },
+     {
+      "kind": "ai",
+      "title": "It corrects itself with the test run",
+      "text": "By a share it learnt, not by the whole difference."
+     },
+     {
+      "kind": "out",
+      "title": "The conversion of the new catalyst",
+      "text": "At the conditions that were not run."
+     }
+    ],
+    "result": {
+     "type": "lines",
+     "title": "One test run is enough to beat the simple rule",
+     "unit": "wt% error of the conversion · lower is better",
+     "x": [
+      "1",
+      "2",
+      "3"
+     ],
+     "xlabel": "test runs of the new catalyst",
+     "xunit": "test run(s)",
+     "max": 1.5,
+     "ticks": [
+      0,
+      0.5,
+      1.0,
+      1.5
+     ],
+     "tdp": 1,
+     "dp": 2,
+     "series": [
+      {
+       "name": "Simple rule",
+       "kind": "compare",
+       "values": [
+        1.372,
+        1.156,
+        1.106
+       ]
+      },
+      {
+       "name": "New runs only",
+       "kind": "alt",
+       "values": [
+        1.127,
+        0.973,
+        0.914
+       ]
+      },
+      {
+       "name": "Properties only",
+       "kind": "other",
+       "values": [
+        0.735,
+        0.742,
+        0.725
+       ],
+       "dy": -7
+      },
+      {
+       "name": "Our learner",
+       "kind": "ours",
+       "values": [
+        0.654,
+        0.604,
+        0.567
+       ],
+       "dy": 7
+      }
+     ],
+     "say": "With one test run: 0.65 wt% for our learner against 1.37 for the simple rule. Better for 10 of 10 catalysts.",
+     "note": "Each catalyst is left out in turn, with all its runs."
+    },
+    "plate": {
+     "compare": [
+      "Rule",
+      1.37,
+      "1.37"
+     ],
+     "ours": [
+      "Learner",
+      0.65,
+      "0.65"
+     ],
+     "gain": "52 % LOWER ERROR"
+    },
+    "test": "One catalyst is left out with all its runs. Inside each round the learner chooses its model and its share from the other catalysts only.",
+    "means": "A sound first estimate of a new catalyst from a single test run.",
+    "limit": "Limit: Conversion only: the real runs hold no other yield."
+   },
+   {
+    "tab": "FCC 2",
+    "tabsub": "between two samples",
+    "badge": "F2",
+    "q": "A number arrives once a day. What is it now, between two samples?",
+    "why": "The laboratory answers once a day. The unit moves every minute, and the operator steers on yesterday's number.",
+    "data": {
+     "source": "A commercial FCC unit of Parkland Refining",
+     "note": "Cao et al., CEP-FCC-Benchmark (MIT). The scale is masked by its authors. We link to the data and do not copy it.",
+     "matrix": [
+      {
+       "n": 505,
+       "label": "earlier days, to learn and to choose",
+       "on": false
+      },
+      {
+       "n": 72,
+       "label": "last days, the test",
+       "on": true
+      }
+     ],
+     "chips": [
+      [
+       "104,000",
+       "rows, one every 10 minutes"
+      ],
+      [
+       "15",
+       "signals"
+      ],
+      [
+       "1 in 144",
+       "rows carries the true value"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "The last daily sample and the 15 signals",
+      "text": "What the unit knows right now."
+     },
+     {
+      "kind": "ai",
+      "title": "A model of the change",
+      "text": "From pairs of daily samples: how much the number moves when the signals move."
+     },
+     {
+      "kind": "out",
+      "title": "Last sample + predicted change",
+      "text": "A reading every 10 minutes, corrected by each new sample."
+     }
+    ],
+    "result": {
+     "type": "lines",
+     "title": "Whatever hour the sample is taken, the order is the same",
+     "unit": "error on the last 72 days (masked scale) · lower is better",
+     "x": [
+      "+0 h",
+      "+4 h",
+      "+8 h",
+      "+12 h",
+      "+16 h",
+      "+20 h"
+     ],
+     "xlabel": "hour of the day at which the daily sample arrives",
+     "xunit": "sampling hour",
+     "max": 0.5,
+     "ticks": [
+      0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5
+     ],
+     "tdp": 1,
+     "dp": 3,
+     "series": [
+      {
+       "name": "Last sample kept",
+       "kind": "compare",
+       "values": [
+        0.401,
+        0.433,
+        0.401,
+        0.34,
+        0.428,
+        0.434
+       ]
+      },
+      {
+       "name": "The usual sensor",
+       "kind": "other",
+       "values": [
+        0.256,
+        0.242,
+        0.239,
+        0.255,
+        0.274,
+        0.269
+       ],
+       "dy": -6
+      },
+      {
+       "name": "Our sensor",
+       "kind": "ours",
+       "values": [
+        0.216,
+        0.235,
+        0.23,
+        0.239,
+        0.244,
+        0.239
+       ],
+       "dy": 8
+      }
+     ],
+     "say": "Main test (+0 h): 0.216 against 0.401 for keeping the last sample, 46 % lower. Better on 54 of 72 days; the worst day is 0.50 against 1.18.",
+     "note": "The same test repeated with the daily sample arriving at five other hours. The number is a masked variable of the unit that we make arrive once a day. It is not coke on regenerated catalyst."
+    },
+    "plate": {
+     "compare": [
+      "Last sample",
+      0.401,
+      "0.401"
+     ],
+     "ours": [
+      "Sensor",
+      0.216,
+      "0.216"
+     ],
+     "gain": "46 % LOWER ERROR"
+    },
+    "test": "Time split 80 / 10 / 10. The sensor is given the true value once a day, 1 row in 144; the other 143 only score it. The test period was opened once.",
+    "means": "A reading every 10 minutes of a number the laboratory gives once a day.",
+    "limit": "Limit: It follows a masked number of the unit that we make arrive once a day. It is not coke on regenerated catalyst."
+   },
+   {
+    "tab": "FCC 3",
+    "tabsub": "laboratory to unit",
+    "badge": "F3",
+    "q": "Does a laboratory result hold in the real unit?",
+    "why": "A catalyst that looks much better in the laboratory often looks only a little better in the unit, because the unit rebalances its own heat.",
+    "data": {
+     "source": "Four catalysts, in the laboratory and in the commercial unit",
+     "note": "Stratiev et al., ACS Omega 6 (2021) 7626 (CC BY-NC-ND). Its tables are not republished here.",
+     "matrix": [
+      {
+       "n": 1,
+       "label": "catalyst in use (C)",
+       "on": false
+      },
+      {
+       "n": 3,
+       "label": "catalysts compared with it (B, D, G)",
+       "on": true
+      }
+     ],
+     "chips": [
+      [
+       "1",
+       "refinery"
+      ],
+      [
+       "3",
+       "comparisons"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "Laboratory numbers of both catalysts",
+      "text": "Activity and coke, the old catalyst and the new."
+     },
+     {
+      "kind": "physics",
+      "title": "A heat-balanced model of the unit",
+      "text": "More coke means a hotter regenerator and less circulation."
+     },
+     {
+      "kind": "ai",
+      "title": "The unit's share, learnt from the other catalysts",
+      "text": "About half of a laboratory difference in activity reaches the unit, and under a third for coke."
+     },
+     {
+      "kind": "out",
+      "title": "The change of conversion in the unit",
+      "text": "Before the catalyst is bought."
+     }
+    ],
+    "result": {
+     "type": "dots",
+     "title": "What the unit measured, and three ways to predict it",
+     "unit": "change of conversion against the catalyst in use, wt%",
+     "min": -8.5,
+     "max": 1.5,
+     "ticks": [
+      -8,
+      -6,
+      -4,
+      -2,
+      0
+     ],
+     "dp": 2,
+     "keys": [
+      {
+       "name": "measured in the unit",
+       "kind": "ink"
+      },
+      {
+       "name": "our way",
+       "kind": "ours"
+      },
+      {
+       "name": "nothing changes",
+       "kind": "compare"
+      },
+      {
+       "name": "as the laboratory says",
+       "kind": "alt"
+      }
+     ],
+     "rows": [
+      {
+       "label": "Catalyst B",
+       "marks": [
+        {
+         "name": "measured in the unit",
+         "kind": "ink",
+         "value": -1.5
+        },
+        {
+         "name": "as the laboratory says",
+         "kind": "alt",
+         "value": -7.79
+        },
+        {
+         "name": "nothing changes",
+         "kind": "compare",
+         "value": 0
+        },
+        {
+         "name": "our way",
+         "kind": "ours",
+         "value": -1.67
+        }
+       ]
+      },
+      {
+       "label": "Catalyst D",
+       "marks": [
+        {
+         "name": "measured in the unit",
+         "kind": "ink",
+         "value": 0.1
+        },
+        {
+         "name": "as the laboratory says",
+         "kind": "alt",
+         "value": -5.2
+        },
+        {
+         "name": "nothing changes",
+         "kind": "compare",
+         "value": 0
+        },
+        {
+         "name": "our way",
+         "kind": "ours",
+         "value": -0.09
+        }
+       ]
+      },
+      {
+       "label": "Catalyst G",
+       "marks": [
+        {
+         "name": "measured in the unit",
+         "kind": "ink",
+         "value": -0.4
+        },
+        {
+         "name": "as the laboratory says",
+         "kind": "alt",
+         "value": 0.02
+        },
+        {
+         "name": "nothing changes",
+         "kind": "compare",
+         "value": 0
+        },
+        {
+         "name": "our way",
+         "kind": "ours",
+         "value": -0.14
+        }
+       ]
+      }
+     ],
+     "say": "Average error: 0.21 wt% our way, 0.67 for “nothing changes”, 4.0 for “as the laboratory says”.",
+     "note": "Three catalysts of one refinery: a small test. For catalyst D, “nothing changes” is closer than ours (0.10 against 0.19)."
+    },
+    "plate": {
+     "compare": [
+      "No change",
+      0.67,
+      "0.67"
+     ],
+     "ours": [
+      "Our way",
+      0.21,
+      "0.21"
+     ],
+     "gain": "69 % LOWER ERROR"
+    },
+    "test": "Each of the three catalysts is predicted with numbers learnt from the other two.",
+    "means": "A laboratory difference can be translated into what the unit will show, before buying.",
+    "limit": "Limit: One refinery, three catalysts; our way was built after the unit's numbers were opened, and for catalyst D “nothing changes” is closer."
+   }
+  ]
+ },
+ "console": {
+  "status": "public data · 6 questions",
+  "kicker": "Project 05 · AI in chemical engineering",
+  "h1": "A catalyst changes while it works. <em>Can we know its state from little data?</em>",
+  "mimic": "How the idea works",
+  "illus": "The moving trend is an illustration of the idea: the catalyst loses activity, a control run is rare, the sensor follows in between. The measured results are in the displays below.",
+  "live": true
+ },
+ "seat": {
+  "title": "Take the operator's seat",
+  "cta": "Take the operator's seat",
+  "intro": "Before you read our answer, try the question yourself. These are the **three real catalysts of the refinery study**: the laboratory compared each with the catalyst in use, and then the unit ran it.",
+  "mode": "slider",
+  "avg": 0.21,
+  "endmsg": "Why the laboratory number shrinks in the unit is question F3 below.",
+  "note": "Average distance from what the unit measured, in wt% of conversion. Three catalysts of one refinery: a small test, and our way was built after the unit's numbers were opened.",
+  "boxes": [
+   [
+    "you",
+    "you",
+    "y"
+   ],
+   [
+    "our model",
+    "0.21",
+    "a"
+   ],
+   [
+    "nothing changes",
+    "0.67",
+    ""
+   ],
+   [
+    "as the laboratory says",
+    "4.0",
+    "l"
+   ]
+  ],
+  "rounds": [
+   {
+    "tag": "catalyst B",
+    "short": "Catalyst B",
+    "brief": "The laboratory test says: with catalyst B, conversion changes by <b>-7.8 wt%</b>.",
+    "ask": "The unit is not the laboratory. What will the real unit show?",
+    "min": -9,
+    "max": 3,
+    "tick": 1,
+    "step": 0.1,
+    "dp": 1,
+    "sign": true,
+    "unit": "",
+    "start": -3.9,
+    "ref": {
+     "label": "laboratory",
+     "value": -7.79
+    },
+    "real": {
+     "label": "the unit",
+     "value": -1.5,
+     "say": "The unit showed"
+    },
+    "ai": {
+     "label": "our model",
+     "value": -1.67
+    }
+   },
+   {
+    "tag": "catalyst D",
+    "short": "Catalyst D",
+    "brief": "The laboratory test says: with catalyst D, conversion changes by <b>-5.2 wt%</b>.",
+    "ask": "The unit is not the laboratory. What will the real unit show?",
+    "min": -9,
+    "max": 3,
+    "tick": 1,
+    "step": 0.1,
+    "dp": 1,
+    "sign": true,
+    "unit": "",
+    "start": -2.6,
+    "ref": {
+     "label": "laboratory",
+     "value": -5.2
+    },
+    "real": {
+     "label": "the unit",
+     "value": 0.1,
+     "say": "The unit showed"
+    },
+    "ai": {
+     "label": "our model",
+     "value": -0.09
+    }
+   },
+   {
+    "tag": "catalyst G",
+    "short": "Catalyst G",
+    "brief": "The laboratory test says: with catalyst G, conversion changes by <b>+0.0 wt%</b>.",
+    "ask": "The unit is not the laboratory. What will the real unit show?",
+    "min": -9,
+    "max": 3,
+    "tick": 1,
+    "step": 0.1,
+    "dp": 1,
+    "sign": true,
+    "unit": "",
+    "start": 0.0,
+    "ref": {
+     "label": "laboratory",
+     "value": 0.02
+    },
+    "real": {
+     "label": "the unit",
+     "value": -0.4,
+     "say": "The unit showed"
+    },
+    "ai": {
+     "label": "our model",
+     "value": -0.14
+    }
+   }
+  ]
+ },
+ "alarms": [
+  [
+   "Methanol",
+   "**A laboratory reactor is not a plant.** The methanol results say what the method does on this reactor."
+  ],
+  [
+   "M3",
+   "**18.6 % is not a blind result.** It was thought of after the 25.7 % had been scored."
+  ],
+  [
+   "F1",
+   "**Conversion only.** The real runs hold no other yield."
+  ],
+  [
+   "F2",
+   "**A masked number of the unit** that we make arrive once a day. It is not coke on regenerated catalyst."
+  ],
+  [
+   "F3",
+   "**One refinery, three catalysts.** Our way was built after the unit's numbers were opened, and for catalyst D “nothing changes” is closer."
+  ],
+  [
+   "All",
+   "**Nothing here is operating advice** for a particular unit."
+  ]
+ ],
+ "facts": [
+  [
+   "2",
+   "reactors: a laboratory methanol reactor and a refinery FCC unit"
+  ],
+  [
+   "6",
+   "questions, three for each reactor"
+  ],
+  [
+   "6",
+   "public sources of real measurements"
+  ],
+  [
+   "6 of 6",
+   "answers with a lower error than the simple thing a plant would do"
+  ]
+ ],
+ "story": {
+  "title": "The problem, in three steps",
+  "intro": "Before any data or model: what a catalyst is, why it changes, and why the plant cannot see it changing.",
+  "steps": [
+   {
+    "art": "cat",
+    "title": "A catalyst speeds up a reaction on its surface",
+    "text": "Molecules land on the surface, react there, and leave as product. **The catalyst is not used up.** Without it the same reaction would need far harsher conditions."
+   },
+   {
+    "art": "decay",
+    "title": "It slowly loses activity",
+    "text": "While it works, its active surface is covered or lost. The reactor makes a little less every day, and sooner or later **a different catalyst is offered.**"
+   },
+   {
+    "art": "rare",
+    "title": "Its state is measured exactly, and rarely",
+    "text": "A control run that stops the reactor's work, a laboratory sample once a day, a few test runs before tonnes are bought. **Between two measurements, the plant does not know.**"
+   }
+  ]
+ },
+ "datatitle": "Two reactors, six public sources",
+ "dataintro": "Everything here stands on published measurements. Nothing comes from a plant of ours, and no source is used beyond what its licence allows.",
+ "units": [
+  {
+   "art": "berty",
+   "title": "Part 1 · Methanol, in a laboratory reactor",
+   "text": "Synthesis gas becomes methanol over a copper–zinc–alumina (CZA) catalyst, in a small stirred reactor where every condition is logged.",
+   "points": [
+    "**The exact measurement:** a control run at fixed conditions.",
+    "**The gap:** between two control runs, the activity is an old number."
+   ]
+  },
+  {
+   "art": "fcc",
+   "title": "Part 2 · FCC, in a refinery",
+   "text": "Heavy oil is cracked into gasoline on a hot catalyst that circulates between a reactor and a regenerator, where its coke is burnt off.",
+   "points": [
+    "**The exact measurement:** a laboratory sample once a day, or a test run of a new catalyst.",
+    "**The gap:** between two samples, and between the laboratory and the unit."
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "u": "m",
+   "for": "Methanol 1 and 2",
+   "title": "A Berty reactor with a CZA catalyst",
+   "ref": "Max Planck Society, Edmond, DOI 10.17617/3.ANXNFF",
+   "big": "64 experiments",
+   "unit": "398 logged hours, three catalyst charges",
+   "lic": "CC BY 4.0"
+  },
+  {
+   "u": "m",
+   "for": "Methanol 3",
+   "title": "A mechanism built from the atoms",
+   "ref": "Campos et al., React. Chem. Eng. 6 (2021) 868",
+   "big": "25 steps",
+   "unit": "and its table of laboratory runs",
+   "lic": "open access"
+  },
+  {
+   "u": "m",
+   "for": "Methanol 3",
+   "title": "A third laboratory",
+   "ref": "Slotboom et al., Chem. Eng. J. 389 (2020) 124181",
+   "big": "94 runs",
+   "unit": "5 shown to the model, 89 hidden",
+   "lic": "CC BY 4.0"
+  },
+  {
+   "u": "f",
+   "for": "FCC 1",
+   "title": "Laboratory cracking runs at LUKOIL Neftohim Burgas",
+   "ref": "Stratiev et al., Processes 14 (2026) 110",
+   "big": "176 runs",
+   "unit": "13 catalysts, 17 feeds, read from its plots",
+   "lic": "CC BY"
+  },
+  {
+   "u": "f",
+   "for": "FCC 2",
+   "title": "A commercial FCC unit of Parkland Refining",
+   "ref": "Cao et al., CEP-FCC-Benchmark",
+   "big": "104,000 rows",
+   "unit": "one every 10 minutes, 15 signals, masked scale",
+   "lic": "MIT · linked, not copied"
+  },
+  {
+   "u": "f",
+   "for": "FCC 3",
+   "title": "Four catalysts, in the laboratory and in the unit",
+   "ref": "Stratiev et al., ACS Omega 6 (2021) 7626",
+   "big": "3 comparisons",
+   "unit": "each against the catalyst in use",
+   "lic": "CC BY-NC-ND · tables not republished",
+   "in": false
+  }
+ ],
+ "plant": {
+  "title": "What a plant should record to use this",
+  "intro": "This project did not test a plant, and nothing here promises a gain. This is only what each method needs. **Tick what your plant already records** to see what it opens.",
+  "rows": [
+   [
+    "Reference tests, with their exact time",
+    "and continuous inlet and outlet compositions",
+    "an activity sensor"
+   ],
+   [
+    "Laboratory samples, with the sampling time",
+    "the time the sample was taken, not the time it was typed in",
+    "a sensor between samples"
+   ],
+   [
+    "A record of every catalyst change",
+    "laboratory numbers of the old and the new, and the unit before and after on a comparable feed",
+    "the unit's own share of a laboratory difference"
+   ],
+   [
+    "Feed quality with every period",
+    "so that a change of feed is not read as a change of catalyst",
+    "fair comparisons"
+   ],
+   [
+    "Repeated runs at the same conditions",
+    "to know how large the noise is",
+    "targets that mean something"
+   ]
+  ]
+ },
+ "codeintro": "Every result above can be traced to a script or a notebook. The plan of each part, with the rule written before each run and every result, is in its PROGRAM.md.",
+ "code": [
+  [
+   "methanol_activity",
+   "Methanol 1 and 2",
+   "The rate models, the activity sensor, the reactor model and its AI layer."
+  ],
+  [
+   "methanol_atoms",
+   "Methanol 3",
+   "The mechanism, the 30 guesses, the few-runs tests, pre-training."
+  ],
+  [
+   "fcc",
+   "FCC",
+   "The open FCC model, the unit model, and the two real-data questions in their folders."
+  ]
+ ],
+ "repo": "https://github.com/EngMtaleb/chemai/tree/main/projects/p05_catalytic_reactors",
+ "filters": [
+  [
+   "all",
+   "All six sources"
+  ],
+  [
+   "m",
+   "Methanol"
+  ],
+  [
+   "f",
+   "FCC"
+  ]
+ ]
+}

@@ -16,8 +16,8 @@ The lab checks the vapour pressure of the bottoms product about once a shift, an
 temperature and the column pressure — with a 95% range and a warning when the conditions are outside
 what it was tested on.
 
-**[Try it live](https://engmtaleb.github.io/chemai/soft-sensor/#try)** ·
-[Project page](https://engmtaleb.github.io/chemai/soft-sensor/) ·
+**[Project page](https://engmtaleb.github.io/chemai/soft-sensor/)** ·
+[Try it live](https://engmtaleb.github.io/chemai/soft-sensor/#try) ·
 [Write-up](projects/p01_soft_sensor/README.md) ·
 [Validation record](docs/VALIDATION.md) ·
 [Data exploration](docs/EDA.md)
@@ -43,6 +43,26 @@ split:
   7.8× larger error.
 - **Its main limit:** it under-predicts high values, so it is not an off-spec alarm.
 
+## Control loop performance
+
+[![Control loop performance](control-loops/og.png)](https://engmtaleb.github.io/chemai/control-loops/)
+
+Which ten loops do I fix this week, and who fixes them? A diagnosis of PID loops from what a plant historian stores — the
+setpoint, the measurement and the controller output — tested on 58 labelled real loops from two public archives.
+
+**[Project page](https://engmtaleb.github.io/chemai/control-loops/)** ·
+[Live service](https://chemai-tr2c.onrender.com/loops/) ·
+[Episode on YouTube](https://youtu.be/BzPoTwKvNgE) ·
+[Write-up](projects/p02_control_loops/README.md) ·
+[Validation record](projects/p02_control_loops/VALIDATION.md)
+
+- **F1 on the 58 real loops: 0.60 for the physics rule, 0.80 for the best of 29 methods** (a CNN with the valve's physics):
+  22 of 26 sticky valves caught against 12, with 7 false alarms against 2.
+- **Real data moved F1 more than any change of model:** with about forty real loops in training, the networks went from
+  6–13 valves caught to 17–20.
+- **Its main limit:** 58 labelled loops is a small test, and every 95 % range of the gain still includes zero. The rule stays
+  in service; the CNN hybrid is the candidate to confirm.
+
 ## AI for RO
 
 [![AI for RO](ai-for-ro/og.png)](https://engmtaleb.github.io/chemai/ai-for-ro/)
@@ -50,7 +70,8 @@ split:
 One seawater RO plant, two goals: see its fouling coming, and run on the sun. Public data only — one real plant's published
 record, ten years of NASA sun and sea, public membrane datasheets — and our own models where the data stop.
 
-**[The deck](https://engmtaleb.github.io/chemai/ai-for-ro/)** ·
+**[Project page](https://engmtaleb.github.io/chemai/ai-for-ro/)** ·
+[The deck](https://engmtaleb.github.io/chemai/ai-for-ro/deck/) ·
 [Write-up](projects/p03_ai_for_ro/README.md) ·
 [Notebooks](projects/p03_ai_for_ro/notebooks/)
 
@@ -70,7 +91,8 @@ Can a model that has only heard a healthy machine tell when it goes wrong? Anoma
 rails from a microphone, on public recordings only: five families of methods, from a limit on one number to a fine-tuned
 pre-trained audio model, on three public tests.
 
-**[The deck](https://engmtaleb.github.io/chemai/machine-sound/)** ·
+**[Project page](https://engmtaleb.github.io/chemai/machine-sound/)** ·
+[The deck](https://engmtaleb.github.io/chemai/machine-sound/deck/) ·
 [Episode on YouTube (Arabic)](https://youtu.be/VDpuYnyDXvE) ·
 [Write-up](projects/p04_machine_sound/README.md) ·
 [Notebooks](projects/p04_machine_sound/notebooks/) ·
@@ -90,7 +112,8 @@ pre-trained audio model, on three public tests.
 A catalyst changes while it works: can we know its state from little data? Two reactors, public data only: methanol synthesis in
 a laboratory reactor, and FCC in a refinery. Three questions each, every result on real measurements.
 
-**[The deck](https://engmtaleb.github.io/chemai/catalytic-reactors/)** ·
+**[Project page](https://engmtaleb.github.io/chemai/catalytic-reactors/)** ·
+[The deck](https://engmtaleb.github.io/chemai/catalytic-reactors/deck/) ·
 [Write-up](projects/p05_catalytic_reactors/README.md) ·
 [Notebooks](projects/p05_catalytic_reactors/README.md#notebooks)
 

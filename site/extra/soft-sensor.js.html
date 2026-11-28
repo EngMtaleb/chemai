@@ -1,0 +1,87 @@
+<script>
+const API = "https://chemai-tr2c.onrender.com";
+
+const $ = (id) => document.getElementById(id);
+
+
+function setStatus(kind, text) {
+  $("led").className = "led " + kind;
+  $("status").textContent = text;
+}
+
+async function health() {
+  const slow = setTimeout(() => setStatus("wait", "Waking the free server — this can take up to a minute…"), 2500);
+  try {
+    const r = await fetch(API + "/health");
+    const d = await r.json();
+    clearTimeout(slow);
+    if (d.model_fitted) setStatus("ok", "Model service is live.");
+    else setStatus("bad", "The service is up, but the model is not loaded.");
+  } catch (e) {
+    clearTimeout(slow);
+    setStatus("bad", "Cannot reach the model service. Try again in a minute.");
+  }
+}
+
+function verdict(kind, title, text) {
+  $("verdict").className = "verdict " + kind;
+  $("vtitle").textContent = title;
+  $("vtext").textContent = text;
+}
+
+async function estimate() {
+  const t = parseFloat($("t").value);
+  const p = parseFloat($("p").value);
+  $("empty").hidden = true;
+  $("out").hidden = false;
+  $("value").textContent = "…";
+  $("rangeBox").hidden = false;
+  $("lo").textContent = "—"; $("hi").textContent = "—";
+  $("meta").textContent = "";
+  verdict("", "Estimating…", "");
+  const slow = setTimeout(() => verdict("warn", "Waking the free server", "The first request after a quiet spell can take up to a minute."), 2500);
+
+  try {
+    const r = await fetch(API + "/predict", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ temperature: t, pressure: p }),
+    });
+    const d = await r.json();
+    clearTimeout(slow);
+
+    if (r.status === 422) {
+      $("value").textContent = "—";
+      $("rangeBox").hidden = true;
+      const msg = (d.detail && d.detail[0] && d.detail[0].msg) || "Invalid input";
+      const clean = msg.replace(/^Value error, /, "");
+      verdict("bad", "Rejected before reaching the model", clean.charAt(0).toUpperCase() + clean.slice(1) + ". The request never reached the estimator.");
+      return;
+    }
+
+    $("value").textContent = d.vapour_pressure;
+    $("lo").textContent = d.interval_lower;
+    $("hi").textContent = d.interval_upper;
+    $("meta").textContent = "Distance from the training data: " + d.distance + " (limit 3.035).";
+    if (d.in_envelope) {
+      verdict("ok", "Inside the tested conditions", "This combination of temperature and pressure resembles the data the model was trained and tested on.");
+    } else {
+      verdict("warn", "Outside the tested conditions", "The model still returns a number, but it has never seen this combination. On the test campaign, flagged points had a 7.8× larger error. Do not rely on it.");
+    }
+  } catch (e) {
+    clearTimeout(slow);
+    $("value").textContent = "—";
+    $("rangeBox").hidden = true;
+    verdict("bad", "Could not reach the model service", "The free server sleeps when idle. Wait a minute, then press Estimate again.");
+  }
+}
+
+$("go").addEventListener("click", estimate);
+document.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => {
+  $("t").value = b.dataset.t;
+  $("p").value = b.dataset.p;
+  estimate();
+}));
+[$("t"), $("p")].forEach((el) => el.addEventListener("keydown", (e) => { if (e.key === "Enter") estimate(); }));
+health();
+</script>

@@ -1,0 +1,803 @@
+{
+ "slug": "ai-for-ro",
+ "number": 3,
+ "title": "AI for RO",
+ "description": "One seawater RO plant, two goals: see its fouling coming, and run on the sun. Public data, and the limit of each answer.",
+ "repo": "https://github.com/EngMtaleb/chemai/tree/main/projects/p03_ai_for_ro",
+ "lede": "One real plant's published record, ten years of sun and sea, public membrane datasheets, and our own models where the data stop. **Each number says whether it is real or modelled.**",
+ "console": {
+  "kicker": "Project 03 · AI in chemical engineering",
+  "h1": "One seawater RO plant, two goals: <em>see its fouling coming, and run on the sun.</em>",
+  "mimic": "How the idea works",
+  "illus": "A seawater RO train: the pump, the pressure vessels, the tank. The pressure drop across the vessels is what fouling moves; the sun and the tank are what the second goal uses."
+ },
+ "actions": [
+  {
+   "label": "Open the deck",
+   "href": "deck/"
+  },
+  {
+   "label": "Code and write-up",
+   "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p03_ai_for_ro"
+  }
+ ],
+ "facts": [
+  [
+   "0 of 10",
+   "forecasters beat “no change” on the real record"
+  ],
+  [
+   "−90 %",
+   "days above the cleaning limit, on simulated plants"
+  ],
+  [
+   "≈ 80 %",
+   "of a solar plant's electricity from the sun, with a tank"
+  ],
+  [
+   "≈ 1 %",
+   "more RO energy from fouling, on a typical day"
+  ]
+ ],
+ "story": {
+  "title": "The problem, in three steps",
+  "intro": "Before any data or model: how the plant makes water, what fouling does to it, and why the sun alone is not enough.",
+  "steps": [
+   {
+    "art": "mem",
+    "title": "Seawater is pushed through a membrane",
+    "text": "At high pressure, water passes and salt stays behind. **The pump is one of the largest electricity users on the coast.**"
+   },
+   {
+    "art": "foul",
+    "title": "The membrane fouls, and cleaning stops production",
+    "text": "Deposits build up and the pressure drop rises until the train is cleaned. **Clean too late and the limit is passed; clean too early and water is lost.**"
+   },
+   {
+    "art": "sun",
+    "title": "The sun is there by day only",
+    "text": "The place has a great deal of sun, but the plant runs day and night. **How much of it can the sun carry, without a battery?**"
+   }
+  ]
+ },
+ "seat": {
+  "title": "Take the planner's seat",
+  "cta": "Take the planner's seat",
+  "mode": "slider",
+  "intro": "Before you read our answers, give yours. Three questions the project asked, **each with the number it found**.",
+  "endmsg": "Each of these three numbers is one of the questions below, with its data and its model.",
+  "note": "The two solar numbers come from a model built on public datasheets and ten years of public weather. The forecasting number is on one real plant's published record.",
+  "rounds": [
+   {
+    "tag": "the sun",
+    "short": "Solar share, steady plant",
+    "brief": "A plant <b>the size of the demand</b>, with solar panels and <b>no battery</b>.",
+    "ask": "What share of its electricity can the sun cover?",
+    "min": 0,
+    "max": 100,
+    "tick": 10,
+    "step": 0.5,
+    "dp": 1,
+    "unit": " %",
+    "start": 50,
+    "real": {
+     "label": "the answer",
+     "value": 41.5,
+     "say": "Ten-year mean:"
+    },
+    "after": "The sun is there by day only, and the plant runs day and night."
+   },
+   {
+    "tag": "the sun and a tank",
+    "short": "Solar share, following the sun",
+    "brief": "Now the plant is <b>twice the demand</b>, with a <b>tank of product water</b>: it makes water while the sun shines.",
+    "ask": "What share of its electricity comes from the sun now?",
+    "min": 0,
+    "max": 100,
+    "tick": 10,
+    "step": 0.5,
+    "dp": 1,
+    "unit": " %",
+    "start": 50,
+    "real": {
+     "label": "the answer",
+     "value": 79.6,
+     "say": "Ten-year mean:"
+    },
+    "after": "The tank is the battery. No forecast is needed."
+   },
+   {
+    "tag": "fouling",
+    "short": "Forecasters that beat “no change”",
+    "brief": "Ten forecasters, from simple rules to deep learning, try to forecast a train's pressure drop <b>a week ahead</b> on the real record.",
+    "ask": "How many of the ten beat “the same as today”?",
+    "min": 0,
+    "max": 10,
+    "tick": 1,
+    "step": 1,
+    "dp": 0,
+    "unit": "",
+    "start": 5,
+    "real": {
+     "label": "the answer",
+     "value": 0,
+     "say": "The answer:"
+    },
+    "after": "A negative result, kept as it is: the record holds the fouling's indicators, not its causes."
+   }
+  ]
+ },
+ "datatitle": "One real record, public weather, public datasheets",
+ "dataintro": "Data is not committed to the repository: each notebook downloads its own and checks it. **Where the real record cannot answer, the answer comes from a model and is labelled as one.**",
+ "filters": [
+  [
+   "all",
+   "All sources"
+  ],
+  [
+   "g1",
+   "Fouling"
+  ],
+  [
+   "g2",
+   "The sun"
+  ]
+ ],
+ "sources": [
+  {
+   "u": "g1",
+   "for": "Fouling, real",
+   "title": "One seawater RO plant's daily record",
+   "ref": "Su, Meng & Chang (2026), Membranes 16(8) 257",
+   "big": "771 days",
+   "unit": "3 trains, 18 cleanings, four daily indicators per train",
+   "lic": "CC BY 4.0"
+  },
+  {
+   "u": "g2",
+   "for": "Sun and sea",
+   "title": "NASA POWER",
+   "ref": "hourly sun, air temperature and wind; daily sea temperature",
+   "big": "10 years",
+   "unit": "2015–2024",
+   "lic": "public"
+  },
+  {
+   "u": "g2",
+   "for": "Solar panels",
+   "title": "JRC PVGIS 5.3",
+   "ref": "photovoltaic output, ERA5",
+   "big": "1 year",
+   "unit": "2023, hour by hour",
+   "lic": "public"
+  },
+  {
+   "u": "g2",
+   "for": "The membrane",
+   "title": "FilmTec SW30HRLE-440 data sheet",
+   "ref": "product data sheet and design guidelines",
+   "big": "7 elements",
+   "unit": "per pressure vessel, every manufacturer limit checked",
+   "lic": "public documents"
+  },
+  {
+   "u": "g1",
+   "for": "The laboratory study",
+   "title": "Tests on one seawater element",
+   "ref": "MHKDR submission 649; Sitterley, Binger & Jenne (2025)",
+   "big": "every 0.25 s",
+   "unit": "one SW30-4040 element",
+   "lic": "CC BY 4.0"
+  }
+ ],
+ "questions": {
+  "title": "Five questions: the data, the model, the result",
+  "nav": "Questions",
+  "intro": "Each card is one question. **Grey is the simple thing a plant would do, green-blue is our answer.** Press a card to open its data, its model and its result.",
+  "views": [
+   {
+    "tab": "Forecast",
+    "tabsub": "fouling, a week ahead",
+    "badge": "Q1",
+    "q": "Can any method forecast a train's fouling better than “no change”?",
+    "why": "A forecast is worth having only if it beats the simplest rival: a week from now, the same as today.",
+    "plate": {
+     "compare": [
+      "No change",
+      2.91,
+      "2.91"
+     ],
+     "ours": [
+      "Best of ten",
+      2.86,
+      "2.86"
+     ],
+     "gain": "NONE PASSED THE BAR"
+    },
+    "data": {
+     "source": "One real plant's published daily record",
+     "note": "Four daily indicators per train. No feed quality, no temperature, no operating flux, no calendar dates. The plant is not named by its authors.",
+     "chips": [
+      [
+       "3",
+       "trains"
+      ],
+      [
+       "771",
+       "days"
+      ],
+      [
+       "18",
+       "cleanings"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "Four daily indicators",
+      "text": "The rise of the pressure drop, the loss of flux, salt passage and net driving pressure."
+     },
+     {
+      "kind": "ai",
+      "title": "Ten forecasters",
+      "text": "Simple rules, a fouling law, XGBoost, Prophet, an RNN, an LSTM, and their hybrids with physics."
+     },
+     {
+      "kind": "out",
+      "title": "The pressure drop, a week ahead",
+      "text": "Each against “no change”."
+     }
+    ],
+    "result": {
+     "type": "bars",
+     "title": "Ten forecasters against “no change”",
+     "unit": "week-ahead error of the pressure drop · lower is better",
+     "dp": 2,
+     "rows": [
+      {
+       "label": "No change",
+       "value": 2.91,
+       "kind": "compare"
+      },
+      {
+       "label": "Smoothed state",
+       "value": 2.86,
+       "kind": "other"
+      },
+      {
+       "label": "LSTM",
+       "value": 3.1,
+       "kind": "other"
+      },
+      {
+       "label": "XGBoost",
+       "value": 3.18,
+       "kind": "other"
+      },
+      {
+       "label": "RNN",
+       "value": 3.26,
+       "kind": "other"
+      },
+      {
+       "label": "Fouling law",
+       "value": 3.39,
+       "kind": "other"
+      },
+      {
+       "label": "Physics + ML hybrid",
+       "value": 3.64,
+       "kind": "other"
+      },
+      {
+       "label": "Trend",
+       "value": 3.68,
+       "kind": "other"
+      },
+      {
+       "label": "Hybrid LSTM",
+       "value": 3.79,
+       "kind": "other"
+      },
+      {
+       "label": "Prophet, level-shifted",
+       "value": 3.84,
+       "kind": "other"
+      },
+      {
+       "label": "Hybrid RNN",
+       "value": 3.85,
+       "kind": "other"
+      }
+     ],
+     "say": "None passed the bar of 5 % below “no change” (2.91).",
+     "note": "The only gain came from reading today's noisy value better (the smoothed state), not from predicting the change."
+    },
+    "test": "Later days of all three trains, in the order they happened, and a train the model never learnt from. A method must be at least 5 % lower over the whole test, and lower in three of the four blocks.",
+    "means": "On a record like this one, read today's state well; do not expect a forecast.",
+    "limit": "Limit: one plant's record, which holds the fouling's indicators and not its causes."
+   },
+   {
+    "tab": "Cleaning",
+    "tabsub": "when to clean",
+    "badge": "Q2",
+    "q": "Could a model still plan the cleanings?",
+    "why": "A real plant runs once, on one schedule. To compare schedules, the plant has to be simulated.",
+    "plate": {
+     "compare": [
+      "Calendar",
+      3625,
+      "3,625"
+     ],
+     "ours": [
+      "Model",
+      375,
+      "375"
+     ],
+     "gain": "90 % FEWER DAYS · SIMULATED"
+    },
+    "data": {
+     "source": "15 simulated plants, on the real sea temperature",
+     "note": "A simulator of one RO train, whose pressure-drop reading carries the real record's noise.",
+     "chips": [
+      [
+       "45",
+       "trains"
+      ],
+      [
+       "772",
+       "days each"
+      ],
+      [
+       "simulated",
+       "not a real plant"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "physics",
+      "title": "A simulator of one RO train",
+      "text": "Fouling grows faster in warm water, at higher flux and with worse feed."
+     },
+     {
+      "kind": "data",
+      "title": "The routine columns",
+      "text": "Pressure drop, temperature and flux: what any plant logs."
+     },
+     {
+      "kind": "ai",
+      "title": "XGBoost forecasts the pressure drop",
+      "text": "A week ahead."
+     },
+     {
+      "kind": "out",
+      "title": "Clean when the model says so",
+      "text": "Against cleaning by the calendar."
+     }
+    ],
+    "result": {
+     "type": "bars",
+     "title": "About the same number of cleanings, far fewer days above the limit",
+     "unit": "days above the cleaning limit, on 15 simulated plants · lower is better",
+     "dp": 0,
+     "rows": [
+      {
+       "label": "The calendar, every 151 days",
+       "value": 3625,
+       "kind": "compare",
+       "say": "The calendar: 3,625 days above the limit, with 212 cleanings.",
+       "text": "3,625"
+      },
+      {
+       "label": "The model, routine columns",
+       "value": 375,
+       "kind": "ours",
+       "say": "The model on the routine columns: 375 days above, with 211 cleanings."
+      },
+      {
+       "label": "The model, every column",
+       "value": 440,
+       "kind": "other",
+       "say": "The model on every column a plant logs: 440 days above, with 212 cleanings."
+      }
+     ],
+     "say": "3,625 days above the limit by the calendar, 375 by the model, with about the same number of cleanings (212 and 211)."
+    },
+    "test": "The schedules ran on 15 new simulated plants. The simulator was first asked to reproduce the real plant's fingerprint, and did not pass.",
+    "means": "With the causes logged, a plant could clean when it is needed, not when the calendar says.",
+    "limit": "Limit: simulated plants. This describes the model, not a real plant; the simulator is offered as a proof of concept."
+   },
+   {
+    "tab": "The sun",
+    "tabsub": "how much of the plant",
+    "badge": "Q3",
+    "q": "How much of the plant's electricity can the sun cover?",
+    "why": "Batteries are expensive. Product water is cheap to store.",
+    "plate": {
+     "compare": [
+      "Steady plant",
+      41.5,
+      "41.5 %"
+     ],
+     "ours": [
+      "Follows the sun",
+      79.6,
+      "79.6 %"
+     ],
+     "gain": "+38 POINTS FROM THE SUN"
+    },
+    "data": {
+     "source": "Ten years of public sun and sea, and a public datasheet",
+     "note": "NASA POWER, 2015–2024, hour by hour; the FilmTec SW30HRLE-440 data sheet.",
+     "chips": [
+      [
+       "10",
+       "years, hour by hour"
+      ],
+      [
+       "12 h",
+       "tank of product water"
+      ],
+      [
+       "0",
+       "batteries"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "The membrane's public datasheet",
+      "text": "Seven elements per vessel."
+     },
+     {
+      "kind": "physics",
+      "title": "A model of the RO train",
+      "text": "Every manufacturer limit is checked, hour by hour."
+     },
+     {
+      "kind": "physics",
+      "title": "A simple rule",
+      "text": "Make water while the sun shines, and store it in the tank."
+     },
+     {
+      "kind": "out",
+      "title": "The share of electricity from the sun",
+      "text": "Over ten years."
+     }
+    ],
+    "result": {
+     "type": "bars",
+     "title": "The tank is the battery",
+     "unit": "share of the plant's electricity from the sun, %, mean of 2015–2024 · higher is better",
+     "dp": 1,
+     "suffix": " %",
+     "rows": [
+      {
+       "label": "A steady plant, the size of the demand",
+       "value": 41.5,
+       "kind": "compare"
+      },
+      {
+       "label": "Follow the sun, with a simple rule",
+       "value": 79.6,
+       "kind": "ours"
+      },
+      {
+       "label": "With a perfect 48-hour forecast",
+       "value": 79.6,
+       "kind": "other"
+      },
+      {
+       "label": "Planning: tomorrow = today",
+       "value": 75.8,
+       "kind": "other"
+      }
+     ],
+     "say": "41.5 % for a steady plant, 79.6 % for a plant twice the demand that follows the sun with a tank.",
+     "note": "A perfect forecast adds nothing to the simple rule here."
+    },
+    "test": "Ten years of real weather, hour by hour; the range over the ten years is 77.6 to 81.9 %.",
+    "means": "A solar RO plant needs a larger plant and a tank, not a battery and not a forecast.",
+    "limit": "Limit: a model built from a public datasheet and public weather, not a plant."
+   },
+   {
+    "tab": "Control",
+    "tabsub": "a smarter schedule",
+    "badge": "Q4",
+    "q": "Does smarter control cut what is bought from the grid?",
+    "why": "With twelve trains, something has to decide every hour which trains run and how hard.",
+    "plate": {
+     "compare": [
+      "Fixed schedule",
+      441,
+      "441 MWh"
+     ],
+     "ours": [
+      "Optimiser",
+      289,
+      "289 MWh"
+     ],
+     "gain": "34.4 % LESS FROM THE GRID"
+    },
+    "data": {
+     "source": "The whole plant, modelled",
+     "note": "12 trains, 132,000 m³/day, with the solar output of 2023 (PVGIS-ERA5).",
+     "chips": [
+      [
+       "12",
+       "trains"
+      ],
+      [
+       "72 h",
+       "windows"
+      ],
+      [
+       "4",
+       "windows of 2023"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "physics",
+      "title": "The model of the whole plant",
+      "text": "Twelve trains, a tank and the panels."
+     },
+     {
+      "kind": "data",
+      "title": "Yesterday's sun",
+      "text": "No policy sees tomorrow's actual sun."
+     },
+     {
+      "kind": "opt",
+      "title": "A rolling optimisation (MILP)",
+      "text": "Re-plans every hour which trains run and how hard."
+     },
+     {
+      "kind": "out",
+      "title": "Electricity bought from the grid",
+      "text": "Over the window."
+     }
+    ],
+    "result": {
+     "type": "bars",
+     "title": "The cut is in the grid import",
+     "unit": "MWh bought from the grid in one October window (72 hours) · lower is better",
+     "dp": 0,
+     "rows": [
+      {
+       "label": "Fixed schedule",
+       "value": 441,
+       "kind": "compare"
+      },
+      {
+       "label": "Daylight and tank rule",
+       "value": 329,
+       "kind": "other"
+      },
+      {
+       "label": "Rolling optimisation (MILP)",
+       "value": 289,
+       "kind": "ours"
+      }
+     ],
+     "say": "289 MWh against 441 for the fixed schedule: 34.4 % less.",
+     "note": "Total electricity barely moves: 761, 759 and 752 MWh."
+    },
+    "test": "Three ways to run the same plant, with the same demand and weather.",
+    "means": "Better control moves the load to the sun. More trains, not better control, fix a shortage.",
+    "limit": "Limit: a modelled plant, on four windows of one year."
+   },
+   {
+    "tab": "Fouling × sun",
+    "tabsub": "who pays for fouling",
+    "badge": "Q5",
+    "q": "What does fouling cost in energy, and does the sun still carry the plant?",
+    "why": "The two goals meet here: the real plant's fouling, applied to the solar plant.",
+    "plate": {
+     "compare": [
+      "Clean",
+      79,
+      "79 %"
+     ],
+     "ours": [
+      "Heavy fouling",
+      81,
+      "81 %"
+     ],
+     "gain": "THE SUN STILL CARRIES IT"
+    },
+    "data": {
+     "source": "The real plant's fouling indicators, on our modelled train",
+     "note": "A what-if, declared before the run.",
+     "chips": [
+      [
+       "2024",
+       "one year"
+      ],
+      [
+       "4",
+       "fouling states"
+      ]
+     ]
+    },
+    "model": [
+     {
+      "kind": "data",
+      "title": "The real fouling indicators",
+      "text": "How much the pressure drop rose and the permeability fell."
+     },
+     {
+      "kind": "physics",
+      "title": "The modelled train, fouled by that much",
+      "text": "Each element's pressure drop and permeability are changed."
+     },
+     {
+      "kind": "out",
+      "title": "Energy, and the share from the sun",
+      "text": "In each fouling state."
+     }
+    ],
+    "result": {
+     "type": "bars",
+     "title": "Fouling barely moves the share from the sun",
+     "unit": "share of electricity from the sun over 2024, % · each train held at one fouling state",
+     "dp": 0,
+     "suffix": " %",
+     "rows": [
+      {
+       "label": "A steady plant, any state",
+       "value": 41,
+       "kind": "compare"
+      },
+      {
+       "label": "Following the sun · clean",
+       "value": 79,
+       "kind": "ours"
+      },
+      {
+       "label": "Following the sun · median fouling day",
+       "value": 79,
+       "kind": "ours"
+      },
+      {
+       "label": "Following the sun · at the cleaning level",
+       "value": 79,
+       "kind": "ours"
+      },
+      {
+       "label": "Following the sun · heavy fouling",
+       "value": 81,
+       "kind": "ours"
+      }
+     ],
+     "say": "About 79 % from the sun in every fouling state. Fouling costs about 1.1 % more RO energy on the median day."
+    },
+    "test": "Four expectations were written before the run: one held, two failed, and one depends on which median is meant. All four are reported.",
+    "means": "Energy is not a reason to clean. Clean for the limits and the water.",
+    "limit": "Limit: a what-if on our own train, not a measurement on the plant."
+   }
+  ]
+ },
+ "plant": {
+  "title": "What a plant should log to let AI do more",
+  "intro": "What the real record lacked. No promised gain: only the data every method needs. **Tick what your plant already logs.**",
+  "rows": [
+   [
+    "Feed quality",
+    "SDI, turbidity and temperature, at the intake and after pretreatment",
+    "the causes of fouling, not only its signs"
+   ],
+   [
+    "The operating point",
+    "flux, recovery and pressures per train; pressure drop from a differential transmitter",
+    "a fair reading of each train"
+   ],
+   [
+    "The raw record",
+    "ten-minute data, with a clock you can trust",
+    "short events that a daily average hides"
+   ],
+   [
+    "Why each cleaning",
+    "the reason, the chemicals, the state before and after",
+    "cleanings a model can learn from"
+   ],
+   [
+    "Energy per train",
+    "the pumps and the energy-recovery device, metered",
+    "the real cost of fouling"
+   ],
+   [
+    "For a solar plant",
+    "panel output and tank level, hour by hour",
+    "a check of the solar model"
+   ]
+  ]
+ },
+ "alarms": [
+  [
+   "Q1",
+   "**A negative result on this record.** No method beat “no change” at 1, 3, 7 or 14 days."
+  ],
+  [
+   "Q2",
+   "**The cleaning schedules ran on simulated plants,** not on a real one."
+  ],
+  [
+   "Q2",
+   "**The simulator did not reproduce the real plant's fingerprint** in two declared attempts."
+  ],
+  [
+   "Q3",
+   "**The solar plant is a model** built from a public datasheet and public weather."
+  ],
+  [
+   "Q5",
+   "**Fouling's energy cost is a what-if** on our own train, declared before the run."
+  ],
+  [
+   "All",
+   "**Nothing here is operating advice** for a particular plant."
+  ]
+ ],
+ "codeintro": "Each phase has a declaration written before any result was computed, and its notebook.",
+ "code": [
+  [
+   "notebooks",
+   "The notebooks",
+   "One per phase."
+  ],
+  [
+   "phase1",
+   "Phase 1",
+   "The ten forecasters on the real record."
+  ],
+  [
+   "phase1b",
+   "Phase 1B",
+   "The simulated plant and the cleaning schedules."
+  ],
+  [
+   "phase2",
+   "Phase 2",
+   "The plant that follows the sun, the whole plant, and the optimiser."
+  ],
+  [
+   "phase3",
+   "Phase 3",
+   "Fouling meets the sun."
+  ],
+  [
+   "research_package",
+   "The research package",
+   "The files the deck cites, with their checksums."
+  ]
+ ],
+ "links": [
+  {
+   "label": "The deck",
+   "note": "interactive, in the browser",
+   "href": "deck/"
+  },
+  {
+   "label": "The write-up",
+   "note": "every phase and what it found",
+   "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p03_ai_for_ro"
+  },
+  {
+   "label": "Data and sources",
+   "note": "each source with its licence",
+   "href": "https://github.com/EngMtaleb/chemai/tree/main/projects/p03_ai_for_ro#data-and-sources"
+  },
+  {
+   "label": "All projects",
+   "note": "chemai",
+   "href": "../"
+  }
+ ],
+ "footer": "Data: Su, Meng & Chang (2026), Membranes 16(8) 257; NASA POWER; JRC PVGIS; public membrane datasheets. Results on these data and models, not on a plant."
+}

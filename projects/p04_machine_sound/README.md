@@ -11,7 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://engmtaleb.github.io/chemai/machine-sound/"><b>▶&nbsp; Open the deck</b></a>
+  <a href="https://engmtaleb.github.io/chemai/machine-sound/"><b>🌐&nbsp; Project page</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://engmtaleb.github.io/chemai/machine-sound/deck/"><b>▶&nbsp; Open the deck</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://youtu.be/VDpuYnyDXvE"><b>🎬&nbsp; Watch the episode (Arabic)</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
