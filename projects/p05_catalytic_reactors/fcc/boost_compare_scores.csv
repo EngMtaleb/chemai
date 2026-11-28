@@ -1,0 +1,13 @@
+role,library,n1,ex1_median,ex1_mean,n2,ex2_median,ex2_mean,ex2_worst,ex2_w10
+"way 3 · AI alone, feed settings",sklearn,27,7.55,14.18,25,32.24,43.54,194.2,3
+"way 3 · AI alone, feed settings",XGBoost,27,9.42,13.68,25,24.92,40.2,162.3,7
+"way 3 · AI alone, feed settings",LightGBM,27,6.37,15.19,25,17.48,36.02,190.1,5
+"way 3 · AI alone, feed settings",CatBoost,27,6.39,15.03,25,42.42,43.62,158.9,6
+"way 4 · AI alone, gas in reactor",sklearn,27,4.12,9.67,25,17.79,37.83,208.9,5
+"way 4 · AI alone, gas in reactor",XGBoost,27,6.91,12.27,25,34.3,44.91,183.5,7
+"way 4 · AI alone, gas in reactor",LightGBM,27,4.59,10.21,25,11.37,30.52,177.3,9
+"way 4 · AI alone, gas in reactor",CatBoost,27,4.35,11.62,25,25.99,36.66,163.8,7
+way 5 · Physics + AI (adopted),sklearn,27,2.89,5.43,25,4.69,7.12,20.8,18
+way 5 · Physics + AI (adopted),XGBoost,27,3.08,5.56,25,4.92,7.18,20.7,18
+way 5 · Physics + AI (adopted),LightGBM,27,3.06,5.92,25,5.5,8.28,21.5,18
+way 5 · Physics + AI (adopted),CatBoost,27,3.25,5.48,25,5.42,7.27,21.7,19
