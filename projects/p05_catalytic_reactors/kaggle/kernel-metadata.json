@@ -1,0 +1,11 @@
+{
+  "id": "mohammedtaleb1/ai-for-catalytic-reactors-six-questions",
+  "title": "AI for Catalytic Reactors: six questions",
+  "code_file": "P05_Catalytic_Reactors_Six_Questions_Kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["mohammedtaleb1/ai-for-catalytic-reactors-saved-results"]
+}

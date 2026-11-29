@@ -17,6 +17,8 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://youtu.be/_acw86cEiD4"><b>🎬&nbsp; Watch the episode (Arabic)</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.kaggle.com/code/mohammedtaleb1/ai-for-catalytic-reactors-six-questions"><b>⚡&nbsp; Run it on Kaggle</b></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#notebooks"><b>📓&nbsp; Notebooks</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#how-it-was-tested"><b>🧪&nbsp; How it was tested</b></a>
@@ -144,6 +146,13 @@ The data stays in the plant: each part gives the method on public data, and an e
 | Methanol 3 | [`methanol_atoms/`](methanol_atoms/): `phase1_classic` → `phase13_pretrained` (`phase7c_blind` is the third-laboratory test) |
 | FCC | [`fcc/`](fcc/): `phase1_simulator` → `phase6_unit_model`; the two real-data questions are plain scripts in their folders |
 
+## Run it on Kaggle
+
+**No GPU, about one minute:** [`P05_Catalytic_Reactors_Six_Questions_Kaggle.ipynb`](kaggle/P05_Catalytic_Reactors_Six_Questions_Kaggle.ipynb) walks the six
+questions in one notebook. It recomputes FCC 1 from the laboratory runs and checks the result against the saved file; the other five are read from
+the result files our code saved. It is written for Kaggle: [the notebook, with its results](https://www.kaggle.com/code/mohammedtaleb1/ai-for-catalytic-reactors-six-questions) and
+[the dataset of saved results](https://www.kaggle.com/datasets/mohammedtaleb1/ai-for-catalytic-reactors-saved-results). The same files are in [`kaggle/dataset/`](kaggle/dataset/).
+
 ## What is in this folder
 
 | Folder | What it holds |
@@ -155,6 +164,7 @@ The data stays in the plant: each part gives the method on public data, and an e
 | [`fcc/real_q2_commercial_unit/`](fcc/real_q2_commercial_unit/) | FCC question 2 on the real unit: `final.py` holds the three sensors and the test; `r1.py` … `r7a.py` are the rounds that led to it. |
 | [`results/summary.json`](results/summary.json) | The six headline numbers, each with the file it comes from. |
 | [`figures/`](figures/) | The figure above and the script that draws it. |
+| [`kaggle/`](kaggle/) | The Kaggle notebook and the dataset of saved results it reads. |
 
 Not here, and why:
 
