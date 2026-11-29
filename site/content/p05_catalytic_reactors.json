@@ -109,7 +109,8 @@
   },
   {
    "label": "Run it on Kaggle",
-   "note": "coming soon"
+   "note": "one notebook, no GPU, about one minute",
+   "href": "https://www.kaggle.com/code/mohammedtaleb1/ai-for-catalytic-reactors-six-questions"
   },
   {
    "label": "All projects",
@@ -2178,6 +2179,11 @@
    "fcc",
    "FCC",
    "The open FCC model, the unit model, and the two real-data questions in their folders."
+  ],
+  [
+   "kaggle",
+   "Kaggle",
+   "One notebook that walks the six questions, and the dataset of saved results it reads."
   ]
  ],
  "repo": "https://github.com/EngMtaleb/chemai/tree/main/projects/p05_catalytic_reactors",
